@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Vector Algebra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematical Methods">
+<meta property="book:author" content="Sunil Karna">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.11.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.49eb29f446982553.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.8afc9108798b9170.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.f4ab138da65f4203.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="changeme" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></h1>
+<p class="byline">Sunil Karna</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="ch_first.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_first.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_first-field.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-dedication"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Dedication</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="frontmatter-6.html" class="internal"><span class="title">Preface</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch_first.html" class="internal"><span class="codenumber">1</span> <span class="title">Vector Analysis</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_first-intro.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Vector Algebra</span></a></div>
+<ul class="structural toc-item-list active">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec_addvec-subsection" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Addition of Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_subvec" class="internal"><span class="codenumber">1.1.1.1</span> <span class="title">Subtraction of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_mltvec" class="internal"><span class="codenumber">1.1.1.2</span> <span class="title">Scalar Multiplication of a Vector</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_compntvec" class="internal"><span class="codenumber">1.1.1.3</span> <span class="title">Components of a Vector</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-dbetpnts" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Distance between two points</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lineseg" class="internal"><span class="codenumber">1.1.3</span> <span class="title">Dividing the line segments</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lincombvects" class="internal"><span class="codenumber">1.1.4</span> <span class="title">Linear Combination of Vectors</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec-prodvect" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Product of Two Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-dotprod" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">Scalar or Dot Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-crosprod" class="internal"><span class="codenumber">1.1.5.2</span> <span class="title">Vector or Cross Product</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-sctrip" class="internal"><span class="codenumber">1.1.6</span> <span class="title">Scalar Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-vectripl" class="internal"><span class="codenumber">1.1.7</span> <span class="title">Vector Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-recvec" class="internal"><span class="codenumber">1.1.8</span> <span class="title">Reciprocal Vectors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-diffvects" class="internal"><span class="codenumber">1.1.9</span> <span class="title">Differentiation of a Vector with respect to Scalars</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-field.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Field</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-gradscf" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gradient of a Scalar Function</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-delphi" class="internal"><span class="codenumber">1.2.1.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-dirderv" class="internal"><span class="codenumber">1.2.1.2</span> <span class="title">Directional Derivative</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-div_vecfunc" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Divergence of  a  Vector  Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-curl_vect" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Curl of a Vector Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesA.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-vectinteg.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Vector Integration</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-lineint" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The Line Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-surf_int" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The Surface Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-volint" class="internal"><span class="codenumber">1.4.3</span> <span class="title">The Volume Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-divergence_thrm" class="internal"><span class="codenumber">1.4.4</span> <span class="title">Gauss’s Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-stoke_thrm" class="internal"><span class="codenumber">1.4.5</span> <span class="title">Stoke’s Theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesB.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-curvcord.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Curvilinear Coordinates</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-grad_curvcord" class="internal"><span class="codenumber">1.6.1</span> <span class="title">The Gradient in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-div_curvcord" class="internal"><span class="codenumber">1.6.2</span> <span class="title">The Divergence in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-curl_curvcord" class="internal"><span class="codenumber">1.6.3</span> <span class="title">The Curl in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-lapl_curvcord" class="internal"><span class="codenumber">1.6.4</span> <span class="title">Laplacian in Curvilinear Coordinate Systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-cylind_cord" class="internal"><span class="codenumber">1.6.5</span> <span class="title">Cylindrical  Orthogonal Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-spher_cord" class="internal"><span class="codenumber">1.6.6</span> <span class="title">Spherical  Orthogonal Curvilinear  Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesC.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_first.html" class="internal"><span class="codenumber">1.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_second.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-intro.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_depnd" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Linear Dependence and Independence</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-intro.html#subsec-2dimen_vect" class="internal"><span class="codenumber">2.1.3</span> <span class="title">Dimensionality of a Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-inner_prod" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Inner Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2gram_orth" class="internal"><span class="codenumber">2.1.3.2</span> <span class="title">Gram Schmidt’s Orthogonalization</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_trans" class="internal"><span class="codenumber">2.1.4</span> <span class="title">Linear Transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_op" class="internal"><span class="codenumber">2.1.5</span> <span class="title">Linear Operators</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesA.html" class="internal"><span class="codenumber">2.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-matrix.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Matrix</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-matrx_algb" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Matrix Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-add_subt" class="internal"><span class="codenumber">2.3.1.1</span> <span class="title">Addition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-multp" class="internal"><span class="codenumber">2.3.1.2</span> <span class="title">Multiplication</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-transpose" class="internal"><span class="codenumber">2.3.2</span> <span class="title">The Transpose of a Matrix, <span class="process-math">\(A^{t}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-comp_conj" class="internal"><span class="codenumber">2.3.3</span> <span class="title">Complex - Conjugate of a Matrix, <span class="process-math">\(A^{*}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-herm_conj" class="internal"><span class="codenumber">2.3.4</span> <span class="title">Hermitian Conjugate of a Matrix, <span class="process-math">\(A^{\dagger}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-sq_mat" class="internal"><span class="codenumber">2.3.5</span> <span class="title">Special Square Matrices</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unit_mat" class="internal"><span class="codenumber">2.3.5.1</span> <span class="title">Unit or Identity Matrix:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-dia_mat" class="internal"><span class="codenumber">2.3.5.2</span> <span class="title">Diagonal Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-inv_mat" class="internal"><span class="codenumber">2.3.5.3</span> <span class="title">The Inverse, Singular, and Non - Singular Matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-cof_mat" class="internal"><span class="codenumber">2.3.5.4</span> <span class="title">Cofactor Matrix, <span class="process-math">\(A^{c}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-adj_mat" class="internal"><span class="codenumber">2.3.5.5</span> <span class="title">Adjoint of a Matrix, <span class="process-math">\(\hat{A}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-self_adj" class="internal"><span class="codenumber">2.3.5.6</span> <span class="title">Self - Adjoint Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-sym_mat" class="internal"><span class="codenumber">2.3.5.7</span> <span class="title">Symmetric Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-skew_mat" class="internal"><span class="codenumber">2.3.5.8</span> <span class="title">Antisymmetric (Skew) Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-herm_mat" class="internal"><span class="codenumber">2.3.5.9</span> <span class="title">Hermitian Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unitary_mat" class="internal"><span class="codenumber">2.3.5.10</span> <span class="title">Unitary Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-orth_mat" class="internal"><span class="codenumber">2.3.5.11</span> <span class="title">Orthogonal Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-trace_mat" class="internal"><span class="codenumber">2.3.6</span> <span class="title">The Trace of a Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesB.html" class="internal"><span class="codenumber">2.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-eigen.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Eigen Value Problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesC.html" class="internal"><span class="codenumber">2.6</span> <span class="title">ExamplesC</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-python.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Python Code for Matrix</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_second.html" class="internal"><span class="codenumber">2.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_third.html" class="internal"><span class="codenumber">3</span> <span class="title">Tensor Analysis</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_third-intro.html#subsec-cont_cov" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Contravarient and Covarient Tensors</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-skew_tens" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Symmetric and Antisymmetric Tensors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-coord_trans" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Transformation of Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-dummy" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Dummy Suffix</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-metric" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The line element and a metric tensor</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_third-examplesA.html" class="internal"><span class="codenumber">3.3</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-mit.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Moment of Inertia Tensor</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fourth.html" class="internal"><span class="codenumber">4</span> <span class="title">Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-diff.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Solution of a Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-first_order-diff" class="internal"><span class="codenumber">4.1.1</span> <span class="title">First Order Linear Differential Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-second_order-diff" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Second Order Linear Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-leqconst_coeff" class="internal"><span class="codenumber">4.1.2.1</span> <span class="title">Linear Equations with Constant Coefficients</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-PI-funct" class="internal"><span class="codenumber">4.1.2.2</span> <span class="title">General Method of Finding the Particular Integral of Any Function <span class="process-math">\(\phi(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-var_coef" class="internal"><span class="codenumber">4.1.2.3</span> <span class="title">Linear Equations with Variable Coefficients</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesA.html" class="internal"><span class="codenumber">4.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-power.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Power Series Method</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesB.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Special Functions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsec-Legnd_eq" class="internal"><span class="codenumber">4.5.1</span> <span class="title">Legendre’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_rodrg" class="internal"><span class="codenumber">4.5.1.1</span> <span class="title">Rodrigue’s Formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legnd" class="internal"><span class="codenumber">4.5.1.2</span> <span class="title">Legendre Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-genrt_legn" class="internal"><span class="codenumber">4.5.1.3</span> <span class="title">Generating Function for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-Legn_import" class="internal"><span class="codenumber">4.5.1.4</span> <span class="title">Some Important Results</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_recurrnc" class="internal"><span class="codenumber">4.5.1.5</span> <span class="title">Recurrence Relations for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_orth" class="internal"><span class="codenumber">4.5.1.6</span> <span class="title">Orthogonality of Legendre’s Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_assoc" class="internal"><span class="codenumber">4.5.1.7</span> <span class="title">The Associated Legendre’s Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesC.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Bessel’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsec-bessl_fn" class="internal"><span class="codenumber">4.7.1</span> <span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn" class="internal"><span class="codenumber">4.7.1.1</span> <span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_intg" class="internal"><span class="codenumber">4.7.1.2</span> <span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_recr" class="internal"><span class="codenumber">4.7.1.3</span> <span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_orth" class="internal"><span class="codenumber">4.7.1.4</span> <span class="title">Orthogonality of Bessel’s Functions</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesD.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Examples D</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html" class="internal"><span class="codenumber">4.9</span> <span class="title">Hermite Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsec-hermit-pol" class="internal"><span class="codenumber">4.9.1</span> <span class="title">Hermite Polynomials <span class="process-math">\(H_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_genfn" class="internal"><span class="codenumber">4.9.1.1</span> <span class="title">Generating Function for <span class="process-math">\(H_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_rodrg" class="internal"><span class="codenumber">4.9.1.2</span> <span class="title">Rodrigue’s Formula for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_recr" class="internal"><span class="codenumber">4.9.1.3</span> <span class="title">Recurrence Relation for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_orth" class="internal"><span class="codenumber">4.9.1.4</span> <span class="title">Orthogonality of Hermite Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesE.html" class="internal"><span class="codenumber">4.10</span> <span class="title">Examples E</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html" class="internal"><span class="codenumber">4.11</span> <span class="title">Laguerre Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsec-laguer_pol" class="internal"><span class="codenumber">4.11.1</span> <span class="title">Laguerre’s Polynomial</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_genfn" class="internal"><span class="codenumber">4.11.1.1</span> <span class="title">Generating Function for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_rodr" class="internal"><span class="codenumber">4.11.1.2</span> <span class="title">Rodrigue’s Differential Formula for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_recr" class="internal"><span class="codenumber">4.11.1.3</span> <span class="title">Recurrence Relation for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer-orth" class="internal"><span class="codenumber">4.11.1.4</span> <span class="title">Orthogonal Property of Laguerre Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesF.html" class="internal"><span class="codenumber">4.12</span> <span class="title">Examples F</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fourth.html" class="internal"><span class="codenumber">4.13</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fifth.html" class="internal"><span class="codenumber">5</span> <span class="title">Fourier Series</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-trig.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Fourier Cosine and Sine Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fifth-trig.html#subsec-fourier_sum" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Summing of Fourier Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesB.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-frinterval.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Change of Interval</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_complex" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Complex Form of Fourier Series</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_intg" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Fourier Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-gibbs_phen" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Gibb’s Phenomenon</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesC.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fifth.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_sixth.html" class="internal"><span class="codenumber">6</span> <span class="title">Integral Transform</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Dirac Delta Function</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-dirac_prop" class="internal"><span class="codenumber">6.1.1</span> <span class="title">Properties of Delta functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fourier_trans" class="internal"><span class="codenumber">6.1.2</span> <span class="title">Fourier Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fourier_inttrans" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Fourier Integral Theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fint_forms" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Different Forms of Fourier Integral.</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-rayleigh_theorm" class="internal"><span class="codenumber">6.1.3</span> <span class="title">Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fsine_trans" class="internal"><span class="codenumber">6.1.4</span> <span class="title">The (Infinite) Fourier Sine Transform of <span class="process-math">\(\mathcal{F}(k)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-imprt_intgs" class="internal"><span class="codenumber">6.1.5</span> <span class="title">Some important Integrals:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Ftrans_prop" class="internal"><span class="codenumber">6.1.6</span> <span class="title">Properties of Fourier Transforms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-ftrans_deriv" class="internal"><span class="codenumber">6.1.7</span> <span class="title">The Fourier Tansform of Derivative of <span class="process-math">\(f(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Fconvl" class="internal"><span class="codenumber">6.1.8</span> <span class="title">Convolution Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-infnt_FT" class="internal"><span class="codenumber">6.1.9</span> <span class="title">Choice of infinite Sine or Cosine Transforms to Boundary Value Problems</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesA.html" class="internal"><span class="codenumber">6.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prop_LapTrans" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Properties of Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Lap_linear" class="internal"><span class="codenumber">6.3.1.1</span> <span class="title">Linear Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Ishift" class="internal"><span class="codenumber">6.3.1.2</span> <span class="title">First-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Inv_LapTrans" class="internal"><span class="codenumber">6.3.1.3</span> <span class="title">Inverse Laplace Transforms</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-derv_LT" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Laplace Transform of the Derivative of <span class="process-math">\(f(t)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-nderv_LT" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Laplace Transform of Derivative of order <span class="process-math">\(n\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Int_LT" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Laplace Transform of Integral of <span class="process-math">\(f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prod_LT" class="internal"><span class="codenumber">6.3.3</span> <span class="title">Laplace Transform of <span class="process-math">\(t^{n}f(t)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-scale_LT" class="internal"><span class="codenumber">6.3.4</span> <span class="title">The Change of Scale Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-frac_LT" class="internal"><span class="codenumber">6.3.5</span> <span class="title">Laplace Transform of <span class="process-math">\(\frac{1}{t}f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesB.html" class="internal"><span class="codenumber">6.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Solution of Differential Equations by Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-usf_LT1" class="internal"><span class="codenumber">6.5.1</span> <span class="title">Unit Step Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-ssp_LT" class="internal"><span class="codenumber">6.5.2</span> <span class="title">Second-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-pf_LT" class="internal"><span class="codenumber">6.5.3</span> <span class="title">Priodic Functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-conv_LT" class="internal"><span class="codenumber">6.5.4</span> <span class="title">Convolution Theorem</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesC.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_sixth.html" class="internal"><span class="codenumber">6.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_seventh.html" class="internal"><span class="codenumber">7</span> <span class="title">Partial Differential Equation (PDE)</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html" class="internal"><span class="codenumber">7.1</span> <span class="title">1D Wave Equation in Stretched String</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-sol_vs" class="internal"><span class="codenumber">7.1.1</span> <span class="title">Solution of Wave Equation for Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-dalembert" class="internal"><span class="codenumber">7.1.2</span> <span class="title">D’Alembert’s Solution of Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwaveeqn" class="internal"><span class="codenumber">7.1.3</span> <span class="title">Two Dimensional Wave Equation for Vibrating Membrane</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwave_sol" class="internal"><span class="codenumber">7.1.4</span> <span class="title">Solution of Two Dimensional Wave Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-rect_memb" class="internal"><span class="codenumber">7.1.4.1</span> <span class="title">Rectangular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-cir_memb" class="internal"><span class="codenumber">7.1.4.2</span> <span class="title">Circular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-3D_wave" class="internal"><span class="codenumber">7.1.4.3</span> <span class="title">Three Dimensional Wave Equation</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesA.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Heat Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-1D_heat" class="internal"><span class="codenumber">7.3.1</span> <span class="title">1D Equation of Heat Flow</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_0ed" class="internal"><span class="codenumber">7.3.1.1</span> <span class="title">If ends of a bar are at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_inslbar" class="internal"><span class="codenumber">7.3.1.2</span> <span class="title">If ends of the bar are insulated</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_u0" class="internal"><span class="codenumber">7.3.1.3</span> <span class="title">If one end of a bar at temperature <span class="process-math">\(u_{o}\)</span> and the other at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_infbar" class="internal"><span class="codenumber">7.3.1.4</span> <span class="title">Temperature in an infinite bar</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_heat" class="internal"><span class="codenumber">7.3.2</span> <span class="title">Two Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-Lapleqn" class="internal"><span class="codenumber">7.3.3</span> <span class="title">Laplace’s Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_lapleqn" class="internal"><span class="codenumber">7.3.4</span> <span class="title">Two Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_cartsn" class="internal"><span class="codenumber">7.3.4.1</span> <span class="title">In Cartesian Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_ccylnd" class="internal"><span class="codenumber">7.3.4.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_heat" class="internal"><span class="codenumber">7.3.5</span> <span class="title">Three Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_lapleq" class="internal"><span class="codenumber">7.3.6</span> <span class="title">Three Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplRect" class="internal"><span class="codenumber">7.3.6.1</span> <span class="title">In Rectangular Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl" class="internal"><span class="codenumber">7.3.6.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_lalpsph" class="internal"><span class="codenumber">7.3.6.3</span> <span class="title">In Spherical Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesB.html" class="internal"><span class="codenumber">7.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_seventh.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A</span> <span class="title">List of Symbols</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B</span> <span class="title">The partial differential equation</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="backmatter-6.html" class="internal"><span class="title">Index</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="refs-list.html" class="internal"><span class="title">References</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-8.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec_first-intro"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">1.1</span><span class="space"> </span><span class="title">Vector Algebra</span>
+</h2>
+<section class="introduction" id="sec_first-intro-2"><div class="para" id="sec_first-intro-2-1"> The familiar operations of addition, subtraction,  and multiplication in the algebra of numbers are also capable of getting extension in an algebra of vectors.<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsection" id="subsec_addvec-subsection"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.1</span><span class="space"> </span><span class="title">Addition of Vectors</span>
+</h3>
+<section class="introduction" id="subsec_addvec-subsection-2"><div class="para logical" id="subsec_addvec-subsection-2-1">
+<div class="para">A vector whose effect is same as that of a set of two vectors is called the sum  or the resultant of the given  vectors. Let  <span class="process-math">\(\vec{OP} = \vec{a}\)</span> and <span class="process-math">\(\vec{PQ} = \vec{b}\)</span> as shown in <a href="sec_first-intro.html#fig-vector2a" class="xref" data-knowl="./knowl/xref/fig-vector2a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.1.(a)">Figure 1.1.1.(a)</a>, then the vector <span class="process-math">\(\vec{OQ}\)</span> is called the sum of <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\text{.}\)</span> i.e.,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2a.html" id="subsec_addvec-subsection-2-1-7">
+\begin{align*}
+\vec{OP} +\vec{PQ} \amp = \vec{OQ} \\
+\vec{a} + \vec{b} \amp = \vec{r} 
+\end{align*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec_addvec-subsection-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="paragraphs" id="subsec_addvec-subsection-2-2"><h4 class="heading"><span class="title">Properties.</span></h4>
+<figure class="figure figure-like" id="subsec_addvec-subsection-2-2-2"><div class="sidebyside"><div class="sbsrow" style="margin-left:1.666666666666667%;margin-right:1.666666666666667%;">
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector2a"><img src="external/fig2a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.1.(a)"><a href="#fig-vector2a" title="Copy heading and permalink for Figure 1.1.1.(a)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector2b"><img src="external/fig2b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.1.(b)"><a href="#fig-vector2b" title="Copy heading and permalink for Figure 1.1.1.(b)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector2c"><img src="external/fig2c.png" class="contained"><figcaption><span class="codenumber">(c)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.1.(c)"><a href="#fig-vector2c" title="Copy heading and permalink for Figure 1.1.1.(c)">🔗</a></div></figcaption></figure></div>
+</div></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.1<span class="period">.</span></span><span class="space"> </span>Vectors Addition<div class="autopermalink" data-description="Figure 1.1.1"><a href="#subsec_addvec-subsection-2-2-2" title="Copy heading and permalink for Figure 1.1.1">🔗</a></div></figcaption></figure><div class="para logical" id="subsec_addvec-subsection-2-2-3">
+<ol class="lower-alpha ol-marker-1" id="subsec_addvec-subsection-2-2-3-1">
+<li id="subsec_addvec-subsection-2-2-3-1-1">
+<div class="para" id="p-derived-subsec_addvec-subsection-2-2-3-1-1">
+<dfn class="terminology">Commutative law:</dfn><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2b.html ./knowl/xref/eqn-2a.html ./knowl/xref/eqn-2b.html">
+\begin{equation*}
+\vec{a} + \vec{b} = \vec{b} + \vec{a}
+\end{equation*}
+</div>Let  <span class="process-math">\(\vec{OA} = \vec{a}\)</span>  and <span class="process-math">\(\vec{OB} = \vec{b}\)</span> be the adjacent sides of a parallelogram of diagonal vector <span class="process-math">\(\vec{OC}\)</span> as shown in <a href="sec_first-intro.html#fig-vector2b" class="xref" data-knowl="./knowl/xref/fig-vector2b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.1.(b)">Figure 1.1.1.(b)</a>, then<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2b.html ./knowl/xref/eqn-2a.html ./knowl/xref/eqn-2b.html" id="eqn-2a">
+\begin{equation}
+\vec{a} + \vec{b} = \vec{OA} + \vec{AC} = \vec{OC}\tag{1.1.1}
+\end{equation}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2b.html ./knowl/xref/eqn-2a.html ./knowl/xref/eqn-2b.html" id="eqn-2b">
+\begin{equation}
+\text{also,} \quad \vec{b} + \vec{a}  = \vec{OB} + \vec{BC} = \vec{OC} \tag{1.1.2}
+\end{equation}
+</div>from <a href="sec_first-intro.html#eqn-2a" class="xref" data-knowl="./knowl/xref/eqn-2a.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.1">(1.1.1)</a> and <a href="sec_first-intro.html#eqn-2b" class="xref" data-knowl="./knowl/xref/eqn-2b.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.2">(1.1.2)</a>, we have -<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2b.html ./knowl/xref/eqn-2a.html ./knowl/xref/eqn-2b.html">
+\begin{equation*}
+\vec{a} + \vec{b} = \vec{b} + \vec{a}
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item a"><a href="#subsec_addvec-subsection-2-2-3-1-1" title="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="subsec_addvec-subsection-2-2-3-1-2">
+<div class="para" id="p-derived-subsec_addvec-subsection-2-2-3-1-2">
+<dfn class="terminology">Associative law:</dfn><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2c.html ./knowl/xref/eqn-2c.html ./knowl/xref/eqn-2d.html">
+\begin{equation*}
+\vec{a} + (\vec{b} + \vec{c}) = (\vec{a} + \vec{b}) + \vec{c}
+\end{equation*}
+</div>Let  <span class="process-math">\(\vec{OA} = \vec{a}\text{,}\)</span> <span class="process-math">\(\vec{AB} = \vec{b}\text{,}\)</span>  and <span class="process-math">\(\vec{BC} = \vec{c}\)</span> as shown in <a href="sec_first-intro.html#fig-vector2c" class="xref" data-knowl="./knowl/xref/fig-vector2c.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.1.(c)">Figure 1.1.1.(c)</a>, then<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2c.html ./knowl/xref/eqn-2c.html ./knowl/xref/eqn-2d.html" id="eqn-2c">
+\begin{equation}
+\vec{a} + (\vec{b}+\vec{c}) =  \vec{OA} + (\vec{AB} + \vec{BC}) =	\vec{OA} + \vec{AC} 	= \vec{OC}\tag{1.1.3}
+\end{equation}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2c.html ./knowl/xref/eqn-2c.html ./knowl/xref/eqn-2d.html" id="eqn-2d">
+\begin{equation}
+\text{also,}\quad	(\vec{a} + \vec{b})+\vec{c} =  (\vec{OA} + \vec{AB}) + \vec{BC} =	\vec{OB} + \vec{BC} = \vec{OC} \tag{1.1.4}
+\end{equation}
+</div>from <a href="sec_first-intro.html#eqn-2c" class="xref" data-knowl="./knowl/xref/eqn-2c.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.3">(1.1.3)</a> and <a href="sec_first-intro.html#eqn-2d" class="xref" data-knowl="./knowl/xref/eqn-2d.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.4">(1.1.4)</a>, we have -<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector2c.html ./knowl/xref/eqn-2c.html ./knowl/xref/eqn-2d.html">
+\begin{equation*}
+\vec{a} + (\vec{b} + \vec{c}) = (\vec{a} + \vec{b}) + \vec{c}
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item b"><a href="#subsec_addvec-subsection-2-2-3-1-2" title="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec_addvec-subsection-2-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Properties"><a href="#subsec_addvec-subsection-2-2" title="Copy heading and permalink for Paragraphs: Properties">🔗</a></div></section></section><section class="subsubsection" id="subsubsec_subvec"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.1.1.1</span><span class="space"> </span><span class="title">Subtraction of Vectors</span>
+</h4>
+<div class="para logical" id="subsubsec_subvec-2">
+<div class="para">The subtraction of a vector <span class="process-math">\(\vec{b}\)</span>  from <span class="process-math">\(\vec{a}\)</span> is the addition of a negative vector of <span class="process-math">\(\vec{b}\)</span>  (i.e., <span class="process-math">\(-\vec{b}\)</span> ) to <span class="process-math">\(\vec{a}\text{,}\)</span> i.e.,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec{a} - \vec{b} = \vec{a} + (-\vec{b})
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_subvec-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsubsection 1.1.1.1: Subtraction of Vectors"><a href="#subsubsec_subvec" title="Copy heading and permalink for Subsubsection 1.1.1.1: Subtraction of Vectors">🔗</a></div></section><section class="subsubsection" id="subsubsec_mltvec"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.1.1.2</span><span class="space"> </span><span class="title">Scalar Multiplication of a Vector</span>
+</h4>
+<div class="para" id="subsubsec_mltvec-2">Let a vector  <span class="process-math">\(\vec{a}\)</span> is multiplied by any real positive number <span class="process-math">\(n\text{,}\)</span>  then the product <span class="process-math">\(n \vec{a}\)</span> is a vector whose magnitude is <span class="process-math">\(n\)</span> times as that of <span class="process-math">\(\vec{a}\)</span> and its direction is the same as <span class="process-math">\(\vec{a}\text{.}\)</span> If <span class="process-math">\(n\)</span> is a negative number then the direction of <span class="process-math">\(n \vec{a}\)</span> is opposite to <span class="process-math">\(\vec{a}\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_mltvec-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec_mltvec-3">
+<div class="para">If <span class="process-math">\(\hat{a}\)</span> is a unit vector in the direction of <span class="process-math">\(\vec{a}\)</span> then, we have</div>
+<ol class="lower-alpha ol-marker-1" id="subsubsec_mltvec-3-3">
+<li id="subsubsec_mltvec-3-3-1">
+<div class="para" id="p-derived-subsubsec_mltvec-3-3-1"><span class="process-math">\(\displaystyle \vec{a} = |a| \hat{a}\)</span></div>
+<div class="autopermalink" data-description="Item a"><a href="#subsubsec_mltvec-3-3-1" title="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="subsubsec_mltvec-3-3-4">
+<div class="para" id="p-derived-subsubsec_mltvec-3-3-4"><span class="process-math">\(\displaystyle (k+l)\vec{a} = (k+l)a \hat{a}  = k a \hat{a} + l a \hat{a} = k \vec{a} + l \vec{a}\)</span></div>
+<div class="autopermalink" data-description="Item b"><a href="#subsubsec_mltvec-3-3-4" title="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="subsubsec_mltvec-3-3-7">
+<div class="para" id="p-derived-subsubsec_mltvec-3-3-7"><span class="process-math">\(\displaystyle k(\vec{a} + \vec{b}) = k \vec{a} + k\vec{b}\)</span></div>
+<div class="autopermalink" data-description="Item c"><a href="#subsubsec_mltvec-3-3-7" title="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+<li id="subsubsec_mltvec-3-3-8">
+<div class="para" id="p-derived-subsubsec_mltvec-3-3-8"><span class="process-math">\(\displaystyle k(l\vec{a}) = (k l) \vec{a}\)</span></div>
+<div class="autopermalink" data-description="Item d"><a href="#subsubsec_mltvec-3-3-8" title="Copy heading and permalink for Item d">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_mltvec-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsubsection 1.1.1.2: Scalar Multiplication of a Vector"><a href="#subsubsec_mltvec" title="Copy heading and permalink for Subsubsection 1.1.1.2: Scalar Multiplication of a Vector">🔗</a></div></section><section class="subsubsection" id="subsubsec_compntvec"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.1.1.3</span><span class="space"> </span><span class="title">Components of a Vector</span>
+</h4>
+<div class="para" id="subsubsec_compntvec-2">Any vector <span class="process-math">\(\vec{r}\)</span> in a space can be resolved into three rectangular components. Let the position vector of a point <span class="process-math">\(P (x,y,z)\)</span>  be <span class="process-math">\(\vec{OP}= \vec{r}\text{,}\)</span> the diagonal vector of a parallelopiped and <span class="process-math">\(\hat{i}\text{,}\)</span> <span class="process-math">\(\hat{j}\text{,}\)</span> and <span class="process-math">\(\hat{k}\)</span> are the unit vectors along <span class="process-math">\(OX, OY\)</span> and <span class="process-math">\(OZ\)</span>  axes, respectively so that <span class="process-math">\(\vec{OA} = x \hat{i}\text{,}\)</span> <span class="process-math">\(\vec{OB} = y \hat{j}\text{,}\)</span> and <span class="process-math">\(\vec{OC}= z \hat{k}\text{,}\)</span> the rectangular components of <span class="process-math">\(\vec{r}\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_compntvec-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec_compntvec-3">
+<div class="displaymath process-math" id="subsubsec_compntvec-3-1">
+\begin{align*}
+\text{Now,}\quad \vec{r} \amp = \vec{OP} = (\vec{OF} + \vec{FP})\\
+\amp  = (\vec{OA} + \vec{AF}) + \vec{FP}= \vec{OA} + \vec{OB} + \vec{OC}  \\
+\amp = x \hat{i} + y \hat{j} + z \hat{k}.
+\end{align*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_compntvec-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="subsubsec_compntvec-4"><div class="sidebyside"><div class="sbsrow" style="margin-left:1.666666666666667%;margin-right:1.666666666666667%;">
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector3a"><img src="external/fig3a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.2.(a)"><a href="#fig-vector3a" title="Copy heading and permalink for Figure 1.1.2.(a)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector3b"><img src="external/fig3b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.2.(b)"><a href="#fig-vector3b" title="Copy heading and permalink for Figure 1.1.2.(b)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:31.0344827586207%;"><figure class="figure figure-like" id="fig-vector3c"><img src="external/fig3c.png" class="contained"><figcaption><span class="codenumber">(c)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.2.(c)"><a href="#fig-vector3c" title="Copy heading and permalink for Figure 1.1.2.(c)">🔗</a></div></figcaption></figure></div>
+</div></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.2<span class="period">.</span></span><span class="space"> </span>Components of a vector<div class="autopermalink" data-description="Figure 1.1.2"><a href="#subsubsec_compntvec-4" title="Copy heading and permalink for Figure 1.1.2">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec_compntvec-5">
+<div class="para">The magnitude of <span class="process-math">\(\vec{r}\)</span> is given by</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3a.html">
+\begin{equation*}
+r^{2} = OP^{2} = OF^{2} + FP^{2} = (OA^{2} + AF^{2}) + FP^{2} = OA^{2} + OB^{2} + OC^{2}  
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3a.html">
+\begin{equation*}
+= x^{2}+y^{2}+z^{2}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3a.html">
+\begin{equation*}
+\therefore \quad  \vert\vec{r}\vert =  OP = \sqrt{x^{2}+y^{2}+z^{2}}
+\end{equation*}
+</div>
+<div class="para">Now, If <span class="process-math">\(\vec{OP}\)</span> makes angles <span class="process-math">\(\alpha\text{,}\)</span> <span class="process-math">\(\beta\text{,}\)</span> and <span class="process-math">\(\gamma\)</span> with <span class="process-math">\(OX, OY\text{,}\)</span> and <span class="process-math">\(OZ\)</span>  axes, respectively, as shown in <a href="sec_first-intro.html#fig-vector3a" class="xref" data-knowl="./knowl/xref/fig-vector3a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.2.(a)">Figure 1.1.2.(a)</a>, then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3a.html" id="subsubsec_compntvec-5-12">
+\begin{align*}
+x  \amp  = r cos\alpha\\
+y  \amp  = r cos\beta\\
+z  \amp  = r cos\gamma \\
+Hence, \quad cos\alpha = \dfrac{x}{r} \amp  = \dfrac{x}{\sqrt{x^{2}+y^{2}+z^{2}}} =l \\
+or, \quad \cos\beta = \dfrac{y}{r}  \amp = \dfrac{y}{\sqrt{x^{2}+y^{2}+z^{2}}} = m \\
+or, \quad \cos\gamma = \dfrac{z}{r}  \amp = \dfrac{z}{\sqrt{x^{2}+y^{2}+z^{2}}} = n. 
+\end{align*}
+</div>
+<div class="para">The quantities <span class="process-math">\(\cos\alpha\text{,}\)</span> <span class="process-math">\(\cos\beta\text{,}\)</span>  and <span class="process-math">\(\cos\gamma\)</span> are called direction cosines of <span class="process-math">\(\vec{r}\text{.}\)</span> Obviously,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3a.html">
+\begin{equation*}
+r^{2}  =  x^{2}+y^{2}+z^{2} =  r^{2}(cos^{2}\alpha+ cos^{2}\beta + cos^{2}\gamma) =r^{2} (l^{2}+m^{2}+n^{2})
+\end{equation*}
+</div>
+<div class="para"><span class="process-math">\(\therefore  \quad  l^{2}+m^{2}+n^{2} = 1\text{.}\)</span></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec_compntvec-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsubsection 1.1.1.3: Components of a Vector"><a href="#subsubsec_compntvec" title="Copy heading and permalink for Subsubsection 1.1.1.3: Components of a Vector">🔗</a></div></section><div class="autopermalink" data-description="Subsection 1.1.1: Addition of Vectors"><a href="#subsec_addvec-subsection" title="Copy heading and permalink for Subsection 1.1.1: Addition of Vectors">🔗</a></div></section><section class="subsection" id="subsec-dbetpnts"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.2</span><span class="space"> </span><span class="title">Distance between two points</span>
+</h3>
+<div class="para logical" id="subsec-dbetpnts-2">
+<div class="para">Let <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\)</span> are the position vectors of two points A and B, as shown in <a href="sec_first-intro.html#fig-vector3b" class="xref" data-knowl="./knowl/xref/fig-vector3b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.2.(b)">Figure 1.1.2.(b)</a>, whose coordinates are given as <span class="process-math">\((x_{1}, y_{1}, z_{1})\)</span> and <span class="process-math">\((x_{2}, y_{2}, z_{2}),\)</span> respectively then <span class="process-math">\(\vec{a} = (x_{1}\hat{i}, y_{1}\hat{j}, z_{1}\hat{k})\)</span> and <span class="process-math">\(\vec{b} = (x_{2}\hat{i}, y_{2}\hat{j}, z_{2}\hat{k})\text{.}\)</span> From <a href="sec_first-intro.html#fig-vector3b" class="xref" data-knowl="./knowl/xref/fig-vector3b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.2.(b)">Figure 1.1.2.(b)</a>, <span class="process-math">\(\vec{OA}+ \vec{AB} =  \vec{OB}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3b.html ./knowl/xref/fig-vector3b.html">
+\begin{equation*}
+\therefore \quad \vec{AB} = \vec{OB} - \vec{OA} = \vec{b} - \vec{a} = (x_{2}-x_{1})\hat{i} 
++ (y_{2}-y_{1})\hat{j} + (z_{2}-z_{1})\hat{k}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3b.html ./knowl/xref/fig-vector3b.html">
+\begin{equation*}
+\text{hence,}\quad AB = \vert\vec{AB}\vert = \sqrt{[(x_{2}-x_{1})^{2} +(y_{2}-y_{1})^{2}+(z_{2}-z_{1})^{2}]}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dbetpnts-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.2: Distance between two points"><a href="#subsec-dbetpnts" title="Copy heading and permalink for Subsection 1.1.2: Distance between two points">🔗</a></div></section><section class="subsection" id="subsec-lineseg"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.3</span><span class="space"> </span><span class="title">Dividing the line segments</span>
+</h3>
+<div class="para logical" id="subsec-lineseg-2">
+<div class="para">Let the point P divides the line AB in the ratio of <span class="process-math">\(m:n\text{.}\)</span> If <span class="process-math">\(\vec{a}\)</span> <span class="process-math">\(\vec{b}\)</span> and be the position vectors of points A and B, respectively then  the position vector of point P is determined as <span class="process-math">\(\vec{OA} = \vec{a}\)</span> and <span class="process-math">\(\vec{OB}= \vec{b}\text{.}\)</span> Since point P divides the line AB in the ratio of <span class="process-math">\(m:n\text{,}\)</span> as shown in <a href="sec_first-intro.html#fig-vector3c" class="xref" data-knowl="./knowl/xref/fig-vector3c.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.2.(c)">Figure 1.1.2.(c)</a>, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-vector3c.html" id="subsec-lineseg-2-8">
+\begin{align*}
+\dfrac{\vec{AP}}{\vec{PB}} \amp = \dfrac{m}{n}\\
+\text{or,} \quad  n \vec{AP}  \amp = m \vec{PB}\\
+\text{or,} \quad  n\big (\vec{OP}-\vec{OA}\big) \amp = m \big (\vec{OB}-\vec{OP}\big)\\
+\text{or,} \quad  (m + n)\vec{OP}\amp = m\vec{OB}+n\vec{OA}\\
+\text{or,} \quad \vec{OP}  \amp =  \frac{n\vec{a}+m\vec{b}}{m+n} 
+\end{align*}
+</div>
+<div class="para"><article class="corollary theorem-like" id="cor-midlineseg"><h4 class="heading">
+<span class="type">Corollary</span><span class="space"> </span><span class="codenumber">1.1.3</span><span class="period">.</span>
+</h4>
+<div class="para" id="cor-midlineseg-1-1">If P be the mid - point of line AB, then <span class="process-math">\(m = n\)</span>   and <span class="process-math">\(\vec{OP}  
+=\frac{1}{2} (\vec{a}+\vec{b})\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#cor-midlineseg-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Corollary 1.1.3"><a href="#cor-midlineseg" title="Copy heading and permalink for Corollary 1.1.3">🔗</a></div></article></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lineseg-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.3: Dividing the line segments"><a href="#subsec-lineseg" title="Copy heading and permalink for Subsection 1.1.3: Dividing the line segments">🔗</a></div></section><section class="subsection" id="subsec-lincombvects"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.4</span><span class="space"> </span><span class="title">Linear Combination of Vectors</span>
+</h3>
+<div class="para logical" id="subsec-lincombvects-2">
+<div class="para">Let <span class="process-math">\(\vec{v_{1}},\vec{v_{2}},\vec{v_{3}},\cdots,\vec{v_{n}}\)</span> be the vectors of the same order, then a new vector <span class="process-math">\(\vec{v}\)</span> is said to be the linear combination of these vectors if there exists scalars <span class="process-math">\(k_{1},k_{2}, k_{3}, \cdots,  k_{n}\text{,}\)</span> such that</div>
+<div class="displaymath process-math" id="eqn-lincombvec1">
+\begin{equation}
+\vec{v} = k_{1}\vec{v_{1}} + k_{2}\vec{v_{2}} + k_{3}\vec{v_{3}} + \cdots + k_{n}\vec{v_{n}}\tag{1.1.5}
+\end{equation}
+</div>
+<div class="para">A set of n vectors  is said to be linearly dependent, if there exists <span class="process-math">\(n\)</span> scalars <span class="process-math">\(k_{1},k_{2}, k_{3}, \cdots, k_{n}\text{,}\)</span> not all zero (i.e. at least one k’s  is non - zero), such that</div>
+<div class="displaymath process-math" id="eqn-lincombvec2">
+\begin{equation}
+k_{1}\vec{v_{1}} + k_{2}\vec{v_{2}} + k_{3}\vec{v_{3}} +  \cdots,+ k_{n}\vec{v_{n}} = \vec{O} \tag{1.1.6}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lincombvects-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-lincombvects-3">
+<div class="para">where <span class="process-math">\(\vec{O}\)</span> is a null vector. In equation <a href="sec_first-intro.html#eqn-lincombvec2" class="xref" data-knowl="./knowl/xref/eqn-lincombvec2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.6">(1.1.6)</a>, if all the k’s are zero, then the vectors <span class="process-math">\(\vec{v_{1}},\vec{v_{2}},\vec{v_{3}},\cdots,\vec{v_{n}}\)</span> are linearly independent. For linearly dependent vectors, suppose <span class="process-math">\(k_{n}\)</span> be one of the non - zero scalar, then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-lincombvec2.html">
+\begin{equation*}
+k_{n}\vec{v_{n}} = - k_{1}\vec{v_{1}} - k_{2}\vec{v_{2}} + k_{3}\vec{v_{3}} +  \cdots,+ k_{n-1}\vec{v}_{n-1}  
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-lincombvec2.html">
+\begin{equation*}
+\text{or,} \quad \vec{v_{n}} = \lambda_{1}\vec{v_{1}}+\lambda_{2}\vec{v_{2}} + \lambda_{3}\vec{v_{3}} + \cdots\lambda_{n-1}\vec{v_{n-1}}
+\end{equation*}
+</div>
+<div class="para">
+<span class="process-math">\(\because\)</span>  <span class="process-math">\(\lambda_{i} = -\frac{k_{i}}{k_{n}} \)</span> = linear combination of (n-1) vectors <span class="process-math">\(\vec{v_{1}}{,}\vec{v_{2}}{,}\vec{v_{3}}{,}\cdots{,} \vec{v}_{n-1}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lincombvects-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-bvec"><div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="external/fig4.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.4<span class="period">.</span></span><span class="space"> </span>Basic Vectors<div class="autopermalink" data-description="Figure 1.1.4"><a href="#fig-bvec" title="Copy heading and permalink for Figure 1.1.4">🔗</a></div></figcaption></figure><div class="para" id="subsec-lincombvects-5">Thus <span class="process-math">\(n\)</span> vectors are linearly dependent, if any one of them can be expressed as a linear combination of the remaining (n-1) vectors. The vectors <span class="process-math">\(\vec{v_{1}},\vec{v_{2}},\vec{v_{3}}, 
+\cdots,\vec{v_{n}}\)</span> of equation <a href="sec_first-intro.html#eqn-lincombvec1" class="xref" data-knowl="./knowl/xref/eqn-lincombvec1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.5">(1.1.5)</a> form a base or basis for all the vectors in <span class="process-math">\(n\)</span> - space. Hence these vectors are called the <dfn class="terminology">Basis Vectors</dfn>,  i.e., any vectors lying in the given space can be expressed in terms of these basis vectors <em class="emphasis">basis vectors</em>. For example, suppose <span class="process-math">\(\vec{A}\text{,}\)</span> <span class="process-math">\(\vec{B}\text{,}\)</span> and <span class="process-math">\(\vec{C}\)</span> are any three non-zero and non-parallel vectors, and there exists the scalars  <span class="process-math">\(l\text{,}\)</span> <span class="process-math">\(m\text{,}\)</span> and <span class="process-math">\(n\)</span> such that <span class="process-math">\(\vec{D} = l\vec{A}+m\vec{B}+n\vec{C}\text{,}\)</span> then <span class="process-math">\(\vec{D}\)</span> is a linear combination of vectors<span class="process-math">\(\vec{A}\text{,}\)</span> <span class="process-math">\(\vec{B}\text{,}\)</span> and <span class="process-math">\(\vec{C}\)</span> in three dimensional space. Where <span class="process-math">\(l\text{,}\)</span> <span class="process-math">\(m\text{,}\)</span> and <span class="process-math">\(n\)</span> are components of a <span class="process-math">\(\vec{D}\)</span> and <span class="process-math">\(\vec{A}\text{,}\)</span> <span class="process-math">\(\vec{B}\text{,}\)</span> and <span class="process-math">\(\vec{C}\)</span> form the basis vectors. In space (or plane) it is advantageous to choose the basis for the vectors as perpendicular vector each of unit length. These vectors are denoted by <span class="process-math">\(\vec{i}\text{,}\)</span> <span class="process-math">\(\vec{j}\text{,}\)</span> and <span class="process-math">\(\vec{k}\)</span> and their common foot by <span class="process-math">\(O\text{.}\)</span> The lines determined by <span class="process-math">\(\vec{i}\text{,}\)</span> <span class="process-math">\(\vec{j}\text{,}\)</span> and <span class="process-math">\(\vec{k}\)</span> are the <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\)</span> and <span class="process-math">\(z\)</span> axes, respectively. Any  vector <span class="process-math">\(\vec{r}\)</span> in a space with foot at O, as shown in <a href="sec_first-intro.html#fig-bvec" class="xref" data-knowl="./knowl/xref/fig-bvec.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.4">Figure 1.1.4</a>, can  be expressed as  a  linear combination of the basis vectors <span class="process-math">\(\vec{i}\text{,}\)</span> <span class="process-math">\(\vec{j}\text{,}\)</span> and <span class="process-math">\(\vec{k}\text{,}\)</span> such that <span class="process-math">\(\vec{r}= x\vec{i}+y\vec{j}+z\vec{k}\text{.}\)</span> .<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lincombvects-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-lincombvects-6">
+<em class="alert">Basis Vectors</em> are a set of linearly independent vectors that span a vector space. A vector space can have many different bases, but any two bases of the same vector space have the same number of vectors, which is known as the dimension of the vector space. For example, in two-dimensional space, the standard basis vectors are (1, 0) and (0, 1), which are perpendicular to each other and span the entire space. Any vector in the plane can be written as a linear combination of these two vectors. Similarly, in three-dimensional space, the standard basis vectors are (1, 0, 0), (0, 1, 0), and (0, 0, 1), which are mutually orthogonal and span the entire space. Any vector in three-dimensional space can be expressed as a linear combination of these three vectors.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lincombvects-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.4: Linear Combination of Vectors"><a href="#subsec-lincombvects" title="Copy heading and permalink for Subsection 1.1.4: Linear Combination of Vectors">🔗</a></div></section><article class="example example-like" id="sec_first-intro-7"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.5</span><span class="period">.</span>
+</h3>
+<div class="para" id="sec_first-intro-7-1-1">Examine whether the vectors <span class="process-math">\(\hat{i}-3\hat{j}+2\hat{k}\text{,}\)</span> <span class="process-math">\(2\hat{i}-4\hat{j}-\hat{k}\text{,}\)</span> and <span class="process-math">\(3\hat{i}+2\hat{j}-\hat{k}\)</span> are linearly independent or dependent.<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-7-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions"><details id="sec_first-intro-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="sec_first-intro-7-2-1">Let <span class="process-math">\(\vec{a} = \hat{i}-3\hat{j}+2\hat{k}\text{,}\)</span> <span class="process-math">\(\vec{b} = 2\hat{i}-4\hat{j}-\hat{k}\text{,}\)</span> and <span class="process-math">\(\vec{c}=3\hat{i}+2\hat{j}-\hat{k}\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-7-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_first-intro-7-2-2">
+<div class="para">If these vectors are linearly dependent then <span class="process-math">\(l\vec{a} + m\vec{b}+ n\vec{c} =0\text{.}\)</span> where <span class="process-math">\(l, m, n\)</span>  are scalars, and at least one scalar being non-zero, i.e.,</div>
+<div class="displaymath process-math" id="sec_first-intro-7-2-2-3">
+\begin{align*}
+l( \hat{i}-3\hat{j}+2\hat{k}) + m(2\hat{i}-4\hat{j}-\hat{k}) + n(3\hat{i}+2\hat{j}-\hat{k}) \amp = 0\\
+\text{or,} \quad (l+2m+3n)\hat{i} + (-3l-4m+2n)\hat{j} + (2l-m-n)\hat{k}\amp =0
+\end{align*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-7-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_first-intro-7-2-3">
+<div class="para">Equating the coefficients of <span class="process-math">\(\hat{i}\text{,}\)</span> <span class="process-math">\(\hat{j}\text{,}\)</span> and <span class="process-math">\(\hat{k}\)</span> on both sides, we get-</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1i.html ./knowl/xref/eqn-1ii.html ./knowl/xref/eqn-1iii.html" id="eqn-1i">
+\begin{equation}
+l+2m+3n  =0\tag{1.1.7}
+\end{equation}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1i.html ./knowl/xref/eqn-1ii.html ./knowl/xref/eqn-1iii.html" id="eqn-1ii">
+\begin{equation}
+-3l-4m+2n  =0\tag{1.1.8}
+\end{equation}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1i.html ./knowl/xref/eqn-1ii.html ./knowl/xref/eqn-1iii.html" id="eqn-1iii">
+\begin{equation}
+\text{and} \quad 2l-m-n  =0 \tag{1.1.9}
+\end{equation}
+</div>
+<div class="para">From eqns. <a href="sec_first-intro.html#eqn-1i" class="xref" data-knowl="./knowl/xref/eqn-1i.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.7">(1.1.7)</a> and <a href="sec_first-intro.html#eqn-1ii" class="xref" data-knowl="./knowl/xref/eqn-1ii.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.8">(1.1.8)</a> we get-</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1i.html ./knowl/xref/eqn-1ii.html ./knowl/xref/eqn-1iii.html" id="sec_first-intro-7-2-3-9">
+\begin{align*}
+\frac{l}{4+12}\amp =\frac{m}{-9-2} =\frac{n}{-4+6} =\lambda \quad \text{(say)} \\
+\text{or,} \quad \frac{l}{16} \amp =\frac{m}{-11}=\frac{n}{2} =\lambda\\
+\text{or,}\quad l \amp =16\lambda, \quad m = -11	\lambda,\quad \text{and}\quad n =2\lambda 
+\end{align*}
+</div>
+<div class="para">substituting these values in eqn.<a href="sec_first-intro.html#eqn-1iii" class="xref" data-knowl="./knowl/xref/eqn-1iii.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.9">(1.1.9)</a> we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1i.html ./knowl/xref/eqn-1ii.html ./knowl/xref/eqn-1iii.html" id="sec_first-intro-7-2-3-11">
+\begin{align*}
+41\lambda \amp =0,\quad \Rightarrow \lambda  = 0, \\
+\therefore   \quad  l\amp =m  =n =0. 
+\end{align*}
+</div>
+<div class="para">Hence the vectors  are linearly independent.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-7-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 1.1.5.1"><a href="#sec_first-intro-7-2" title="Copy heading and permalink for Solution 1.1.5.1">🔗</a></div>
+</div></details></div>
+<div class="autopermalink" data-description="Example 1.1.5"><a href="#sec_first-intro-7" title="Copy heading and permalink for Example 1.1.5">🔗</a></div></article><article class="example example-like" id="sec_first-intro-8"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.6</span><span class="period">.</span>
+</h3>
+<div class="para" id="sec_first-intro-8-1-1">Prove that the vectors <span class="process-math">\(2\hat{i}+\hat{j}-3\hat{k}\text{,}\)</span> <span class="process-math">\(\hat{i}-4\hat{k}\text{,}\)</span> and <span class="process-math">\(4\hat{i}+3\hat{j}-\hat{k}\)</span> are linearly dependent.<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-8-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions"><details id="sec_first-intro-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="sec_first-intro-8-2-1">
+<div class="para">Let <span class="process-math">\(\vec{a} =2\hat{i}+\hat{j}-3\hat{k}\text{,}\)</span> <span class="process-math">\(\vec{b}= \hat{i}-4\hat{k}\text{,}\)</span> and <span class="process-math">\(\vec{c} 
+=4\hat{i}+3\hat{j}-\hat{k}\)</span> If these vectors are linearly dependent, then <span class="process-math">\(l\vec{a} + m\vec{b}+ n\vec{c} =0\)</span> where <span class="process-math">\(l, m, \text{and} n\)</span> are scalars and at least one scalar being not zero, i.e.,</div>
+<div class="displaymath process-math" id="sec_first-intro-8-2-1-6">
+\begin{align*}
+l(2\hat{i}+\hat{j}-3\hat{k}) + m(\hat{i}-4\hat{k}) + n(4\hat{i}+3\hat{j}-\hat{k}) \amp=0\\
+\text{or,} \quad (2l+m+4n)\hat{i}+(l+3n)\hat{j}+(-3l-4m-n)\hat{k} \amp =0
+\end{align*}
+</div>
+<div class="para">Equating the coefficients of <span class="process-math">\(\hat{i}\text{,}\)</span> <span class="process-math">\(\hat{j}\text{,}\)</span>  and <span class="process-math">\(\hat{k}\)</span> on both sides, we get-</div>
+<div class="displaymath process-math" id="sec_first-intro-8-2-1-10">
+\begin{align}
+2l+m+4n \amp =0\tag{1.1.10}\\
+l+0m+3n \amp =0 \tag{1.1.11}\\
+\text{and,} \quad -3l-4m-n \amp =0 \tag{1.1.12}
+\end{align}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-8-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_first-intro-8-2-2">
+<div class="para">From eqns. <a href="sec_first-intro.html#sec_first-intro-8-2-1-10" class="xref" data-knowl="./knowl/xref/eqn-1iv.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.10">(1.1.10)</a> and <a href="sec_first-intro.html#sec_first-intro-8-2-1-10" class="xref" data-knowl="./knowl/xref/eqn-1vi.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.12">(1.1.12)</a> we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-1iv.html ./knowl/xref/eqn-1vi.html ./knowl/xref/eqn-1v.html" id="sec_first-intro-8-2-2-3">
+\begin{align*}
+\frac{l}{-1+16}=\frac{m}{-12+2} =\frac{n}{-8+3} \amp = \lambda \quad \text{(say)}\\
+\text{or,} \quad \frac{l}{15} =\frac{m}{-10} =\frac{n}{-5} \amp=\lambda  \\
+\text{or,} \quad l=15\lambda, \quad  m = -10	\lambda, \quad \text{and} \quad n \amp =-5\lambda 
+\end{align*}
+</div>
+<div class="para">These values of <span class="process-math">\(l, m, n \)</span> satisfies the eqn.<a href="sec_first-intro.html#sec_first-intro-8-2-1-10" class="xref" data-knowl="./knowl/xref/eqn-1v.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.11">(1.1.11)</a>, hence for any set of scalars (all of them being not zero) of the given vectors <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> are linearly dependent.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-8-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 1.1.6.1"><a href="#sec_first-intro-8-2" title="Copy heading and permalink for Solution 1.1.6.1">🔗</a></div>
+</div></details></div>
+<div class="autopermalink" data-description="Example 1.1.6"><a href="#sec_first-intro-8" title="Copy heading and permalink for Example 1.1.6">🔗</a></div></article><section class="subsection" id="subsec-prodvect"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.5</span><span class="space"> </span><span class="title">Product of Two Vectors</span>
+</h3>
+<section class="introduction" id="subsec-prodvect-2"><div class="para" id="subsec-prodvect-2-1">There are two ways in which vectors are multiplied. The product of one of them is a scalar quantity, called a scalar product (or a dot product) and the other is a vector quantity, called a vector product (or a cross product).<div class="autopermalink" data-description="Paragraph"><a href="#subsec-prodvect-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsubsection" id="subsubsec-dotprod"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.1.5.1</span><span class="space"> </span><span class="title">Scalar or Dot Product</span>
+</h4>
+<figure class="figure figure-like" id="subsubsec-dotprod-2"><div class="sidebyside"><div class="sbsrow" style="margin-left:5%;margin-right:5%;">
+<div class="sbspanel top" style="width:38.8888888888889%;"><figure class="figure figure-like" id="fig-prodvect2a"><img src="external/fig5a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.7.(a)"><a href="#fig-prodvect2a" title="Copy heading and permalink for Figure 1.1.7.(a)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:50%;"><figure class="figure figure-like" id="fig-prodvect2b"><img src="external/fig5b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.7.(b)"><a href="#fig-prodvect2b" title="Copy heading and permalink for Figure 1.1.7.(b)">🔗</a></div></figcaption></figure></div>
+</div></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.7<span class="period">.</span></span><span class="space"> </span>Scalar product of two vectors<div class="autopermalink" data-description="Figure 1.1.7"><a href="#subsubsec-dotprod-2" title="Copy heading and permalink for Figure 1.1.7">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec-dotprod-3">
+<ol class="upper-roman ol-marker-2" id="subsubsec-dotprod-3-1">
+<li id="subsubsec-dotprod-3-1-1">
+<div class="para logical" id="subsubsec-dotprod-3-1-1-1">
+<div class="para">
+<dfn class="terminology">The scalar or dot product of two vectors</dfn> <span class="process-math">\(\vec{a}\text{,}\)</span> and <span class="process-math">\(\vec{b}\)</span> is denoted by <span class="process-math">\(\vec{a}. \vec{b}\)</span> and is defined as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec{a}\cdot {\vec{b}} = |\vec{a}|. |\vec{b}| \cos\theta= ab\cos\theta\text{,}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\theta\)</span> is the angle between <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-dotprod-3-1-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item I"><a href="#subsubsec-dotprod-3-1-1" title="Copy heading and permalink for Item I">🔗</a></div>
+</li>
+<li id="subsubsec-dotprod-3-1-2">
+<div class="para logical" id="subsubsec-dotprod-3-1-2-1">
+<div class="para">
+<dfn class="terminology">Geometrical Interpretation:</dfn>  Let <span class="process-math">\(\vec{OA} =\vec{a}\)</span> and <span class="process-math">\(\vec{OB} =\vec{b}\text{,}\)</span> as shown in <a href="sec_first-intro.html#fig-prodvect2a" class="xref" data-knowl="./knowl/xref/fig-prodvect2a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.7.(a)">Figure 1.1.7.(a)</a>, then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2a.html">
+\begin{equation*}
+\vec{a}\cdot {\vec{b}} =  \vec{OA}\cdot {\vec{OB}} = OA.OB \cos\theta = OA\cdot {ON}  
+\end{equation*}
+</div>
+<div class="para">
+<span class="process-math">\([\because \cos\theta= \frac{ON}{OB}]\)</span> = (length of <span class="process-math">\(\vec{a}\)</span>) (projection of <span class="process-math">\(\vec{b}\)</span>  along a <span class="process-math">\(\vec{a}\)</span>). The dot product of two vectors is the product of length of one of these vectors and the projection of another in the direction of the first.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-dotprod-3-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item II"><a href="#subsubsec-dotprod-3-1-2" title="Copy heading and permalink for Item II">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-dotprod-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsubsection 1.1.5.1: Scalar or Dot Product"><a href="#subsubsec-dotprod" title="Copy heading and permalink for Subsubsection 1.1.5.1: Scalar or Dot Product">🔗</a></div></section><section class="paragraphs" id="subsec-prodvect-4"><h4 class="heading"><span class="title">Properties:.</span></h4>
+<div class="para logical" id="subsec-prodvect-4-2">
+<ol class="lower-alpha ol-marker-1" id="subsec-prodvect-4-2-1">
+<li id="subsec-prodvect-4-2-1-1">
+<div class="para" id="p-derived-subsec-prodvect-4-2-1-1">
+<dfn class="terminology">Commutative Law:</dfn><div class="displaymath process-math" id="subsec-prodvect-4-2-1-1-2">
+\begin{align*}
+\vec{a}\cdot {\vec{b}} \amp = \vec{b}\cdot {\vec{a}}\\
+\because [\vec{a}\cdot {\vec{b}}\amp = ab\cos\theta] \quad \text{and} 
+[\vec{b}\cdot {\vec{a}} = ba\cos(-\theta) = ab\cos\theta ] \\
+\amp [\because \cos(-\theta) = \cos\theta ]\\
+\therefore \quad  \vec{a}\cdot {\vec{b}}\amp =\vec{b}\cdot {\vec{a}} 
+\end{align*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item a"><a href="#subsec-prodvect-4-2-1-1" title="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="subsec-prodvect-4-2-1-2">
+<div class="para" id="p-derived-subsec-prodvect-4-2-1-2">
+<dfn class="terminology">Distributive Law:</dfn><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2b.html">
+\begin{equation*}
+\vec{a}\cdot{(\vec{b}+\vec{c})}= \vec{a}\cdot {\vec{b}} + \vec{a}\cdot {\vec{c}}
+\end{equation*}
+</div>Let <span class="process-math">\(\vec{OA} =\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{OB} =\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{BC} =\vec{c}\)</span> as shown in <a href="sec_first-intro.html#fig-prodvect2b" class="xref" data-knowl="./knowl/xref/fig-prodvect2b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.7.(b)">Figure 1.1.7.(b)</a>, then<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2b.html">
+\begin{equation*}
+\vec{a}\cdot {\vec{b}} + \vec{a}\cdot {\vec{c}} = \vec{OA}\cdot {\vec{OB}} + \vec{OA}\cdot {\vec{BC}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2b.html">
+\begin{equation*}
+= OA\cdot{OM}+OA\cdot{MN} = OA(OM+MN) = OA.ON  
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2b.html">
+\begin{equation*}
+\vec{a}\cdot{(\vec{b}+\vec{c})}  =  \vec{OA}\cdot{(\vec{OB}+\vec{BC})} = \vec{OA}\cdot{\vec{OC}} = OA.ON
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-prodvect2b.html">
+\begin{equation*}
+\therefore   \quad \vec{a}\cdot{(\vec{b}+\vec{c})} = \vec{a}\cdot {\vec{b}} + \vec{a}\cdot {\vec{c}}
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item b"><a href="#subsec-prodvect-4-2-1-2" title="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="subsec-prodvect-4-2-1-3">
+<div class="para" id="p-derived-subsec-prodvect-4-2-1-3">
+<dfn class="terminology">Useful Results:</dfn>  If <span class="process-math">\(\hat{i}\text{,}\)</span> <span class="process-math">\(\hat{j}\text{,}\)</span> <span class="process-math">\(\hat{k}\text{,}\)</span> be the unit vector along <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> <span class="process-math">\(z\)</span> axes, respectively, then<div class="displaymath process-math" id="subsec-prodvect-4-2-1-3-8">
+\begin{align*}
+\hat{i}\cdot{\hat{i}} \amp = \hat{j}\cdot{\hat{j}} = \hat{k}\cdot{\hat{k}} 
+=1 \hspace{1cm}  \because \theta = 0^{o}\\
+\hat{i}\cdot{\hat{j}} \amp  = \hat{j}\cdot{\hat{k}}  = \hat{k}\cdot{\hat{i}} 
+= 0 \hspace{1cm} \because \theta = 90^{o}
+\end{align*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item c"><a href="#subsec-prodvect-4-2-1-3" title="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-prodvect-4-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Properties:"><a href="#subsec-prodvect-4" title="Copy heading and permalink for Paragraphs: Properties:">🔗</a></div></section><section class="subsubsection" id="subsubsec-crosprod"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.1.5.2</span><span class="space"> </span><span class="title">Vector or Cross Product</span>
+</h4>
+<figure class="figure figure-like" id="subsubsec-crosprod-2"><div class="sidebyside"><div class="sbsrow" style="margin-left:5%;margin-right:5%;">
+<div class="sbspanel top" style="width:44.4444444444444%;"><figure class="figure figure-like" id="fig-crosprod2a"><img src="external/fig6a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.8.(a)"><a href="#fig-crosprod2a" title="Copy heading and permalink for Figure 1.1.8.(a)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:44.4444444444444%;"><figure class="figure figure-like" id="fig-crosprod2b"><img src="external/fig6b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.8.(b)"><a href="#fig-crosprod2b" title="Copy heading and permalink for Figure 1.1.8.(b)">🔗</a></div></figcaption></figure></div>
+</div></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.8<span class="period">.</span></span><span class="space"> </span>Vector product of two vectors<div class="autopermalink" data-description="Figure 1.1.8"><a href="#subsubsec-crosprod-2" title="Copy heading and permalink for Figure 1.1.8">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec-crosprod-3">
+<ol class="upper-roman ol-marker-2" id="subsubsec-crosprod-3-1">
+<li id="subsubsec-crosprod-3-1-1">
+<div class="para" id="p-derived-subsubsec-crosprod-3-1-1">The vector or cross product of two vectors <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\)</span> is denoted by <span class="process-math">\(\vec{a} \times\vec{b}\)</span> and is defined as<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2a.html" id="subsubsec-crosprod-3-1-1-4">
+\begin{align*}
+\vec{a} \times \vec{b} \amp = \mid{\vec{a}}\mid \mid{\vec{b}}\mid \sin\theta \cdot{\hat {n}} 
+= ab\sin\theta {\hat{n}}
+\end{align*}
+</div>where <span class="process-math">\(\theta\)</span> is the anlge between <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\({\hat{n}}\)</span> is an unit vector perpendicular to the plane made by vectors <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\)</span> and is representing the direction of <span class="process-math">\(\vec{a}\times\vec{b}\text{.}\)</span> Here <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\({\hat{n}}\)</span> form a right handed system, as shown in <a href="sec_first-intro.html#fig-crosprod2a" class="xref" data-knowl="./knowl/xref/fig-crosprod2a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.8.(a)">Figure 1.1.8.(a)</a>.</div>
+<div class="autopermalink" data-description="Item I"><a href="#subsubsec-crosprod-3-1-1" title="Copy heading and permalink for Item I">🔗</a></div>
+</li>
+<li id="subsubsec-crosprod-3-1-2">
+<div class="para" id="p-derived-subsubsec-crosprod-3-1-2">
+<dfn class="terminology">Geometrical Interpretation:</dfn> Let <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\)</span> be the adjacent sides of the parallelogram,  as shown in <a href="sec_first-intro.html#fig-crosprod2b" class="xref" data-knowl="./knowl/xref/fig-crosprod2b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.8.(b)">Figure 1.1.8.(b)</a>, then<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2b.html">
+\begin{equation*}
+\vec{a}\times\vec{b} =\vec{OA}\times\vec{OB} = OA\cdot{OB \sin\theta}{\hat{n}} 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2b.html">
+\begin{equation*}
+= OA\cdot{BM}{\hat{n}} = base \cdot height\hspace{3pt} \hat{n} = \text{vector area of parallelogram OACB}  
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item II"><a href="#subsubsec-crosprod-3-1-2" title="Copy heading and permalink for Item II">🔗</a></div>
+</li>
+</ol>
+<div class="para">Hence, a vector product of two vectors is the vector area of a parallelogram constructed by the given vectors.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-crosprod-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsubsection 1.1.5.2: Vector or Cross Product"><a href="#subsubsec-crosprod" title="Copy heading and permalink for Subsubsection 1.1.5.2: Vector or Cross Product">🔗</a></div></section><section class="paragraphs" id="subsec-prodvect-6"><h4 class="heading"><span class="title">Properties:.</span></h4>
+<div class="para logical" id="subsec-prodvect-6-2">
+<ol class="lower-alpha ol-marker-1" id="subsec-prodvect-6-2-1">
+<li id="subsec-prodvect-6-2-1-1">
+<div class="para" id="p-derived-subsec-prodvect-6-2-1-1">Commutative law does not hold good in a vector product, i.e.,<div class="displaymath process-math" id="subsec-prodvect-6-2-1-1-1">
+\begin{align*}
+\vec{a}\times\vec{b} \amp \neq \vec{b}\times\vec{a}\\
+\text{but,} \quad \vec{a}\times\vec{b}  \amp = - \vec{b}\times\vec{a}\\
+\because \vec{b}\times\vec{a} \amp = \mid{\vec{b}}\mid \mid{\vec{a}}\mid \sin\theta \cdot \hat {n}
+= -a b \sin\theta = - \vec{a}\times\vec{b} 
+\end{align*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item a"><a href="#subsec-prodvect-6-2-1-1" title="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="subsec-prodvect-6-2-1-2">
+<div class="para" id="p-derived-subsec-prodvect-6-2-1-2">
+<dfn class="terminology">Distributive law:</dfn><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2c.html">
+\begin{equation*}
+\vec{a}\times{(\vec{b} + \vec{c})} = \vec{a}\times\vec{b} + \vec{a}\times\vec{c} 
+\end{equation*}
+</div>Let <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> are three vectors such that <span class="process-math">\(\vec{OA}= \vec{a}\text{,}\)</span> <span class="process-math">\(\vec{OB}= \vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{BC}= \vec{c}\)</span> that form a parallelogram OAEB, BCDE, and OADC, as shown in <a href="sec_first-intro.html#fig-crosprod2c" class="xref" data-knowl="./knowl/xref/fig-crosprod2c.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.9.(a)">Figure 1.1.9.(a)</a>, then<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2c.html">
+\begin{equation*}
+\vec{a}\times\vec{b} + \vec{a}\times\vec{c} 
+\end{equation*}
+</div>= vector area of <span class="process-math">\(\Vert^{gm} OAEB\)</span>  + vector area of <span class="process-math">\(\Vert^{gm} BCDE\)</span> = vector area of OAEDCBO   = vector area of OADCO - vector area of <span class="process-math">\(\nabla OBC\)</span> + vector area of <span class="process-math">\(\nabla AED\)</span><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2c.html">
+\begin{equation*}
+[\because \nabla OBC = \nabla AED]
+\end{equation*}
+</div>= vector area of <span class="process-math">\(\Vert^{gm}OADCO = \vec{OA}\times\vec{OC} = \vec{a}\times (\vec{b} + \vec{c})\text{.}\)</span><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2c.html">
+\begin{equation*}
+\therefore \quad \vec{a}\times (\vec{b} + \vec{c}) = \vec{a}\times\vec{b} + \vec{a}\times\vec{c}
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item b"><a href="#subsec-prodvect-6-2-1-2" title="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="subsec-prodvect-6-2-1-3">
+<div class="para" id="p-derived-subsec-prodvect-6-2-1-3">
+<dfn class="terminology">Useful Results:</dfn> If <span class="process-math">\(\hat{i}\text{,}\)</span> <span class="process-math">\(\hat{j}\text{,}\)</span> and <span class="process-math">\(\hat{k}\)</span> are mutually perpendicular unit vectors, then from <a href="sec_first-intro.html#fig-crosprod2d" class="xref" data-knowl="./knowl/xref/fig-crosprod2d.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.9.(b)">Figure 1.1.9.(b)</a><div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-crosprod2d.html" id="subsec-prodvect-6-2-1-3-6">
+\begin{align*}
+\hat{i}\times\hat{i}\amp  =  \hat{j}\times\hat{j} = \hat{k}\times\hat{k} = 0.
+\quad [\because \theta = 0] \\
+\text{also,} \quad \hat{i}\times\hat{j}\amp = \hat{k}; \quad \hat{j}\times\hat{i} 
+= -\hat{k}; \quad \hat{j}\times\hat{k} = \hat{i}\\
+\text{and} \quad \hat{k}\times\hat{j} \amp = -\hat{i}; \quad \hat{k}\times\hat{i} 
+= \hat{j} = - \hat{i}\times\hat{k}
+\end{align*}
+</div>
+</div>
+<div class="autopermalink" data-description="Item c"><a href="#subsec-prodvect-6-2-1-3" title="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+<li id="subsec-prodvect-6-2-1-4">
+<div class="para" id="p-derived-subsec-prodvect-6-2-1-4">Vector product can also be expressed as a determinant form. If <span class="process-math">\(\vec{a} = a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}\)</span> and <span class="process-math">\(\vec{b} = b_{1}\hat{i}+b_{2}\hat{j}+ b_{3}\hat{k}\text{,}\)</span> then<div class="displaymath process-math" id="subsec-prodvect-6-2-1-4-3">
+\begin{align*}
+\vec{a}\times\vec{b} \amp = {a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}}\times{b_{1}\hat{i}+b_{2}\hat{j} 
++ b_{3}\hat{k}}\\
+\amp =(a_{2}b_{3}-(a_{3}b_{2})\hat{i}- (a_{1}b_{3}-(a_{3}b_{1})\hat{j} 
++ (a_{1}b_{2}-(a_{2}b_{1})\hat{k} 
+\end{align*}
+</div>
+<span class="process-math">\(=\begin{vmatrix} 
+\hat{i} &amp; \hat{j} &amp; \hat{k} \\ 
+a_{1} &amp; a_{2} &amp; a_{3} \\ 
+b_{1} &amp; b_{2} &amp; b_{3} 
+\end{vmatrix}\)</span>
+</div>
+<div class="autopermalink" data-description="Item d"><a href="#subsec-prodvect-6-2-1-4" title="Copy heading and permalink for Item d">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-prodvect-6-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="subsec-prodvect-6-3"><div class="sidebyside"><div class="sbsrow" style="margin-left:10%;margin-right:10%;">
+<div class="sbspanel top" style="width:37.5%;"><figure class="figure figure-like" id="fig-crosprod2c"><img src="external/fig7a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span>Distributive<div class="autopermalink" data-description="Figure 1.1.9.(a)"><a href="#fig-crosprod2c" title="Copy heading and permalink for Figure 1.1.9.(a)">🔗</a></div></figcaption></figure></div>
+<div class="sbspanel top" style="width:37.5%;"><figure class="figure figure-like" id="fig-crosprod2d"><img src="external/fig7b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span>Neumonic<div class="autopermalink" data-description="Figure 1.1.9.(b)"><a href="#fig-crosprod2d" title="Copy heading and permalink for Figure 1.1.9.(b)">🔗</a></div></figcaption></figure></div>
+</div></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.9<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.9"><a href="#subsec-prodvect-6-3" title="Copy heading and permalink for Figure 1.1.9">🔗</a></div></figcaption></figure><div class="autopermalink" data-description="Paragraphs: Properties:"><a href="#subsec-prodvect-6" title="Copy heading and permalink for Paragraphs: Properties:">🔗</a></div></section><div class="autopermalink" data-description="Subsection 1.1.5: Product of Two Vectors"><a href="#subsec-prodvect" title="Copy heading and permalink for Subsection 1.1.5: Product of Two Vectors">🔗</a></div></section><section class="subsection" id="subsec-sctrip"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.6</span><span class="space"> </span><span class="title">Scalar Triple Product</span>
+</h3>
+<figure class="figure figure-like" id="fig-sctrip2"><div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;"><img src="external/fig8.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.10<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.10"><a href="#fig-sctrip2" title="Copy heading and permalink for Figure 1.1.10">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-sctrip-3">
+<ol class="upper-roman ol-marker-2" id="subsec-sctrip-3-1">
+<li id="subsec-sctrip-3-1-1">
+<div class="para logical" id="subsec-sctrip-3-1-1-1">
+<div class="para">
+<dfn class="terminology">Definition:</dfn>  Let <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> be three vectors then their scalar triple product is determined by <span class="process-math">\(\vec{a}\cdot{(\vec{b}\times\vec{c})}\)</span> and <span class="process-math">\([\vec{a}\vec{b}\vec{c}]\text{.}\)</span> If <span class="process-math">\(\vec{a} = a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}\)</span> <span class="process-math">\(\vec{b} = b_{1}\hat{i}+b_{2}\hat{j}+ b_{3}\hat{k}, \)</span> and <span class="process-math">\(\vec{c} = c_{1}\hat{i}+c_{2}\hat{j}+ c_{3}\hat{k}\)</span> then</div>
+<div class="displaymath process-math" id="subsec-sctrip-3-1-1-1-10">
+\begin{align*}
+\vec{a}\cdot{(\vec{b}\times\vec{c})}  \amp = (a_{1}\hat{i}+a_{2}\hat{j} 
++ a_{3}\hat{k})  \cdot{\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ b_{1} &amp; 
+b_{2} &amp; b_{3}\\c_{1} &amp; c_{2} &amp; c_{3} \end{vmatrix}}
+\end{align*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=(a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}) 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\cdot [(b_{2}c_{3}-b_{3}c_{2})\hat{i} - (b_{1}c_{3}-b_{3}c_{1})\hat{j} + (b_{1}c_{2}-b_{2}c_{1})\hat{k}]
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=a_{1}(b_{2}c_{3}-b_{3}c_{2}) + a_{2}(b_{3}c_{1}-b_{1}c_{3}) + a_{3}(b_{1}c_{2}-b_{2}c_{1})
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\begin{vmatrix} a_{1} &amp; a_{2} &amp; a_{3} \\ b_{1} &amp; b_{2} &amp; b_{3}\\ c_{1} &amp; c_{2} &amp; c_{3} \end{vmatrix} 
+= [\vec{a}\vec{b}\vec{c}]
+\end{equation*}
+</div>
+<div class="para">From the properties of a determinant, we can find that the value of the product depends upon the cyclic order of the vectors and is independent of the position of the dot and cross. Thus, dot and cross may be interchangeable in a scalar triple product, i.e.,</div>
+<div class="displaymath process-math" id="subsec-sctrip-3-1-1-1-15">
+\begin{align*}
+[\vec{a}\vec{b}\vec{c}] \amp  = [\vec{c}\vec{a}\vec{b}] = [\vec{b}\vec{c}\vec{a}]\\
+\text{or,}\quad \vec{a}\cdot{(\vec{b}\times\vec{c})} \amp = \vec{c}\cdot{(\vec{a}\times\vec{b})} 
+= \vec{b}\cdot{(\vec{c}\times\vec{a})}
+\end{align*}
+</div>
+<div class="para">The value of product changes in sign if the order is non-cyclic, i.e., <span class="process-math">\([\vec{a}\vec{b}\vec{c}] = -[\vec{b}\vec{a}\vec{c}] = -[\vec{a}\vec{c}\vec{b}]\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-sctrip-3-1-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item I"><a href="#subsec-sctrip-3-1-1" title="Copy heading and permalink for Item I">🔗</a></div>
+</li>
+<li id="subsec-sctrip-3-1-2">
+<div class="para logical" id="subsec-sctrip-3-1-2-1">
+<div class="para">
+<dfn class="terminology">Geometrical Interpretation:</dfn> Let <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> be the co-terminous edges of the parallelopiped, as shown in figure <a href="sec_first-intro.html#fig-sctrip2" class="xref" data-knowl="./knowl/xref/fig-sctrip2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.10">Figure 1.1.10</a>, then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-sctrip2.html" id="subsec-sctrip-3-1-2-1-6">
+\begin{align*}
+\vec{a}\cdot{(\vec{b}\times\vec{c})} \amp = \vec{a}\cdot (\text{area of} \parallel^{gm} \,OBDC)\hat{n} \\
+\amp= (\text{area of} \parallel^{gm}OBDC) (\text{projection of} \vec{a} \quad \text{on}  \hat{n}) \\
+\amp  = (\text{area of} \parallel^{gm}OBDC) (a \cos\theta) \\
+\amp = (\text{area of} \parallel^{gm}OBDC) \text{(height of the parallelopiped)} \\
+\amp = \text{Volume of the parallelopiped}.
+\end{align*}
+</div>
+<div class="para">That is, the scalar triple product gives the volume of the parallelopiped having these vectors as co-terminous edges.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-sctrip-3-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item II"><a href="#subsec-sctrip-3-1-2" title="Copy heading and permalink for Item II">🔗</a></div>
+</li>
+</ol>
+<div class="para">
+<em class="alert">Note:</em> If <span class="process-math">\(\vec{a}\cdot{(\vec{b}\times\vec{c})} = 0\text{,}\)</span> then <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> <span class="process-math">\(\vec{c}\)</span> are coplanars, and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-sctrip2.html">
+\begin{equation*}
+\text{ Volume of tetrahedron} = \frac{1}{6}[\vec{a}\vec{b}\vec{c}]. 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-sctrip-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.6: Scalar Triple Product"><a href="#subsec-sctrip" title="Copy heading and permalink for Subsection 1.1.6: Scalar Triple Product">🔗</a></div></section><section class="subsection" id="subsec-vectripl"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.7</span><span class="space"> </span><span class="title">Vector Triple Product</span>
+</h3>
+<div class="para logical" id="subsec-vectripl-2">
+<div class="para">If <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> be three vectors, then their vector triple product is denoted by <span class="process-math">\(\vec{a}\times{(\vec{b}\times\vec{c})}\text{.}\)</span> Let <span class="process-math">\(\vec{a} = a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}, \)</span> <span class="process-math">\(\vec{b}= b_{1}\hat{i}+b_{2}\hat{j} 
++ b_{3}\hat{k},\)</span> and <span class="process-math">\(\vec{c}  = c_{1}\hat{i}+c_{2}\hat{j}+ c_{3}\hat{k},\)</span> then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec{a}\times{(\vec{b}\times\vec{c})} =  (a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}) 
+\times{\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ b_{1} &amp; b_{2} &amp; b_{3}\\c_{1} &amp; 
+c_{2} &amp; c_{3} \end{vmatrix}}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=(a_{1}\hat{i}+a_{2}\hat{j}+ a_{3}\hat{k}) \times[(b_{2}c_{3}-b_{3}c_{2})\hat{i} + (b_{1}c_{3}-b_{3}c_{1})\hat{j} + (b_{1}c_{2}-b_{2}c_{1})\hat{k}]
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=[a_{2}(b_{1}c_{2}-b_{2}c_{1}) - a_{3}(b_{3}c_{1}-b_{1}c_{3})]\hat{i} + [a_{3}(b_{2}c_{3}-b_{3}c_{2})-a_{1}(b_{1}c_{2}  - b_{2}c_{1})]\hat{j}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
++ [a_{1}(b_{3}c_{1}-b_{1}c_{3}) - a_{2}(b_{2}c_{3}-b_{3}c_{2})]\hat{k}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\left(a_{1}c_{1} + a_{2}c_{2} + a_{3}c_{3}\right) \left(b_{1}\hat{i} + b_{2}\hat{j} 
++ b_{3}\hat{k}\right) 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+- \left(a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3}\right)  \left(c_{1}\hat{i} + c_{2}\hat{j} + c_{3}\hat{k}\right)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\left( \vec{a}\cdot\vec{c}\right)\vec{b} - \left( \vec{a}\cdot\vec{b}\right)\vec{c}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-vectripl-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.7: Vector Triple Product"><a href="#subsec-vectripl" title="Copy heading and permalink for Subsection 1.1.7: Vector Triple Product">🔗</a></div></section><section class="paragraphs" id="sec_first-intro-12"><h3 class="heading"><span class="title">Properties:.</span></h3>
+<div class="para logical" id="sec_first-intro-12-2">
+<div class="para">Vector triple product is not associative, i.e., <span class="process-math">\(\vec{a}\times{(\vec{b}\times\vec{c})} \neq (\vec{a}\times{\vec{b})\times\vec{c}}\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="sec_first-intro-12-2-2">
+\begin{align}
+\because \quad \vec{a}\times{(\vec{b}\times\vec{c})}\amp 
+= \left( \vec{a}\cdot\vec{c}\right)\vec{b} - \left( \vec{a}\cdot\vec{b}\right)\vec{c}\tag{1.1.13}
+\end{align}
+</div>
+<div class="displaymath process-math" id="sec_first-intro-12-2-3">
+\begin{align*}
+\text{and}\quad \vec{a}\times{(\vec{b}\times\vec{c})} \amp  
+= -\vec{c}\times{(\vec{a}\times\vec{b})} = -\left[\left( \vec{c}\cdot\vec{b}\right)\vec{a} 
+- \left( \vec{c}\cdot\vec{a}\right)\vec{b}\right]
+\end{align*}
+</div>
+<div class="displaymath process-math" id="eqn-vtp2">
+\begin{equation}
+\therefore \quad \vec{a}\times{(\vec{b}\times\vec{c})} =  \left(\vec{a}\cdot\vec{c}\right)\vec{b} 
+-\left(\vec{b}\cdot\vec{c}\right)\vec{a}\tag{1.1.14}
+\end{equation}
+</div>
+<div class="para">hence, <span class="process-math">\(\vec{a}\times{(\vec{b}\times\vec{c})} \neq (\vec{a}\times{\vec{b})\times\vec{c}}\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-12-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_first-intro-12-3">Equation <a href="sec_first-intro.html#sec_first-intro-12-2-2" class="xref" data-knowl="./knowl/xref/eqn-vtp1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.13">(1.1.13)</a> shows that a vector <span class="process-math">\(\vec{a}\times{(\vec{b}\times\vec{c})}\)</span> is lying in the plane of <span class="process-math">\(\vec{b}\)</span> and <span class="process-math">\(\vec{c}\text{.}\)</span> While equation <a href="sec_first-intro.html#eqn-vtp2" class="xref" data-knowl="./knowl/xref/eqn-vtp2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.1.14">(1.1.14)</a>  shows a vector <span class="process-math">\(\vec{a}\times{(\vec{b}\times\vec{c})}\)</span> is lying in the plane of  <span class="process-math">\(\vec{a}\)</span> and <span class="process-math">\(\vec{b}\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-12-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Properties:"><a href="#sec_first-intro-12" title="Copy heading and permalink for Paragraphs: Properties:">🔗</a></div></section><section class="subsection" id="subsec-recvec"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.8</span><span class="space"> </span><span class="title">Reciprocal Vectors</span>
+</h3>
+<div class="para logical" id="subsec-recvec-2">
+<div class="para">If the three vectors <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> and <span class="process-math">\(\vec{c}\)</span> are non-coplanar, i.e., <span class="process-math">\([\vec{a}\vec{b}\vec{c}] \neq 0,\)</span> and the vectors <span class="process-math">\(\vec{a'}\text{,}\)</span> <span class="process-math">\(\vec{b'}\text{,}\)</span> and <span class="process-math">\(\vec{c'}\)</span> are defind as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec{a'} = \frac{\vec{b}\times\vec{c}}{[\vec{a}\vec{b}\vec{c}]}; \quad \vec{b'} 
+= \frac{\vec{c}\times\vec{a}}{[\vec{a}\vec{b}\vec{c}]}; \quad \text{and}\quad \vec{c'} 
+= \frac{\vec{a}\times\vec{b}}{[\vec{a}\vec{b}\vec{c}]}
+\end{equation*}
+</div>
+<div class="para">then the vectors <span class="process-math">\(\vec{a}\text{,}\)</span> <span class="process-math">\(\vec{b}\text{,}\)</span> <span class="process-math">\(\vec{c}\)</span> and  <span class="process-math">\(\vec{a'}\text{,}\)</span> <span class="process-math">\(\vec{b'}\text{,}\)</span> <span class="process-math">\(\vec{c'}\)</span> are called the reciprocal sets of vectors.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-recvec-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.8: Reciprocal Vectors"><a href="#subsec-recvec" title="Copy heading and permalink for Subsection 1.1.8: Reciprocal Vectors">🔗</a></div></section><section class="paragraphs" id="sec_first-intro-14"><h3 class="heading"><span class="title">Properties:.</span></h3>
+<div class="para logical" id="sec_first-intro-14-2">
+<ol class="lower-roman ol-marker-3" id="sec_first-intro-14-2-1">
+<li id="sec_first-intro-14-2-1-1">
+<div class="para" id="p-derived-sec_first-intro-14-2-1-1"><span class="process-math">\(\displaystyle \vec{a}\cdot \vec{a'} = \vec{b}\cdot \vec{b'} = \vec{c}\cdot \vec{c'} = 1.\)</span></div>
+<div class="autopermalink" data-description="Item i"><a href="#sec_first-intro-14-2-1-1" title="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="sec_first-intro-14-2-1-3">
+<div class="para" id="p-derived-sec_first-intro-14-2-1-3"><span class="process-math">\(\displaystyle \vec{a}\cdot \vec{b'} = \vec{a}\cdot \vec{c'} = \vec{b}\cdot \vec{c'} = \vec{b}\cdot \vec{a'} 
+= \vec{c}\cdot \vec{a'} = \vec{c}\cdot \vec{b'} = 0.\)</span></div>
+<div class="autopermalink" data-description="Item ii"><a href="#sec_first-intro-14-2-1-3" title="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+</ol>
+<div class="para">
+<span class="process-math">\(\because \quad [\vec{a}\vec{c}\vec{a}] = 0\text{.}\)</span> Similarly other relations can be obtained.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-intro-14-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Properties:"><a href="#sec_first-intro-14" title="Copy heading and permalink for Paragraphs: Properties:">🔗</a></div></section><section class="subsection" id="subsec-diffvects"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.1.9</span><span class="space"> </span><span class="title">Differentiation of a Vector with respect to Scalars</span>
+</h3>
+<figure class="figure figure-like" id="fig-diffvects"><div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;"><img src="external/fig9.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.1.11<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.1.11"><a href="#fig-diffvects" title="Copy heading and permalink for Figure 1.1.11">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-diffvects-3">
+<div class="para">Let the vector <span class="process-math">\(\vec{r}\)</span> be a function of scalar variable <span class="process-math">\(t\text{,}\)</span> then <span class="process-math">\(\vec{r} = \vec{f\left(t\right)}\text{.}\)</span> If only one value of <span class="process-math">\(\vec{r}\)</span> corresponds to each value of <span class="process-math">\(t\text{,}\)</span> then <span class="process-math">\(\vec{r}\)</span> is defined as a <em class="emphasis">single valued function</em> of the scalar variable <span class="process-math">\(t\text{.}\)</span> If <span class="process-math">\(t\)</span> varies continuously with <span class="process-math">\(\vec{r}\text{,}\)</span> then the end point of <span class="process-math">\(\vec{r}\)</span>  describes a continuous curve. For different values of <span class="process-math">\(t\text{,}\)</span> the end point of the vector describes the curve, as shown in figure <a href="sec_first-intro.html#fig-diffvects" class="xref" data-knowl="./knowl/xref/fig-diffvects.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.11">Figure 1.1.11</a> and can be expressed as the following vector equations.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-diffvects.html ./knowl/xref/fig-diffvects.html" id="subsec-diffvects-3-14">
+\begin{align*}
+\vec{r} \amp  = a \cos t\hat{i} + a \sin t\hat{j} \quad \text{(circle)};  \\
+\vec{r}\amp = a \cos t\hat{i} + b \sin t\hat{j} \quad \text{(ellipse)}; \\
+\vec{r} \amp = a t^{2}\hat{i} + 2 a t\hat{j} \quad \text{(parabola)};\quad \text{and}\\
+\vec{r} \amp = a \sec t\hat{i} + b \tan t\hat{j} \quad \text{(hyperbola)}.
+\end{align*}
+</div>
+<div class="para">
+<em class="alert">Note:</em> Any vector <span class="process-math">\(f(t)\)</span> can also be written in the form <span class="process-math">\(\vec{f}\left(t\right) = f_{1}\left(t\right)\hat{i} + f_{2}\left(t\right)\hat{j} 
++ f_{3}\left(t\right)\hat{k}\)</span> where <span class="process-math">\({f_{1}\left(t\right)}\text{,}\)</span> <span class="process-math">\({f_{2}\left(t\right)}\text{,}\)</span> <span class="process-math">\({f_{3}\left(t\right)}\)</span> are three scalar functions of <span class="process-math">\(t\text{.}\)</span> Now, Let O be the origin and P be the position of a moving particle at time <span class="process-math">\(t\text{,}\)</span> as shown in figure <a href="sec_first-intro.html#fig-diffvects" class="xref" data-knowl="./knowl/xref/fig-diffvects.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.1.11">Figure 1.1.11</a>. After the interval <span class="process-math">\(t+\delta t\)</span> the particle reaches at Q, so that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-diffvects.html ./knowl/xref/fig-diffvects.html">
+\begin{equation*}
+\vec{PQ} = \vec{OQ} - \vec{OP} = \vec{r}+\vec{\delta r} - \vec{r}   =  \vec{\delta r} 
+\end{equation*}
+</div>
+<div class="para">[<span class="process-math">\(\because \vec{OQ} = \vec{r}+\vec{\delta r}\)</span> and <span class="process-math">\(\vec{OP} = \vec{r}\text{,}\)</span> the position vectors.] Since, <span class="process-math">\(\vec{PQ}\)</span> subtands in time <span class="process-math">\(\delta t\text{,}\)</span> hence in unit time the vector will be <span class="process-math">\(\vec{PQ}/\delta t\text{,}\)</span> or, <span class="process-math">\(\vec{\delta r}/\delta t\text{.}\)</span> As <span class="process-math">\(\delta t \to 0\text{,}\)</span> point Q tends to point P and the chord becomes the tangent at P, we define</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-diffvects.html ./knowl/xref/fig-diffvects.html">
+\begin{equation*}
+\frac{\vec{\,dr}}{\,dt} = \lim\limits_{\,\delta t \to 0} \frac{\vec{\,\delta r}}{\,\delta t}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-diffvects-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-diffvects-4">Then, <span class="process-math">\(\frac{\vec{d r}}{d t}\)</span>  is a vector in the direction of tangent at P and defines the velocity of the particle at P, <span class="process-math">\(\frac{\vec{\,dr}}{\,dt}\)</span>  is also called the differential coefficient of <span class="process-math">\(\vec{r}\)</span> with respect to ’t’. Similarly, <span class="process-math">\(\frac{ {\,d^{2} \vec{r}}}{\,dt^{2}}\)</span> is the second order derivative of <span class="process-math">\(\vec{r}\)</span> which gives the acceleration of the particle at P. <dfn class="terminology">Note:</dfn> The derivative of a constant vector <span class="process-math">\(\vec{C}\)</span> is zero, i.e. if <span class="process-math">\(\vec{C}\)</span> is a constant vector, then <span class="process-math">\(\frac{\vec{\,dC}}{\,dt} = 0\text{,}\)</span> because there is no change in <span class="process-math">\(\vec{C}\)</span> in the interval <span class="process-math">\(\delta t\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsec-diffvects-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.1.9: Differentiation of a Vector with respect to Scalars"><a href="#subsec-diffvects" title="Copy heading and permalink for Subsection 1.1.9: Differentiation of a Vector with respect to Scalars">🔗</a></div></section><div class="autopermalink" data-description="Section 1.1: Vector Algebra"><a href="#sec_first-intro" title="Copy heading and permalink for Section 1.1: Vector Algebra">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ch_first.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_first-field.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

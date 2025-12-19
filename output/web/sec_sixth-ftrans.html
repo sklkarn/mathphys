@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Dirac Delta Function</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematical Methods">
+<meta property="book:author" content="Sunil Karna">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.11.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.49eb29f446982553.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.8afc9108798b9170.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.f4ab138da65f4203.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="changeme" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></h1>
+<p class="byline">Sunil Karna</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="ch_sixth.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_sixth.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_sixth-examplesA.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-dedication"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Dedication</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="frontmatter-6.html" class="internal"><span class="title">Preface</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_first.html" class="internal"><span class="codenumber">1</span> <span class="title">Vector Analysis</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-intro.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Vector Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec_addvec-subsection" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Addition of Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_subvec" class="internal"><span class="codenumber">1.1.1.1</span> <span class="title">Subtraction of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_mltvec" class="internal"><span class="codenumber">1.1.1.2</span> <span class="title">Scalar Multiplication of a Vector</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_compntvec" class="internal"><span class="codenumber">1.1.1.3</span> <span class="title">Components of a Vector</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-dbetpnts" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Distance between two points</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lineseg" class="internal"><span class="codenumber">1.1.3</span> <span class="title">Dividing the line segments</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lincombvects" class="internal"><span class="codenumber">1.1.4</span> <span class="title">Linear Combination of Vectors</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec-prodvect" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Product of Two Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-dotprod" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">Scalar or Dot Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-crosprod" class="internal"><span class="codenumber">1.1.5.2</span> <span class="title">Vector or Cross Product</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-sctrip" class="internal"><span class="codenumber">1.1.6</span> <span class="title">Scalar Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-vectripl" class="internal"><span class="codenumber">1.1.7</span> <span class="title">Vector Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-recvec" class="internal"><span class="codenumber">1.1.8</span> <span class="title">Reciprocal Vectors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-diffvects" class="internal"><span class="codenumber">1.1.9</span> <span class="title">Differentiation of a Vector with respect to Scalars</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-field.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Field</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-gradscf" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gradient of a Scalar Function</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-delphi" class="internal"><span class="codenumber">1.2.1.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-dirderv" class="internal"><span class="codenumber">1.2.1.2</span> <span class="title">Directional Derivative</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-div_vecfunc" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Divergence of  a  Vector  Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-curl_vect" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Curl of a Vector Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesA.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-vectinteg.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Vector Integration</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-lineint" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The Line Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-surf_int" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The Surface Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-volint" class="internal"><span class="codenumber">1.4.3</span> <span class="title">The Volume Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-divergence_thrm" class="internal"><span class="codenumber">1.4.4</span> <span class="title">Gauss’s Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-stoke_thrm" class="internal"><span class="codenumber">1.4.5</span> <span class="title">Stoke’s Theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesB.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-curvcord.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Curvilinear Coordinates</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-grad_curvcord" class="internal"><span class="codenumber">1.6.1</span> <span class="title">The Gradient in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-div_curvcord" class="internal"><span class="codenumber">1.6.2</span> <span class="title">The Divergence in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-curl_curvcord" class="internal"><span class="codenumber">1.6.3</span> <span class="title">The Curl in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-lapl_curvcord" class="internal"><span class="codenumber">1.6.4</span> <span class="title">Laplacian in Curvilinear Coordinate Systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-cylind_cord" class="internal"><span class="codenumber">1.6.5</span> <span class="title">Cylindrical  Orthogonal Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-spher_cord" class="internal"><span class="codenumber">1.6.6</span> <span class="title">Spherical  Orthogonal Curvilinear  Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesC.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_first.html" class="internal"><span class="codenumber">1.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_second.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-intro.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_depnd" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Linear Dependence and Independence</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-intro.html#subsec-2dimen_vect" class="internal"><span class="codenumber">2.1.3</span> <span class="title">Dimensionality of a Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-inner_prod" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Inner Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2gram_orth" class="internal"><span class="codenumber">2.1.3.2</span> <span class="title">Gram Schmidt’s Orthogonalization</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_trans" class="internal"><span class="codenumber">2.1.4</span> <span class="title">Linear Transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_op" class="internal"><span class="codenumber">2.1.5</span> <span class="title">Linear Operators</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesA.html" class="internal"><span class="codenumber">2.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-matrix.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Matrix</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-matrx_algb" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Matrix Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-add_subt" class="internal"><span class="codenumber">2.3.1.1</span> <span class="title">Addition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-multp" class="internal"><span class="codenumber">2.3.1.2</span> <span class="title">Multiplication</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-transpose" class="internal"><span class="codenumber">2.3.2</span> <span class="title">The Transpose of a Matrix, <span class="process-math">\(A^{t}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-comp_conj" class="internal"><span class="codenumber">2.3.3</span> <span class="title">Complex - Conjugate of a Matrix, <span class="process-math">\(A^{*}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-herm_conj" class="internal"><span class="codenumber">2.3.4</span> <span class="title">Hermitian Conjugate of a Matrix, <span class="process-math">\(A^{\dagger}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-sq_mat" class="internal"><span class="codenumber">2.3.5</span> <span class="title">Special Square Matrices</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unit_mat" class="internal"><span class="codenumber">2.3.5.1</span> <span class="title">Unit or Identity Matrix:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-dia_mat" class="internal"><span class="codenumber">2.3.5.2</span> <span class="title">Diagonal Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-inv_mat" class="internal"><span class="codenumber">2.3.5.3</span> <span class="title">The Inverse, Singular, and Non - Singular Matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-cof_mat" class="internal"><span class="codenumber">2.3.5.4</span> <span class="title">Cofactor Matrix, <span class="process-math">\(A^{c}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-adj_mat" class="internal"><span class="codenumber">2.3.5.5</span> <span class="title">Adjoint of a Matrix, <span class="process-math">\(\hat{A}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-self_adj" class="internal"><span class="codenumber">2.3.5.6</span> <span class="title">Self - Adjoint Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-sym_mat" class="internal"><span class="codenumber">2.3.5.7</span> <span class="title">Symmetric Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-skew_mat" class="internal"><span class="codenumber">2.3.5.8</span> <span class="title">Antisymmetric (Skew) Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-herm_mat" class="internal"><span class="codenumber">2.3.5.9</span> <span class="title">Hermitian Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unitary_mat" class="internal"><span class="codenumber">2.3.5.10</span> <span class="title">Unitary Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-orth_mat" class="internal"><span class="codenumber">2.3.5.11</span> <span class="title">Orthogonal Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-trace_mat" class="internal"><span class="codenumber">2.3.6</span> <span class="title">The Trace of a Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesB.html" class="internal"><span class="codenumber">2.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-eigen.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Eigen Value Problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesC.html" class="internal"><span class="codenumber">2.6</span> <span class="title">ExamplesC</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-python.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Python Code for Matrix</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_second.html" class="internal"><span class="codenumber">2.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_third.html" class="internal"><span class="codenumber">3</span> <span class="title">Tensor Analysis</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_third-intro.html#subsec-cont_cov" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Contravarient and Covarient Tensors</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-skew_tens" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Symmetric and Antisymmetric Tensors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-coord_trans" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Transformation of Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-dummy" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Dummy Suffix</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-metric" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The line element and a metric tensor</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_third-examplesA.html" class="internal"><span class="codenumber">3.3</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-mit.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Moment of Inertia Tensor</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fourth.html" class="internal"><span class="codenumber">4</span> <span class="title">Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-diff.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Solution of a Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-first_order-diff" class="internal"><span class="codenumber">4.1.1</span> <span class="title">First Order Linear Differential Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-second_order-diff" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Second Order Linear Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-leqconst_coeff" class="internal"><span class="codenumber">4.1.2.1</span> <span class="title">Linear Equations with Constant Coefficients</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-PI-funct" class="internal"><span class="codenumber">4.1.2.2</span> <span class="title">General Method of Finding the Particular Integral of Any Function <span class="process-math">\(\phi(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-var_coef" class="internal"><span class="codenumber">4.1.2.3</span> <span class="title">Linear Equations with Variable Coefficients</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesA.html" class="internal"><span class="codenumber">4.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-power.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Power Series Method</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesB.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Special Functions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsec-Legnd_eq" class="internal"><span class="codenumber">4.5.1</span> <span class="title">Legendre’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_rodrg" class="internal"><span class="codenumber">4.5.1.1</span> <span class="title">Rodrigue’s Formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legnd" class="internal"><span class="codenumber">4.5.1.2</span> <span class="title">Legendre Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-genrt_legn" class="internal"><span class="codenumber">4.5.1.3</span> <span class="title">Generating Function for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-Legn_import" class="internal"><span class="codenumber">4.5.1.4</span> <span class="title">Some Important Results</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_recurrnc" class="internal"><span class="codenumber">4.5.1.5</span> <span class="title">Recurrence Relations for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_orth" class="internal"><span class="codenumber">4.5.1.6</span> <span class="title">Orthogonality of Legendre’s Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_assoc" class="internal"><span class="codenumber">4.5.1.7</span> <span class="title">The Associated Legendre’s Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesC.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Bessel’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsec-bessl_fn" class="internal"><span class="codenumber">4.7.1</span> <span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn" class="internal"><span class="codenumber">4.7.1.1</span> <span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_intg" class="internal"><span class="codenumber">4.7.1.2</span> <span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_recr" class="internal"><span class="codenumber">4.7.1.3</span> <span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_orth" class="internal"><span class="codenumber">4.7.1.4</span> <span class="title">Orthogonality of Bessel’s Functions</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesD.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Examples D</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html" class="internal"><span class="codenumber">4.9</span> <span class="title">Hermite Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsec-hermit-pol" class="internal"><span class="codenumber">4.9.1</span> <span class="title">Hermite Polynomials <span class="process-math">\(H_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_genfn" class="internal"><span class="codenumber">4.9.1.1</span> <span class="title">Generating Function for <span class="process-math">\(H_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_rodrg" class="internal"><span class="codenumber">4.9.1.2</span> <span class="title">Rodrigue’s Formula for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_recr" class="internal"><span class="codenumber">4.9.1.3</span> <span class="title">Recurrence Relation for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_orth" class="internal"><span class="codenumber">4.9.1.4</span> <span class="title">Orthogonality of Hermite Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesE.html" class="internal"><span class="codenumber">4.10</span> <span class="title">Examples E</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html" class="internal"><span class="codenumber">4.11</span> <span class="title">Laguerre Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsec-laguer_pol" class="internal"><span class="codenumber">4.11.1</span> <span class="title">Laguerre’s Polynomial</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_genfn" class="internal"><span class="codenumber">4.11.1.1</span> <span class="title">Generating Function for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_rodr" class="internal"><span class="codenumber">4.11.1.2</span> <span class="title">Rodrigue’s Differential Formula for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_recr" class="internal"><span class="codenumber">4.11.1.3</span> <span class="title">Recurrence Relation for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer-orth" class="internal"><span class="codenumber">4.11.1.4</span> <span class="title">Orthogonal Property of Laguerre Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesF.html" class="internal"><span class="codenumber">4.12</span> <span class="title">Examples F</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fourth.html" class="internal"><span class="codenumber">4.13</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fifth.html" class="internal"><span class="codenumber">5</span> <span class="title">Fourier Series</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-trig.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Fourier Cosine and Sine Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fifth-trig.html#subsec-fourier_sum" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Summing of Fourier Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesB.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-frinterval.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Change of Interval</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_complex" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Complex Form of Fourier Series</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_intg" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Fourier Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-gibbs_phen" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Gibb’s Phenomenon</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesC.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fifth.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch_sixth.html" class="internal"><span class="codenumber">6</span> <span class="title">Integral Transform</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Dirac Delta Function</span></a></div>
+<ul class="structural toc-item-list active">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-dirac_prop" class="internal"><span class="codenumber">6.1.1</span> <span class="title">Properties of Delta functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fourier_trans" class="internal"><span class="codenumber">6.1.2</span> <span class="title">Fourier Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fourier_inttrans" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Fourier Integral Theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fint_forms" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Different Forms of Fourier Integral.</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-rayleigh_theorm" class="internal"><span class="codenumber">6.1.3</span> <span class="title">Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fsine_trans" class="internal"><span class="codenumber">6.1.4</span> <span class="title">The (Infinite) Fourier Sine Transform of <span class="process-math">\(\mathcal{F}(k)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-imprt_intgs" class="internal"><span class="codenumber">6.1.5</span> <span class="title">Some important Integrals:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Ftrans_prop" class="internal"><span class="codenumber">6.1.6</span> <span class="title">Properties of Fourier Transforms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-ftrans_deriv" class="internal"><span class="codenumber">6.1.7</span> <span class="title">The Fourier Tansform of Derivative of <span class="process-math">\(f(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Fconvl" class="internal"><span class="codenumber">6.1.8</span> <span class="title">Convolution Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-infnt_FT" class="internal"><span class="codenumber">6.1.9</span> <span class="title">Choice of infinite Sine or Cosine Transforms to Boundary Value Problems</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesA.html" class="internal"><span class="codenumber">6.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prop_LapTrans" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Properties of Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Lap_linear" class="internal"><span class="codenumber">6.3.1.1</span> <span class="title">Linear Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Ishift" class="internal"><span class="codenumber">6.3.1.2</span> <span class="title">First-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Inv_LapTrans" class="internal"><span class="codenumber">6.3.1.3</span> <span class="title">Inverse Laplace Transforms</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-derv_LT" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Laplace Transform of the Derivative of <span class="process-math">\(f(t)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-nderv_LT" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Laplace Transform of Derivative of order <span class="process-math">\(n\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Int_LT" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Laplace Transform of Integral of <span class="process-math">\(f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prod_LT" class="internal"><span class="codenumber">6.3.3</span> <span class="title">Laplace Transform of <span class="process-math">\(t^{n}f(t)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-scale_LT" class="internal"><span class="codenumber">6.3.4</span> <span class="title">The Change of Scale Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-frac_LT" class="internal"><span class="codenumber">6.3.5</span> <span class="title">Laplace Transform of <span class="process-math">\(\frac{1}{t}f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesB.html" class="internal"><span class="codenumber">6.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Solution of Differential Equations by Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-usf_LT1" class="internal"><span class="codenumber">6.5.1</span> <span class="title">Unit Step Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-ssp_LT" class="internal"><span class="codenumber">6.5.2</span> <span class="title">Second-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-pf_LT" class="internal"><span class="codenumber">6.5.3</span> <span class="title">Priodic Functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-conv_LT" class="internal"><span class="codenumber">6.5.4</span> <span class="title">Convolution Theorem</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesC.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_sixth.html" class="internal"><span class="codenumber">6.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_seventh.html" class="internal"><span class="codenumber">7</span> <span class="title">Partial Differential Equation (PDE)</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html" class="internal"><span class="codenumber">7.1</span> <span class="title">1D Wave Equation in Stretched String</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-sol_vs" class="internal"><span class="codenumber">7.1.1</span> <span class="title">Solution of Wave Equation for Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-dalembert" class="internal"><span class="codenumber">7.1.2</span> <span class="title">D’Alembert’s Solution of Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwaveeqn" class="internal"><span class="codenumber">7.1.3</span> <span class="title">Two Dimensional Wave Equation for Vibrating Membrane</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwave_sol" class="internal"><span class="codenumber">7.1.4</span> <span class="title">Solution of Two Dimensional Wave Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-rect_memb" class="internal"><span class="codenumber">7.1.4.1</span> <span class="title">Rectangular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-cir_memb" class="internal"><span class="codenumber">7.1.4.2</span> <span class="title">Circular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-3D_wave" class="internal"><span class="codenumber">7.1.4.3</span> <span class="title">Three Dimensional Wave Equation</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesA.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Heat Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-1D_heat" class="internal"><span class="codenumber">7.3.1</span> <span class="title">1D Equation of Heat Flow</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_0ed" class="internal"><span class="codenumber">7.3.1.1</span> <span class="title">If ends of a bar are at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_inslbar" class="internal"><span class="codenumber">7.3.1.2</span> <span class="title">If ends of the bar are insulated</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_u0" class="internal"><span class="codenumber">7.3.1.3</span> <span class="title">If one end of a bar at temperature <span class="process-math">\(u_{o}\)</span> and the other at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_infbar" class="internal"><span class="codenumber">7.3.1.4</span> <span class="title">Temperature in an infinite bar</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_heat" class="internal"><span class="codenumber">7.3.2</span> <span class="title">Two Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-Lapleqn" class="internal"><span class="codenumber">7.3.3</span> <span class="title">Laplace’s Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_lapleqn" class="internal"><span class="codenumber">7.3.4</span> <span class="title">Two Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_cartsn" class="internal"><span class="codenumber">7.3.4.1</span> <span class="title">In Cartesian Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_ccylnd" class="internal"><span class="codenumber">7.3.4.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_heat" class="internal"><span class="codenumber">7.3.5</span> <span class="title">Three Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_lapleq" class="internal"><span class="codenumber">7.3.6</span> <span class="title">Three Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplRect" class="internal"><span class="codenumber">7.3.6.1</span> <span class="title">In Rectangular Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl" class="internal"><span class="codenumber">7.3.6.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_lalpsph" class="internal"><span class="codenumber">7.3.6.3</span> <span class="title">In Spherical Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesB.html" class="internal"><span class="codenumber">7.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_seventh.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A</span> <span class="title">List of Symbols</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B</span> <span class="title">The partial differential equation</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="backmatter-6.html" class="internal"><span class="title">Index</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="refs-list.html" class="internal"><span class="title">References</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-8.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec_sixth-ftrans"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">6.1</span><span class="space"> </span><span class="title">Dirac Delta Function</span>
+</h2>
+<section class="introduction" id="sec_sixth-ftrans-2"><div class="para" id="sec_sixth-ftrans-2-1"> The Dirac delta function or simply, delta function or impulse function, is a mathematical function that is defined to be zero everywhere except at a single point, usually at the origin, where it is infinitely tall and integrates to one over an infinitesimally small interval. In order to deal with an impulsive force, which is a very large force acting for a short interval of time, and that of a load acting at a point of a beam which generates a very large pressure over a very small area, Dirac introduced this function in mechanics, called the Dirac Delta Function. This function is utilized to express physical quantities that are defined as a distinct point in time or in space as quantities which are distributed throughout time or space. This function is widely used in quantum mechanics and boundary values problems in mathematical physics.<div class="autopermalink" data-description="Paragraph"><a href="#sec_sixth-ftrans-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_sixth-ftrans-2-2">
+<div class="para">The Dirac delta function is denoted by</div>
+<div class="displaymath process-math" id="eqn-dirac1">
+\begin{equation}
+\delta(x) = \begin{cases}
+0, \quad \text{if} \quad   x \neq 0\\
+\infty, \quad \text{if} \quad   x = 0
+\end{cases}\\\tag{6.1.1}
+\end{equation}
+</div>
+<div class="para">together with the condition that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}\delta(x)\,dx = 1
+\end{equation*}
+</div>
+<div class="para">It is clear that <span class="process-math">\(\delta(x)\)</span> is a function which is very large in the neighbourhood of the point <span class="process-math">\(x=0\)</span> but is zero outside a very small interval surrounding the origin. <span class="process-math">\(\delta(x)\)</span> may vary in this interval in an arbitrary manner without making its oscillations indefinitely large.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_sixth-ftrans-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsection" id="subsec-dirac_prop"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.1</span><span class="space"> </span><span class="title">Properties of Delta functions</span>
+</h3>
+<ol class="decimal" id="subsec-dirac_prop-2">
+<li id="subsec-dirac_prop-2-1">
+<div class="para" id="subsec-dirac_prop-2-1-1">If <span class="process-math">\(f(x)\)</span> is continuous in a certain interval which includes the origin, then<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-alpha ol-marker-4" id="subsec-dirac_prop-2-1-2">
+<li id="subsec-dirac_prop-2-1-2-1">
+<div class="para logical" id="subsec-dirac_prop-2-1-2-1-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}f(x)\delta(x)\,dx = f(0)
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-1-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1.a"><a href="#subsec-dirac_prop-2-1-2-1" title="Copy heading and permalink for Item 1.a">🔗</a></div>
+</li>
+<li id="subsec-dirac_prop-2-1-2-2">
+<div class="para logical" id="subsec-dirac_prop-2-1-2-2-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}f(x)\delta(x-a)\,dx = f(a)
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-1-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1.b"><a href="#subsec-dirac_prop-2-1-2-2" title="Copy heading and permalink for Item 1.b">🔗</a></div>
+</li>
+<li id="subsec-dirac_prop-2-1-2-3">
+<div class="para logical" id="subsec-dirac_prop-2-1-2-3-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}f(x)\delta(a-x)\,dx = f(a)
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-1-2-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1.c"><a href="#subsec-dirac_prop-2-1-2-3" title="Copy heading and permalink for Item 1.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Item 1"><a href="#subsec-dirac_prop-2-1" title="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-dirac_prop-2-2">
+<div class="para logical" id="subsec-dirac_prop-2-2-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\delta(-x)=\delta(x)
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2"><a href="#subsec-dirac_prop-2-2" title="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="subsec-dirac_prop-2-3">
+<div class="para logical" id="subsec-dirac_prop-2-3-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\delta(ax) = \frac{1}{a}\delta(x),  \quad a \gt 0
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-dirac_prop-2-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 3"><a href="#subsec-dirac_prop-2-3" title="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Subsection 6.1.1: Properties of Delta functions"><a href="#subsec-dirac_prop" title="Copy heading and permalink for Subsection 6.1.1: Properties of Delta functions">🔗</a></div></section><section class="subsection" id="subsec-fourier_trans"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.2</span><span class="space"> </span><span class="title">Fourier Transforms</span>
+</h3>
+<section class="introduction" id="subsec-fourier_trans-2"><div class="para logical" id="subsec-fourier_trans-2-1">
+<div class="para"> The Fourier transform is a mathematical tool used to analyze functions and signals, particularly in the field of signal processing. It decomposes a function of time, <span class="process-math">\(f(t)\text{,}\)</span> into its frequency components <span class="process-math">\(F(\omega)\text{.}\)</span> The Fourier transform allows us to represent a function in terms of its constituent frequencies. <em class="emphasis">It is useful in finding the solution of partial differential equation with boundary value conditions.</em> The Fourier transform can also be used to transform functions from one spatial domain to another. In particular, the Fourier transform can convert a function from the <em class="emphasis">spatial domain</em> to the <em class="emphasis">wavevector domain</em>, which is analogous to the frequency domain. When considering functions in multiple dimensions, such as functions of space variables, the Fourier transform can be extended to perform spatial transformations. For instance, in one dimension, if we have a function <span class="process-math">\(f(x) \)</span> defined in the spatial domain, its Fourier transform <span class="process-math">\(F(k) \)</span> is given by:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f(x)\}=F(k) = \int\limits_{-\infty}^{\infty}f(x)e^{ikx}\,dx
+\end{equation*}
+</div>
+<div class="para">and inverse Fourier Transform is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \mathscr{F}^{-1}\{f(k)\} =  \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}f(k)e^{-ikx}\,dk.
+\end{equation*}
+</div>
+<div class="para">The Fourier transform of a function in the spatial domain provides information about the spatial frequencies present in the function. It allows us to analyze the spatial components of a function, study diffraction patterns, analyze images, and perform various other spatial domain operations.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-fourier_trans-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsubsection" id="subsubsec-fourier_inttrans"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">6.1.2.1</span><span class="space"> </span><span class="title">Fourier Integral Theorem</span>
+</h4>
+<div class="para logical" id="subsubsec-fourier_inttrans-2">
+<div class="para"> If the function <span class="process-math">\(f(x)\)</span> satisfies the Dritchlet conditions in every interval of <span class="process-math">\(-l \leq x \leq l\)</span> and the integration</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}\mid f(x)\mid\,dk
+\end{equation*}
+</div>
+<div class="para">must be convergent i.e., the function is absolutely integrable in the interval of <span class="process-math">\(-\infty \lt x \lt \infty\text{,}\)</span> then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \frac{1}{2\pi}\int\limits_{p=-\infty}^{\infty}\int\limits_{t=-\infty}^{\infty}f(t)\cos p(t-x)\,dp \,dt.
+\end{equation*}
+</div>
+<div class="para">The integral on right hand side is then called Fourier integral of <span class="process-math">\(f(x)\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fourier_inttrans-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsubsec-fourier_inttrans-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-fourier_inttrans-3-1">
+<div class="para">Fourier series of a function <span class="process-math">\(f(x)\)</span> in interval <span class="process-math">\((-c,c)\)</span> is given by</div>
+<div class="displaymath process-math" id="eqn-fint_trans1">
+\begin{equation}
+f(x) = \frac{a_{o}}{2}+\sum\limits_{n=1}^{\infty}a_{n}\cos \left(\frac{n\pi x}{c}\right)+b_{n}\sin \left(\frac{n\pi x}{c}\right)\tag{6.1.2}
+\end{equation}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= \frac{1}{2c}\int\limits_{-c}^{c}f(t)\,dt + \sum\limits_{n=1}^{\infty}\frac{1}{c}\int\limits_{-c}^{c}f(t)\cos \left(\frac{n\pi t}{c}\right)\cos \left(\frac{n\pi x}{c}\right)\,dt
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
++ \sum\limits_{n=1}^{\infty}\frac{1}{c}\int\limits_{-c}^{c}f(t)\sin \left(\frac{n\pi t}{c}\right)\sin \left(\frac{n\pi x}{c}\right)\,dt 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=  \frac{1}{2c}\int\limits_{-c}^{c}f(t)\,dt+ \frac{1}{c}\int\limits_{-c}^{c}f(t)\left[\sum\limits_{n=1}^{\infty}\cos \frac{n\pi (t-x)}{c}\right]\,dt 	  
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="eqn-fint_trans2">
+\begin{equation}
+=\frac{1}{2c}\int\limits_{-c}^{c}f(t)\left[1+2\sum\limits_{n=1}^{\infty}\cos \frac{n\pi (t-x)}{c}\right]\,dt\tag{6.1.3}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fourier_inttrans-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-fourier_inttrans-3-2">
+<div class="para">since cosine functions are even function, we have <span class="process-math">\(\cos (-\theta) = \cos \theta\text{.}\)</span> Hence the expression</div>
+<div class="displaymath process-math">
+\begin{equation*}
+1+2\sum\limits_{n=1}^{\infty}\cos \frac{n\pi (t-x)}{c} = 1+\sum\limits_{n=1}^{\infty}\left\{\cos \frac{n\pi (t-x)}{c}+\cos \frac{-n\pi (t-x)}{c}\right\}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= 1+ \sum\limits_{n=-\infty}^{\infty}\left\{\cos \frac{n\pi (t-x)}{c}\right\}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\therefore f(x) = \frac{1}{2c}\int\limits_{-c}^{c}f(t)\,dt + \frac{1}{2\pi}\int\limits_{-c}^{c}f(t)\left[\sum\limits_{n=-\infty}^{\infty}\left\{\frac{\pi}{c}\cos \frac{n\pi (t-x)}{c}\right\}\right]\,dt 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fourier_inttrans-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-fourier_inttrans-3-3">
+<div class="para">Now assume that <span class="process-math">\(c\)</span> increases indefinitely and making use of definition of integral as a limit of sum, we can write -</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{n\pi}{c}=p \quad  \text{and}\quad \frac{\pi}{c}=\frac{p}{n}= \,dp
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\therefore  \quad \lim\limits_{c\to \infty}\left[\frac{\pi}{c} \sum\limits_{n=-\infty}^{\infty}\cos \frac{n\pi (t-x)}{c}\right] = \int\limits_{-\infty}^{\infty}\cos p(t-x)\,dp
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="eqn-fint_trans3">
+\begin{equation}
+f(x) = 0+ \frac{1}{2\pi} \int\limits_{-\infty}^{\infty} f(t)\,dt\int\limits_{-\infty}^{\infty}\cos p(t-x)\,dp\tag{6.1.4}
+\end{equation}
+</div>
+<div class="para">here</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{1}{2c}\int\limits_{-c}^{c}f(t)\,dt = 0
+\end{equation*}
+</div>
+<div class="para">at  <span class="process-math">\(c\rightarrow \infty\)</span>  and making use of the fact</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty} |f(x)|\,dx \quad \text{ is convergent. }
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="eqn-fint_trans4">
+\begin{equation}
+f(x) = \frac{1}{2\pi}\int\limits_{p=-\infty}^{\infty}\int\limits_{t=-\infty}^{\infty}f(t)\cos p(t-x)\,dp \,dt\tag{6.1.5}
+\end{equation}
+</div>
+<div class="para">which is known as Fourier integral.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fourier_inttrans-3-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 6.1.2.1.1"><a href="#subsubsec-fourier_inttrans-3" title="Copy heading and permalink for Proof 6.1.2.1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 6.1.2.1: Fourier Integral Theorem"><a href="#subsubsec-fourier_inttrans" title="Copy heading and permalink for Subsubsection 6.1.2.1: Fourier Integral Theorem">🔗</a></div></section><section class="subsubsection" id="subsubsec-fint_forms"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">6.1.2.2</span><span class="space"> </span><span class="title">Different Forms of Fourier Integral.</span>
+</h4>
+<div class="para logical" id="subsubsec-fint_forms-2">
+<div class="para">Since,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans4.html">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}\cos p(t-x)\,dp = 2\int\limits_{0}^{\infty}\cos p(t-x)\,dp
+\end{equation*}
+</div>
+<div class="para">therefore from equation <a href="sec_sixth-ftrans.html#eqn-fint_trans4" class="xref" data-knowl="./knowl/xref/eqn-fint_trans4.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.5">(6.1.5)</a>,  we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans4.html" id="eqn-fint_trans5">
+\begin{equation}
+f(x) = \frac{1}{\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}f(t)\cos p(t-x)\,dp\,dt\tag{6.1.6}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="paragraphs" id="subsubsec-fint_forms-3"><h5 class="heading"><span class="title">Cosine Form.</span></h5>
+<div class="para logical" id="subsubsec-fint_forms-3-2">
+<div class="para">Taking</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathcal{A}(p) = \int\limits_{-\infty}^{\infty}f(t)\cos pt\,dt
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathcal{B}(p) = \int\limits_{-\infty}^{\infty}f(t)\sin pt\,dt
+\end{equation*}
+</div>
+<div class="para">we obtain,</div>
+<div class="displaymath process-math" id="eqn-fint_trans6">
+\begin{equation}
+f(x) = \frac{1}{\pi}\int\limits_{0}^{\infty}\left[\mathcal{A}(p)\cos px + \mathcal{B}(p)\sin px\right]\,dp\tag{6.1.7}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-fint_forms-3-3">
+<div class="para">Let <span class="process-math">\(f(t)\)</span> be an even function of <span class="process-math">\(t\)</span> so that <span class="process-math">\(f(t) =f(-t)\text{,}\)</span> then <span class="process-math">\(f(t)\cos pt\)</span> is even and <span class="process-math">\(f(t)\sin pt\)</span> is odd function of <span class="process-math">\(t\text{.}\)</span> Consequently,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+\mathcal{A}(p) = 2\int\limits_{0}^{\infty}f(t)\cos pt\,dt
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+\mathcal{B}(p) = 0.
+\end{equation*}
+</div>
+<div class="para">Putting these values in equation <a href="sec_sixth-ftrans.html#eqn-fint_trans6" class="xref" data-knowl="./knowl/xref/eqn-fint_trans6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.7">(6.1.7)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+f(x) = \frac{1}{\pi}\int\limits_{0}^{\infty}\left[\mathcal{A}(p)\cos px +0.\sin px\right]\,dp =  \frac{2}{\pi}\int\limits_{0}^{\infty}\int\limits_{0}^{\infty}f(t)\cos pt\cos px\,dp\,dt
+\end{equation*}
+</div>
+<div class="para">which is the required form of Fourier Cosine Integral.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-3-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Cosine Form"><a href="#subsubsec-fint_forms-3" title="Copy heading and permalink for Paragraphs: Cosine Form">🔗</a></div></section><section class="paragraphs" id="subsubsec-fint_forms-4"><h5 class="heading"><span class="title">Sine Form.</span></h5>
+<div class="para logical" id="subsubsec-fint_forms-4-2">
+<div class="para">Let <span class="process-math">\(f(t)\)</span> be an odd function of <span class="process-math">\(t\)</span> so that <span class="process-math">\(f(t) = -f(t)\text{,}\)</span> then <span class="process-math">\(f(t)\cos pt\)</span> is an odd and <span class="process-math">\(f(t)\sin pt\)</span> is an even function of <span class="process-math">\(t\text{.}\)</span> Consequently,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+\mathcal{A}(p) = 0
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+\mathcal{B}(p) = 2\int\limits_{0}^{\infty}f(t)\sin pt\,dt.
+\end{equation*}
+</div>
+<div class="para">putting these values in equation <a href="sec_sixth-ftrans.html#eqn-fint_trans6" class="xref" data-knowl="./knowl/xref/eqn-fint_trans6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.7">(6.1.7)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans6.html">
+\begin{equation*}
+f(x) = \frac{2}{\pi}\int\limits_{0}^{\infty}\int\limits_{0}^{\infty}f(t)\sin pt\sin px\,dp\,dt
+\end{equation*}
+</div>
+<div class="para">which is the required form of Fourier Sine Integral.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-4-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Paragraphs: Sine Form"><a href="#subsubsec-fint_forms-4" title="Copy heading and permalink for Paragraphs: Sine Form">🔗</a></div></section><section class="paragraphs" id="subsubsec-fint_forms-5"><h5 class="heading"><span class="title">Exponential Form.</span></h5>
+<div class="para logical" id="subsubsec-fint_forms-5-2">
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}\int\limits_{-\infty}^{\infty}f(t)e^{-ipt}e^{ipx}\,dp\,dt
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-5-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsubsec-fint_forms-5-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-fint_forms-5-3-1">
+<div class="para">From Fourier integral formula</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \frac{1}{\pi}\int\limits_{p=0}^{\infty}\int\limits_{t=-\infty}^{\infty}f(t)\cos p(t-x)\,dp\,dt
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\frac{1}{2\pi}\int\limits_{p=0}^{\infty}\int\limits_{t=-\infty}^{\infty}f(t)\left[e^{-ip(t-x)}+e^{ip(t-x)}\right]\,dp\,dt
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\frac{1}{2\pi}\int\limits_{p=0}^{\infty}\int\limits_{t=-\infty}^{\infty}f(t)	\left[e^{-ipt}.e^{ipx}+e^{ipt}e^{-ipx}\right]\,dp\,dt  
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\frac{1}{2\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}f(t)e^{-ipt}.e^{ipx}\,dp\,dt+\frac{1}{2\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}e^{ipt}e^{-ipx}\,(-dp)\,dt
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-5-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-fint_forms-5-3-2">
+<div class="para">Putting <span class="process-math">\(p=-p'\)</span> in the second integral, we get -</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \frac{1}{2\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}f(t)e^{-ipt}.e^{ipx}\,dp\,dt+\frac{1}{2\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}e^{-ip' t}e^{ip' x}\,(-dp')\,dt
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \frac{1}{2\pi}\int\limits_{0}^{\infty}\int\limits_{-\infty}^{\infty}f(t)e^{-ipt}.e^{ipx}\,dp\,dt+\frac{1}{2\pi}\int\limits_{-\infty}^{0}\int\limits_{-\infty}^{\infty}e^{-ipt}e^{ipx}\,dp\,dt
+\end{equation*}
+</div>
+<div class="para">(on dropping primes)</div>
+<div class="displaymath process-math" id="eqn-fint_trans7">
+\begin{equation}
+f(x) = \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}\int\limits_{-\infty}^{\infty}f(t)e^{-ipt}.e^{ipx}\,dp\,dt\tag{6.1.8}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-5-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-fint_forms-5-3-3">
+<div class="para">
+<dfn class="terminology">Note:</dfn>  putting <span class="process-math">\(p=-p'\text{,}\)</span> in the last integral, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans7.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans7.html" id="eqn-fint_trans8">
+\begin{equation}
+f(x) = \frac{1}{2\pi}\int\limits_{\infty}^{-\infty}\int\limits_{-\infty}^{\infty}f(t)e^{ip' t}.e^{-ip' x}\,(-dp)\,dt\tag{6.1.9}
+\end{equation}
+</div>
+<div class="para">from equations <a href="sec_sixth-ftrans.html#eqn-fint_trans7" class="xref" data-knowl="./knowl/xref/eqn-fint_trans7.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.8">(6.1.8)</a> and <a href="sec_sixth-ftrans.html#eqn-fint_trans8" class="xref" data-knowl="./knowl/xref/eqn-fint_trans8.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.9">(6.1.9)</a>, it is clear that the negative sign in the exponent <span class="process-math">\((-ipt)\)</span> can be shifted to <span class="process-math">\((ipx)\)</span> without effecting the value of integral. Thus equation <a href="sec_sixth-ftrans.html#eqn-fint_trans8" class="xref" data-knowl="./knowl/xref/eqn-fint_trans8.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.9">(6.1.9)</a> is an alternate form to equation <a href="sec_sixth-ftrans.html#eqn-fint_trans7" class="xref" data-knowl="./knowl/xref/eqn-fint_trans7.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.8">(6.1.8)</a>. In the complex Fourier integral,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans7.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans7.html">
+\begin{equation*}
+f(x) = \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}e^{+ipx}\,dp \int\limits_{-\infty}^{\infty}f(t)e^{-ipt}\,dt;
+\end{equation*}
+</div>
+<div class="para">if we put</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans7.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans7.html">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}e^{-ipt}\,dt = F(p)
+\end{equation*}
+</div>
+<div class="para">then,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-fint_trans7.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans8.html ./knowl/xref/eqn-fint_trans7.html">
+\begin{equation*}
+f(x) =  \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}e^{+ipx}F(p)\,dp
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(f(x)\)</span> is called Inverse Fourier Transform of <span class="process-math">\(F(p)\)</span> and <span class="process-math">\(F(p)\)</span> is called Fourier Transform of <span class="process-math">\(f(x)\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-fint_forms-5-3-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 1"><a href="#subsubsec-fint_forms-5-3" title="Copy heading and permalink for Proof 1">🔗</a></div></article></details><div class="autopermalink" data-description="Paragraphs: Exponential Form"><a href="#subsubsec-fint_forms-5" title="Copy heading and permalink for Paragraphs: Exponential Form">🔗</a></div></section><div class="autopermalink" data-description="Subsubsection 6.1.2.2: Different Forms of Fourier Integral."><a href="#subsubsec-fint_forms" title="Copy heading and permalink for Subsubsection 6.1.2.2: Different Forms of Fourier Integral.">🔗</a></div></section><div class="autopermalink" data-description="Subsection 6.1.2: Fourier Transforms"><a href="#subsec-fourier_trans" title="Copy heading and permalink for Subsection 6.1.2: Fourier Transforms">🔗</a></div></section><section class="subsection" id="subsec-rayleigh_theorm"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.3</span><span class="space"> </span><span class="title">Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)</span>
+</h3>
+<div class="para" id="subsec-rayleigh_theorm-2">Parseval’s identities are the relationship between Fourier coefficients and their respective functions. If <span class="process-math">\(F(k)\)</span> and <span class="process-math">\(G^{*}(k)\)</span> are complex Fourier transforms of <span class="process-math">\(f(x)\)</span>  and <span class="process-math">\(g^{*}(x)\)</span> respectively, then<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="upper-roman ol-marker-6" id="subsec-rayleigh_theorm-3">
+<li id="subsec-rayleigh_theorm-3-1">
+<div class="para logical" id="subsec-rayleigh_theorm-3-1-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}F(k)G^{*}(k)\,dk = \int\limits_{-\infty}^{\infty}f(x)\left\{g^{*}(x)\right\}\,dx 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-3-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item I"><a href="#subsec-rayleigh_theorm-3-1" title="Copy heading and permalink for Item I">🔗</a></div>
+</li>
+<li id="subsec-rayleigh_theorm-3-2">
+<div class="para logical" id="subsec-rayleigh_theorm-3-2-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}|F(k)|^{2}\,dk = \int\limits_{-\infty}^{\infty}|f(x)|^{2}\,dx
+\end{equation*}
+</div>
+<div class="para">where * represents the complex conjugate.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-3-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item II"><a href="#subsec-rayleigh_theorm-3-2" title="Copy heading and permalink for Item II">🔗</a></div>
+</li>
+</ol>
+<details id="subsec-rayleigh_theorm-4" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-rayleigh_theorm-4-1">
+<div class="para">We have from the Inverse Fourier Transform</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html" id="eqn-rayleigh1">
+\begin{equation}
+g(x)=\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}G(k)e^{+ikx}\,dk   \tag{6.1.10}
+\end{equation}
+</div>
+<div class="para">taking complex conjugate of both sides of equation <a href="sec_sixth-ftrans.html#eqn-rayleigh1" class="xref" data-knowl="./knowl/xref/eqn-rayleigh1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.10">(6.1.10)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html" id="eqn-rayleigh2">
+\begin{equation}
+g^{*}(x)=\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}G^{*}(k)e^{-ikx}\,dk \tag{6.1.11}
+\end{equation}
+</div>
+<div class="para">but,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}f(x)g^{*}(x)\,dx =\int\limits_{-\infty}^{\infty}f(x)\left\{\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}G^{*}(k)e^{-ikx}\,dk\right\}\,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html">
+\begin{equation*}
+=\frac{1}{2\pi}\int\limits_{-\infty}^{\infty}\int\limits_{-\infty}^{\infty}f(x)G^{*}(k)e^{-ikx}\,dx\,dk
+\end{equation*}
+</div>
+<div class="para">(on changing their order of integration)</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html">
+\begin{equation*}
+=  \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}G^{*}(k)\,dk \left[\int\limits_{-\infty}^{\infty}f(x)e^{-ikx}\,dx\right] 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html">
+\begin{equation*}
+=  \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}\mathcal{G}^{*}(k)\,dk \{F(k)\} 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-rayleigh1.html">
+\begin{equation*}
+=   \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}F(k)G^{*}(k)\,dk.
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-4-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-rayleigh_theorm-4-2">
+<div class="para">Again, put <span class="process-math">\(g(x) = f(x)\)</span> in the above expression, we get -</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}f(x)f^{*}(x)\,dx = \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}F(k)F^{*}(k)\,dk
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}|f(x)|^{2}\,dx = \frac{1}{2\pi}\int\limits_{-\infty}^{\infty}|F(k)|^{2}\,dk
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-4-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-rayleigh_theorm-4-3">
+<div class="para">
+<dfn class="terminology">Note:</dfn>  Similarly, we can prove the following results:</div>
+<ol class="lower-roman ol-marker-5" id="subsec-rayleigh_theorm-4-3-2">
+<li id="subsec-rayleigh_theorm-4-3-2-1">
+<div class="para" id="p-derived-subsec-rayleigh_theorm-4-3-2-1"><div class="displaymath process-math">
+\begin{equation*}
+\frac{2}{\pi}\int\limits_{0}^{\infty}F_{s}(k)\mathcal{G}_{s}(k)\,dk =  \int\limits_{0}^{\infty}f(x)g(x)\,dx
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item i"><a href="#subsec-rayleigh_theorm-4-3-2-1" title="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="subsec-rayleigh_theorm-4-3-2-2">
+<div class="para" id="p-derived-subsec-rayleigh_theorm-4-3-2-2"><div class="displaymath process-math">
+\begin{equation*}
+\frac{2}{\pi}\int\limits_{0}^{\infty}|F_{s}(k)|^{2}\,dk =  \int\limits_{0}^{\infty}|f(x)|^{2}\,dx
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item ii"><a href="#subsec-rayleigh_theorm-4-3-2-2" title="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="subsec-rayleigh_theorm-4-3-2-3">
+<div class="para" id="p-derived-subsec-rayleigh_theorm-4-3-2-3"><div class="displaymath process-math">
+\begin{equation*}
+\frac{2}{\pi}\int\limits_{0}^{\infty}F_{c}(k)\mathcal{G}_{c}(k)\,dk =  \int\limits_{0}^{\infty}f(x)g(x)\,dx
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item iii"><a href="#subsec-rayleigh_theorm-4-3-2-3" title="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="subsec-rayleigh_theorm-4-3-2-4">
+<div class="para" id="p-derived-subsec-rayleigh_theorm-4-3-2-4"><div class="displaymath process-math">
+\begin{equation*}
+\frac{2}{\pi}\int\limits_{0}^{\infty}|F_{c}(k)|^{2}\,dk =  \int\limits_{0}^{\infty}|f(x)|^{2}\,dx 
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item iv"><a href="#subsec-rayleigh_theorm-4-3-2-4" title="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-rayleigh_theorm-4-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 6.1.3.1"><a href="#subsec-rayleigh_theorm-4" title="Copy heading and permalink for Proof 6.1.3.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 6.1.3: Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)"><a href="#subsec-rayleigh_theorm" title="Copy heading and permalink for Subsection 6.1.3: Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)">🔗</a></div></section><section class="subsection" id="subsec-fsine_trans"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.4</span><span class="space"> </span><span class="title">The (Infinite) Fourier Sine Transform of <span class="process-math">\(\mathcal{F}(k)\)</span></span>
+</h3>
+<div class="para logical" id="subsec-fsine_trans-2">
+<div class="para">If</div>
+<div class="displaymath process-math">
+\begin{equation*}
+F_{s}(k) = \mathscr{F}_{s}\{f(x)\} = \int\limits_{0}^{\infty}f(x)\sin kx \, dx 
+\end{equation*}
+</div>
+<div class="para">then <span class="process-math">\(F_{s}(k)\)</span> is called the Fourier sine transform of <span class="process-math">\(f(x)\)</span> and if</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \mathscr{F}^{-1}_{s}\{F_{s}(k)\} =\frac{2}{\pi}\int\limits_{0}^{\infty}F_{s}(k)\sin kx \, dk
+\end{equation*}
+</div>
+<div class="para">is called the inverse Fourier sine transform of <span class="process-math">\(F_{s}(k)\text{.}\)</span> Also, Fourier Cosine Transform and Inverse Fourier Cosine Transform are given as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+F_{c}(k) = \mathscr{F}_{c}\{f(x)\} = \int\limits_{0}^{\infty}f(x)\cos kx \, dx
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x) = \mathscr{F}^{-1}_{c}\{F_{c}(k)\} =\frac{2}{\pi}\int\limits_{0}^{\infty}F_{c}(k)\cos kx \, dk.
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-fsine_trans-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 6.1.4: The (Infinite) Fourier Sine Transform of \mathcal{F}(k)"><a href="#subsec-fsine_trans" title="Copy heading and permalink for Subsection 6.1.4: The (Infinite) Fourier Sine Transform of \mathcal{F}(k)">🔗</a></div></section><section class="subsection" id="subsec-imprt_intgs"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.5</span><span class="space"> </span><span class="title">Some important Integrals:</span>
+</h3>
+<div class="para logical" id="subsec-imprt_intgs-2">
+<ol class="decimal" id="subsec-imprt_intgs-2-2">
+<li id="subsec-imprt_intgs-2-2-1">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-1"><div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{0}^{\infty}\frac{\sin ax}{x}\,dx = \frac{\pi}{2},  \quad  a \gt 0
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 1"><a href="#subsec-imprt_intgs-2-2-1" title="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-imprt_intgs-2-2-2">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-2"><div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{0}^{\infty}e^{-ax} \sin bx \,dx = \frac{b}{a^{2}+b^{2}}
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 2"><a href="#subsec-imprt_intgs-2-2-2" title="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="subsec-imprt_intgs-2-2-3">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-3"><div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{0}^{\infty}e^{-ax} \cos bx \,dx = \frac{a}{a^{2}+b^{2}}
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 3"><a href="#subsec-imprt_intgs-2-2-3" title="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="subsec-imprt_intgs-2-2-4">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-4"><div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{0}^{\infty}e^{-x^{2}}\,dx = \frac{\sqrt{\pi}}{2}
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 4"><a href="#subsec-imprt_intgs-2-2-4" title="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="subsec-imprt_intgs-2-2-5">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-5"><div class="displaymath process-math">
+\begin{equation*}
+\int\limits_{-\infty}^{\infty}e^{-x^{2}}\,dx = 1
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 5"><a href="#subsec-imprt_intgs-2-2-5" title="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="subsec-imprt_intgs-2-2-6">
+<div class="para" id="p-derived-subsec-imprt_intgs-2-2-6"><div class="displaymath process-math">
+\begin{equation*}
+\Gamma_{n}=a^{n}\int\limits_{0}^{\infty}e^{-ax}x^{n-1}\,dx, \quad \text{the Gamma function.}
+\end{equation*}
+</div></div>
+<div class="autopermalink" data-description="Item 6"><a href="#subsec-imprt_intgs-2-2-6" title="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-imprt_intgs-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 6.1.5: Some important Integrals:"><a href="#subsec-imprt_intgs" title="Copy heading and permalink for Subsection 6.1.5: Some important Integrals:">🔗</a></div></section><section class="subsection" id="subsec-Ftrans_prop"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.6</span><span class="space"> </span><span class="title">Properties of Fourier Transforms</span>
+</h3>
+<ol class="decimal" id="subsec-Ftrans_prop-2">
+<li id="subsec-Ftrans_prop-2-1">
+<div class="para logical" id="subsec-Ftrans_prop-2-1-1">
+<div class="para">Linear Property: If <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{2}\)</span> are arbitrary constants, then</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{c_{1}f(x) \pm c_{2}g(x)\}= c_{1}\mathscr{F}\{f(x)\} \pm c_{2}\mathscr{F}\{g(x)\}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-Ftrans_prop-2-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-Ftrans_prop-2-1-2-1">
+<div class="para">we have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{c_{1}f(x) \pm c_{2}g(x)\}= \int\limits_{-\infty}^{\infty}e^{-isx}\left[c_{1}f(x) \pm c_{2}g(x)\right]\,dx
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{-\infty}^{\infty}c_{1}e^{-isx}f(x)\,dx \pm \int\limits_{-\infty}^{\infty}c_{2}e^{-isx}g(x)\,dx =c_{1}\mathscr{F}\{f(x)\} \pm c_{2}\mathscr{F}\{g(x)\} 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 1.1"><a href="#subsec-Ftrans_prop-2-1-2" title="Copy heading and permalink for Proof 1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 1"><a href="#subsec-Ftrans_prop-2-1" title="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-Ftrans_prop-2-2">
+<div class="para" id="subsec-Ftrans_prop-2-2-1">Change of  Scale Property:<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-alpha ol-marker-4" id="subsec-Ftrans_prop-2-2-2">
+<li id="subsec-Ftrans_prop-2-2-2-1">
+<div class="para" id="subsec-Ftrans_prop-2-2-2-1-1">If <span class="process-math">\(F(s)\)</span> is the Fourier transform of <span class="process-math">\(f(x)\text{,}\)</span> then <span class="process-math">\(\frac{1}{a}F\left(\frac{s}{a}\right)\)</span> is the Fourier transform of <span class="process-math">\(f(ax)\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-Ftrans_prop-2-2-2-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-Ftrans_prop-2-2-2-1-2-1">
+<div class="para">We have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f(x)\} =F(s) =  \int\limits_{-\infty}^{\infty} e^{-isx}f(x) \,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\therefore  \mathscr{F}\{f(ax)\}=	\int\limits_{-\infty}^{\infty} e^{-isx}f(ax) \,dx = \int\limits_{-\infty}^{\infty} e^{-ist/a}f(t) \,dt/a 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= \frac{1}{a}\int\limits_{-\infty}^{\infty} e^{(-is/a)t}f(t) \,dt = \frac{1}{a}F\left(\frac{s}{a}\right) 
+\end{equation*}
+</div>
+<div class="para">[put <span class="process-math">\(ax=t\)</span>]</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-2-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 2.a.1"><a href="#subsec-Ftrans_prop-2-2-2-1-2" title="Copy heading and permalink for Proof 2.a.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 2.a"><a href="#subsec-Ftrans_prop-2-2-2-1" title="Copy heading and permalink for Item 2.a">🔗</a></div>
+</li>
+<li id="subsec-Ftrans_prop-2-2-2-2">
+<div class="para" id="subsec-Ftrans_prop-2-2-2-2-1">
+<span class="process-math">\(F_{s}(s)\)</span> is the Fourier sine transform of <span class="process-math">\(f(x)\text{,}\)</span> then Fourier sine transform of <span class="process-math">\(f\left(\frac{x}{a}\right)\)</span> is <span class="process-math">\(aF_{s}(as)\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-Ftrans_prop-2-2-2-2-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-Ftrans_prop-2-2-2-2-2-1">
+<div class="displaymath process-math">
+\begin{equation*}
+F_{s}\{f\left(\frac{x}{a}\right)\}= \int\limits_{0}^{\infty}f\left(\frac{x}{a}\right)\sin sx \,dx = \int\limits_{0}^{\infty}f(t) \sin (sat)a\,dt
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{0}^{\infty}af(t) \sin (sat)\,dt = aF_{s}(as)
+\end{equation*}
+</div>
+<div class="para">put <span class="process-math">\(\frac{x}{a}=t\)</span>]</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-2-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 2.b.1"><a href="#subsec-Ftrans_prop-2-2-2-2-2" title="Copy heading and permalink for Proof 2.b.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 2.b"><a href="#subsec-Ftrans_prop-2-2-2-2" title="Copy heading and permalink for Item 2.b">🔗</a></div>
+</li>
+<li id="subsec-Ftrans_prop-2-2-2-3">
+<div class="para logical" id="subsec-Ftrans_prop-2-2-2-3-1">
+<div class="displaymath process-math">
+\begin{equation*}
+F_{c}\{f\left(\frac{x}{a}\right)\}= aF_{c}(as)
+\end{equation*}
+</div>
+<div class="para">[We can easily proved this as above].</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-2-2-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2.c"><a href="#subsec-Ftrans_prop-2-2-2-3" title="Copy heading and permalink for Item 2.c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Item 2"><a href="#subsec-Ftrans_prop-2-2" title="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="subsec-Ftrans_prop-2-3">
+<div class="para" id="subsec-Ftrans_prop-2-3-1">Shifting Property: If <span class="process-math">\(F(s)\)</span> is the Fourier transform of <span class="process-math">\(f(x)\text{,}\)</span> then <span class="process-math">\(F(s)e^{-iax}\)</span> is the Fourier transform of <span class="process-math">\(f(x-a)\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-Ftrans_prop-2-3-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-Ftrans_prop-2-3-2-1">
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f(x-a)\} = \int\limits_{-\infty}^{\infty}f(x-a)e^{-isx} \,dx = \int\limits_{-\infty}^{\infty}f(t)e^{-is(a+t)} \,dt   
+\end{equation*}
+</div>
+<div class="para">put, <span class="process-math">\([x-a=t]\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=	\int\limits_{-\infty}^{\infty} e^{-isa}.e^{-ist}f(t) \,dt 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= e^{-isa}.\int\limits_{-\infty}^{\infty} e^{-ist}f(t) \,dt = e^{-isa}F(s).
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Ftrans_prop-2-3-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 3.1"><a href="#subsec-Ftrans_prop-2-3-2" title="Copy heading and permalink for Proof 3.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 3"><a href="#subsec-Ftrans_prop-2-3" title="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Subsection 6.1.6: Properties of Fourier Transforms"><a href="#subsec-Ftrans_prop" title="Copy heading and permalink for Subsection 6.1.6: Properties of Fourier Transforms">🔗</a></div></section><section class="subsection" id="subsec-ftrans_deriv"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.7</span><span class="space"> </span><span class="title">The Fourier Tansform of Derivative of <span class="process-math">\(f(x)\)</span></span>
+</h3>
+<div class="para" id="subsec-ftrans_deriv-2">The Fourier transform of derivative of <span class="process-math">\(f(x)\)</span> is <span class="process-math">\(isF(s)\text{,}\)</span> where <span class="process-math">\(F(s)\)</span> is the Fourier transform of <span class="process-math">\(f(x)\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#subsec-ftrans_deriv-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-ftrans_deriv-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-ftrans_deriv-3-1">
+<div class="para">We have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f(x)\} = \int\limits_{-\infty}^{\infty}e^{-isx}f(x) \,dx
+\end{equation*}
+</div>
+<div class="para">Now replace <span class="process-math">\(f(x)\)</span> by <span class="process-math">\(f'(x)\)</span> we get -</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f'(x)\} = \int\limits_{-\infty}^{\infty}e^{-isx}f'(x) \,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= \left.e^{-isx}f(x)\right\vert_{-\infty}^{\infty} + is \int\limits_{-\infty}^{\infty}f(x)e^{-isx}\,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= 0+is\mathscr{F}\{f(x)\}.
+\end{equation*}
+</div>
+<div class="para">[<span class="process-math">\(\because f(x) \rightarrow 0 \)</span> as <span class="process-math">\(x\rightarrow \pm \infty\)</span>] Also, generalising these for <span class="process-math">\(n^{th}\)</span> derivatives, we get -</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{f^{n}(x)\}   =  \mathscr{F}\{\frac{d^{n}f(x)}{\,dx^{n}}\}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+= \int\limits_{-\infty}^{\infty}\frac{d^{n}f(x)}{\,dx^{n}}e^{-isx}\,dx
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=  \left[\frac{d^{n-1}f(x)}{\,dx^{n-1}}e^{-isx}\right]_{-\infty}^{\infty} - \int\limits_{-\infty}^{\infty}\frac{d^{n-1}f(x)}{\,dx^{n-1}}e^{-isx}(-is)\,dx
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=0+is\int\limits_{-\infty}^{\infty}\frac{d^{n-1}f(x)}{\,dx^{n-1}}e^{-isx}(-is)\,dx = (is)^{1}\mathscr{F}\{\frac{d^{n-1}f(x)}{\,dx^{n-1}}\}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-ftrans_deriv-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-ftrans_deriv-3-2">
+<div class="para">Similarly, we can show that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}\{\frac{d^{n}f(x)}{\,dx^{n}}\} = (is)^{n}\mathscr{F}\{f(x)\} = (is)^{n} F(s)
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-ftrans_deriv-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 6.1.7.1"><a href="#subsec-ftrans_deriv-3" title="Copy heading and permalink for Proof 6.1.7.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 6.1.7: The Fourier Tansform of Derivative of f(x)"><a href="#subsec-ftrans_deriv" title="Copy heading and permalink for Subsection 6.1.7: The Fourier Tansform of Derivative of f(x)">🔗</a></div></section><section class="subsection" id="subsec-Fconvl"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.8</span><span class="space"> </span><span class="title">Convolution Theorem</span>
+</h3>
+<div class="para logical" id="subsec-Fconvl-2">
+<div class="para">Convolution theorem is a mathematical operation widely used in communication physics. If <span class="process-math">\(F(s)\)</span> and <span class="process-math">\(G(s)\)</span> are Fourier transform of two functions <span class="process-math">\(f(x)\)</span> and <span class="process-math">\(g(x)\)</span> respectively, then Fourier transform of the convolution (coiled) of <span class="process-math">\(f(x)\)</span> and <span class="process-math">\(g(x)\)</span> is the product of their Fourier transforms, i.e.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}	\{f(x) * g(x)\} = F(s).G(s) 
+\end{equation*}
+</div>
+<div class="para">where the astric <span class="process-math">\(($*$)\)</span> denotes convolution (not a complex conjugate).</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Fconvl-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-Fconvl-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-Fconvl-3-1">
+<div class="para">The convolution means</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x)*g(x) = \int\limits_{-\infty}^{\infty} f(\xi)g(x-\xi)\,d\xi = \int\limits_{-\infty}^{\infty} f(x-\xi)g(\xi)\,d\xi
+\end{equation*}
+</div>
+<div class="para">derive from the Dirac Delta function</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(\alpha) = \int\limits_{-\infty}^{\infty}\delta(\alpha-x)f(x)\,dx. 
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathscr{F}	\{f(x) * g(x)\} = \int\limits_{-\infty}^{\infty}e^{-isx}\{f(x) * g(x)\}\,dx
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{x=-\infty}^{\infty}\frac{1}{2\pi}\left[ \int\limits_{\xi=-\infty}^{\infty}f(\xi)g(x-\xi)\,d\xi\right] e^{-isx}\,dx
+\end{equation*}
+</div>
+<div class="para">(on changing the order of integration)</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{\xi=-\infty}^{\infty}\left[f(\xi)\int\limits_{x=-\infty}^{\infty}g(x-\xi) e^{-isx}\,dx\right]\,d\xi
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{\xi=-\infty}^{\infty}f(\xi)\left[\int\limits_{x=-\infty}^{\infty}g(x-\xi) e^{-is(x-\xi)}\,d(x-\xi)\right]e^{-is\xi}\,d\xi;    \quad  x-\xi=\lambda	
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{\xi=-\infty}^{\infty} f(\xi)e^{-is\xi}\,d\xi\left[ \int\limits_{\lambda=-\infty}^{\infty}g(\lambda)e^{-is\lambda}\,d\lambda\right]
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\int\limits_{\xi=-\infty}^{\infty} f(\xi)e^{-is\xi}\,d\xi\cdot\mathscr{F}\{g(\lambda)\}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\mathscr{F}\{f(\xi\}\cdot \mathscr{F}\{g(\lambda)\} = F(s).G(s).
+\end{equation*}
+</div>
+<div class="para">If <span class="process-math">\(x\)</span> is time and <span class="process-math">\(s\)</span> is frequency then convolution of two signal in time domain corresponds to the multiplication of their Fourier transform in frequency domain.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-Fconvl-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 6.1.8.1"><a href="#subsec-Fconvl-3" title="Copy heading and permalink for Proof 6.1.8.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 6.1.8: Convolution Theorem"><a href="#subsec-Fconvl" title="Copy heading and permalink for Subsection 6.1.8: Convolution Theorem">🔗</a></div></section><section class="subsection" id="subsec-infnt_FT"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">6.1.9</span><span class="space"> </span><span class="title">Choice of infinite Sine or Cosine Transforms to Boundary Value Problems</span>
+</h3>
+<div class="para logical" id="subsec-infnt_FT-2">
+<div class="para">The choice of sine or cosine transform is decided by the form of boundary conditions.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+\mathscr{F}_{c}\{\frac{\partial^{2}u}{\partial x^{2}}\} = \int\limits_{0}^{\infty}\frac{\partial^{2}u}{\partial x^{2}}\cos sx\,dx = \left[\frac{\partial u}{\partial x}\cos sx\right]_{0}^{\infty} +s\int\limits_{0}^{\infty}\frac{\partial u}{\partial x}\sin sx\,dx
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+=\left(-\frac{\partial u}{\partial x}\right)_{x=0}+s\left[u\sin sx\right]_{0}^{\infty} -s^{2}\int\limits_{0}^{\infty}u\cos sx\,dx \quad [\text{if}\quad \lim\limits_{x \to \infty}\frac{\partial u}{\partial x}=0.]
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html" id="eqn-infnt_FT1">
+\begin{equation}
+\therefore \quad  \mathscr{F}_{c}\{\frac{\partial^{2}u}{\partial x^{2}}\} 
+= \left(-\frac{\partial u}{\partial x}\right)_{x=0} -s^{2}\bar{u_{c}} \tag{6.1.12}
+\end{equation}
+</div>
+<div class="para">If</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+\lim\limits_{x \to \infty}u=0 \quad \text{and}\quad \int\limits_{0}^{\infty}u\cos sx\,dx = \bar{u_{c}}=\mathscr{F}_{c}\{u\}
+\end{equation*}
+</div>
+<div class="para">also,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+\mathscr{F}_{s}\{\frac{\partial^{2}u}{\partial x^{2}}\} = \int\limits_{0}^{\infty}\frac{\partial^{2}u}{\partial x^{2}}\sin sx \,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+= \left[\frac{\partial^{2}u}{\partial x^{2}}\sin sx\right]_{0}^{\infty}-s\int\limits_{0}^{\infty}\frac{\partial u}{\partial x}\cos sx\,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+=-s\left[\left.u\cos sx\right\vert_{0}^{\infty}+s\int\limits_{0}^{\infty}u\sin sx\,dx\right]
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html" id="eqn-infnt_FT2">
+\begin{equation}
+\therefore  \mathscr{F}_{s}\{\frac{\partial^{2}u}{\partial x^{2}}\}=s(u)_{x=0}-s^{2}\bar{u_{s}}\tag{6.1.13}
+\end{equation}
+</div>
+<div class="para">if</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-infnt_FT1.html ./knowl/xref/eqn-infnt_FT2.html">
+\begin{equation*}
+\lim\limits_{x \to \infty}u =0\quad \text{and}\quad \int\limits_{0}^{\infty}u\sin sx\,dx = \bar{u_{s}}.
+\end{equation*}
+</div>
+<div class="para">From equations <a href="sec_sixth-ftrans.html#eqn-infnt_FT1" class="xref" data-knowl="./knowl/xref/eqn-infnt_FT1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.12">(6.1.12)</a> and <a href="sec_sixth-ftrans.html#eqn-infnt_FT2" class="xref" data-knowl="./knowl/xref/eqn-infnt_FT2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.1.13">(6.1.13)</a>, it follows that if we want to remove the term <span class="process-math">\(\frac{\partial^{2}u}{\partial x^{2}}\)</span> from a given differential equation then we require</div>
+<ol class="lower-roman ol-marker-5" id="subsec-infnt_FT-2-13">
+<li id="subsec-infnt_FT-2-13-1">
+<div class="para" id="p-derived-subsec-infnt_FT-2-13-1">
+<span class="process-math">\(\left(\frac{\partial u}{\partial x}\right)_{x=0}\)</span> in cosine transform and</div>
+<div class="autopermalink" data-description="Item i"><a href="#subsec-infnt_FT-2-13-1" title="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="subsec-infnt_FT-2-13-2">
+<div class="para" id="p-derived-subsec-infnt_FT-2-13-2">
+<span class="process-math">\((u)_{x=0}\)</span> in sine transform.</div>
+<div class="autopermalink" data-description="Item ii"><a href="#subsec-infnt_FT-2-13-2" title="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-infnt_FT-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 6.1.9: Choice of infinite Sine or Cosine Transforms to Boundary Value Problems"><a href="#subsec-infnt_FT" title="Copy heading and permalink for Subsection 6.1.9: Choice of infinite Sine or Cosine Transforms to Boundary Value Problems">🔗</a></div></section><div class="autopermalink" data-description="Section 6.1: Dirac Delta Function"><a href="#sec_sixth-ftrans" title="Copy heading and permalink for Section 6.1: Dirac Delta Function">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ch_sixth.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_sixth-examplesA.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>
