@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Vector Integration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematical Methods">
+<meta property="book:author" content="Sunil Karna">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.11.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.49eb29f446982553.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.8afc9108798b9170.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.f4ab138da65f4203.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="changeme" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></h1>
+<p class="byline">Sunil Karna</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="sec_first-examplesA.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_first.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_first-examplesB.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-dedication"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Dedication</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="frontmatter-6.html" class="internal"><span class="title">Preface</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch_first.html" class="internal"><span class="codenumber">1</span> <span class="title">Vector Analysis</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-intro.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Vector Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec_addvec-subsection" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Addition of Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_subvec" class="internal"><span class="codenumber">1.1.1.1</span> <span class="title">Subtraction of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_mltvec" class="internal"><span class="codenumber">1.1.1.2</span> <span class="title">Scalar Multiplication of a Vector</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_compntvec" class="internal"><span class="codenumber">1.1.1.3</span> <span class="title">Components of a Vector</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-dbetpnts" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Distance between two points</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lineseg" class="internal"><span class="codenumber">1.1.3</span> <span class="title">Dividing the line segments</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lincombvects" class="internal"><span class="codenumber">1.1.4</span> <span class="title">Linear Combination of Vectors</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-intro.html#subsec-prodvect" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Product of Two Vectors</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-dotprod" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">Scalar or Dot Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-crosprod" class="internal"><span class="codenumber">1.1.5.2</span> <span class="title">Vector or Cross Product</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-sctrip" class="internal"><span class="codenumber">1.1.6</span> <span class="title">Scalar Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-vectripl" class="internal"><span class="codenumber">1.1.7</span> <span class="title">Vector Triple Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-recvec" class="internal"><span class="codenumber">1.1.8</span> <span class="title">Reciprocal Vectors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-diffvects" class="internal"><span class="codenumber">1.1.9</span> <span class="title">Differentiation of a Vector with respect to Scalars</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-field.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Field</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-gradscf" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gradient of a Scalar Function</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-delphi" class="internal"><span class="codenumber">1.2.1.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-dirderv" class="internal"><span class="codenumber">1.2.1.2</span> <span class="title">Directional Derivative</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-div_vecfunc" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Divergence of  a  Vector  Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_first-field.html#subsec-curl_vect" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Curl of a Vector Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesA.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_first-vectinteg.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Vector Integration</span></a></div>
+<ul class="structural toc-item-list active">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-lineint" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The Line Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-surf_int" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The Surface Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-volint" class="internal"><span class="codenumber">1.4.3</span> <span class="title">The Volume Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-divergence_thrm" class="internal"><span class="codenumber">1.4.4</span> <span class="title">Gauss’s Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-stoke_thrm" class="internal"><span class="codenumber">1.4.5</span> <span class="title">Stoke’s Theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesB.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_first-curvcord.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Curvilinear Coordinates</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-grad_curvcord" class="internal"><span class="codenumber">1.6.1</span> <span class="title">The Gradient in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-div_curvcord" class="internal"><span class="codenumber">1.6.2</span> <span class="title">The Divergence in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-curl_curvcord" class="internal"><span class="codenumber">1.6.3</span> <span class="title">The Curl in Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-lapl_curvcord" class="internal"><span class="codenumber">1.6.4</span> <span class="title">Laplacian in Curvilinear Coordinate Systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-cylind_cord" class="internal"><span class="codenumber">1.6.5</span> <span class="title">Cylindrical  Orthogonal Curvilinear Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-spher_cord" class="internal"><span class="codenumber">1.6.6</span> <span class="title">Spherical  Orthogonal Curvilinear  Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesC.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_first.html" class="internal"><span class="codenumber">1.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_second.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-intro.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_depnd" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Linear Dependence and Independence</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-intro.html#subsec-2dimen_vect" class="internal"><span class="codenumber">2.1.3</span> <span class="title">Dimensionality of a Vector Space</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-inner_prod" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Inner Product</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2gram_orth" class="internal"><span class="codenumber">2.1.3.2</span> <span class="title">Gram Schmidt’s Orthogonalization</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_trans" class="internal"><span class="codenumber">2.1.4</span> <span class="title">Linear Transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_op" class="internal"><span class="codenumber">2.1.5</span> <span class="title">Linear Operators</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesA.html" class="internal"><span class="codenumber">2.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_second-matrix.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Matrix</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-matrx_algb" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Matrix Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-add_subt" class="internal"><span class="codenumber">2.3.1.1</span> <span class="title">Addition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-multp" class="internal"><span class="codenumber">2.3.1.2</span> <span class="title">Multiplication</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-transpose" class="internal"><span class="codenumber">2.3.2</span> <span class="title">The Transpose of a Matrix, <span class="process-math">\(A^{t}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-comp_conj" class="internal"><span class="codenumber">2.3.3</span> <span class="title">Complex - Conjugate of a Matrix, <span class="process-math">\(A^{*}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-herm_conj" class="internal"><span class="codenumber">2.3.4</span> <span class="title">Hermitian Conjugate of a Matrix, <span class="process-math">\(A^{\dagger}\)</span></span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-matrix.html#subsec-sq_mat" class="internal"><span class="codenumber">2.3.5</span> <span class="title">Special Square Matrices</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unit_mat" class="internal"><span class="codenumber">2.3.5.1</span> <span class="title">Unit or Identity Matrix:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-dia_mat" class="internal"><span class="codenumber">2.3.5.2</span> <span class="title">Diagonal Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-inv_mat" class="internal"><span class="codenumber">2.3.5.3</span> <span class="title">The Inverse, Singular, and Non - Singular Matrices</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-cof_mat" class="internal"><span class="codenumber">2.3.5.4</span> <span class="title">Cofactor Matrix, <span class="process-math">\(A^{c}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-adj_mat" class="internal"><span class="codenumber">2.3.5.5</span> <span class="title">Adjoint of a Matrix, <span class="process-math">\(\hat{A}\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-self_adj" class="internal"><span class="codenumber">2.3.5.6</span> <span class="title">Self - Adjoint Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-sym_mat" class="internal"><span class="codenumber">2.3.5.7</span> <span class="title">Symmetric Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-skew_mat" class="internal"><span class="codenumber">2.3.5.8</span> <span class="title">Antisymmetric (Skew) Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-herm_mat" class="internal"><span class="codenumber">2.3.5.9</span> <span class="title">Hermitian Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unitary_mat" class="internal"><span class="codenumber">2.3.5.10</span> <span class="title">Unitary Matrix</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-orth_mat" class="internal"><span class="codenumber">2.3.5.11</span> <span class="title">Orthogonal Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-trace_mat" class="internal"><span class="codenumber">2.3.6</span> <span class="title">The Trace of a Matrix</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesB.html" class="internal"><span class="codenumber">2.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-eigen.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Eigen Value Problem</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesC.html" class="internal"><span class="codenumber">2.6</span> <span class="title">ExamplesC</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-python.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Python Code for Matrix</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_second.html" class="internal"><span class="codenumber">2.8</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_third.html" class="internal"><span class="codenumber">3</span> <span class="title">Tensor Analysis</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_third-intro.html#subsec-cont_cov" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Contravarient and Covarient Tensors</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-skew_tens" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Symmetric and Antisymmetric Tensors</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-coord_trans" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Transformation of Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-dummy" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Dummy Suffix</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-metric" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The line element and a metric tensor</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_third-examplesA.html" class="internal"><span class="codenumber">3.3</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_third-mit.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Moment of Inertia Tensor</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fourth.html" class="internal"><span class="codenumber">4</span> <span class="title">Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-diff.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Solution of a Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-first_order-diff" class="internal"><span class="codenumber">4.1.1</span> <span class="title">First Order Linear Differential Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-second_order-diff" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Second Order Linear Differential Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-leqconst_coeff" class="internal"><span class="codenumber">4.1.2.1</span> <span class="title">Linear Equations with Constant Coefficients</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-PI-funct" class="internal"><span class="codenumber">4.1.2.2</span> <span class="title">General Method of Finding the Particular Integral of Any Function <span class="process-math">\(\phi(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-var_coef" class="internal"><span class="codenumber">4.1.2.3</span> <span class="title">Linear Equations with Variable Coefficients</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesA.html" class="internal"><span class="codenumber">4.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-power.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Power Series Method</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesB.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Special Functions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsec-Legnd_eq" class="internal"><span class="codenumber">4.5.1</span> <span class="title">Legendre’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_rodrg" class="internal"><span class="codenumber">4.5.1.1</span> <span class="title">Rodrigue’s Formula</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legnd" class="internal"><span class="codenumber">4.5.1.2</span> <span class="title">Legendre Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-genrt_legn" class="internal"><span class="codenumber">4.5.1.3</span> <span class="title">Generating Function for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-Legn_import" class="internal"><span class="codenumber">4.5.1.4</span> <span class="title">Some Important Results</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_recurrnc" class="internal"><span class="codenumber">4.5.1.5</span> <span class="title">Recurrence Relations for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_orth" class="internal"><span class="codenumber">4.5.1.6</span> <span class="title">Orthogonality of Legendre’s Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_assoc" class="internal"><span class="codenumber">4.5.1.7</span> <span class="title">The Associated Legendre’s Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesC.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Bessel’s Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsec-bessl_fn" class="internal"><span class="codenumber">4.7.1</span> <span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn" class="internal"><span class="codenumber">4.7.1.1</span> <span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_intg" class="internal"><span class="codenumber">4.7.1.2</span> <span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_recr" class="internal"><span class="codenumber">4.7.1.3</span> <span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_orth" class="internal"><span class="codenumber">4.7.1.4</span> <span class="title">Orthogonality of Bessel’s Functions</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesD.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Examples D</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html" class="internal"><span class="codenumber">4.9</span> <span class="title">Hermite Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsec-hermit-pol" class="internal"><span class="codenumber">4.9.1</span> <span class="title">Hermite Polynomials <span class="process-math">\(H_{n}(x)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_genfn" class="internal"><span class="codenumber">4.9.1.1</span> <span class="title">Generating Function for <span class="process-math">\(H_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_rodrg" class="internal"><span class="codenumber">4.9.1.2</span> <span class="title">Rodrigue’s Formula for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_recr" class="internal"><span class="codenumber">4.9.1.3</span> <span class="title">Recurrence Relation for Hermite Polynomials</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_orth" class="internal"><span class="codenumber">4.9.1.4</span> <span class="title">Orthogonality of Hermite Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesE.html" class="internal"><span class="codenumber">4.10</span> <span class="title">Examples E</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html" class="internal"><span class="codenumber">4.11</span> <span class="title">Laguerre Differential Equation</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsec-laguer_pol" class="internal"><span class="codenumber">4.11.1</span> <span class="title">Laguerre’s Polynomial</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_genfn" class="internal"><span class="codenumber">4.11.1.1</span> <span class="title">Generating Function for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_rodr" class="internal"><span class="codenumber">4.11.1.2</span> <span class="title">Rodrigue’s Differential Formula for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_recr" class="internal"><span class="codenumber">4.11.1.3</span> <span class="title">Recurrence Relation for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer-orth" class="internal"><span class="codenumber">4.11.1.4</span> <span class="title">Orthogonal Property of Laguerre Polynomials</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesF.html" class="internal"><span class="codenumber">4.12</span> <span class="title">Examples F</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fourth.html" class="internal"><span class="codenumber">4.13</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_fifth.html" class="internal"><span class="codenumber">5</span> <span class="title">Fourier Series</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-trig.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Fourier Cosine and Sine Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_fifth-trig.html#subsec-fourier_sum" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Summing of Fourier Series</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
+</li></ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesB.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Examples B</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_fifth-frinterval.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Change of Interval</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_complex" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Complex Form of Fourier Series</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_intg" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Fourier Integral</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-gibbs_phen" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Gibb’s Phenomenon</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesC.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_fifth.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_sixth.html" class="internal"><span class="codenumber">6</span> <span class="title">Integral Transform</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Dirac Delta Function</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-dirac_prop" class="internal"><span class="codenumber">6.1.1</span> <span class="title">Properties of Delta functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fourier_trans" class="internal"><span class="codenumber">6.1.2</span> <span class="title">Fourier Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fourier_inttrans" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Fourier Integral Theorem</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fint_forms" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Different Forms of Fourier Integral.</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-rayleigh_theorm" class="internal"><span class="codenumber">6.1.3</span> <span class="title">Parseval’s Indentity for Fourier Transform.  (Rayleigh’s Theorem)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fsine_trans" class="internal"><span class="codenumber">6.1.4</span> <span class="title">The (Infinite) Fourier Sine Transform of <span class="process-math">\(\mathcal{F}(k)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-imprt_intgs" class="internal"><span class="codenumber">6.1.5</span> <span class="title">Some important Integrals:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Ftrans_prop" class="internal"><span class="codenumber">6.1.6</span> <span class="title">Properties of Fourier Transforms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-ftrans_deriv" class="internal"><span class="codenumber">6.1.7</span> <span class="title">The Fourier Tansform of Derivative of <span class="process-math">\(f(x)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-Fconvl" class="internal"><span class="codenumber">6.1.8</span> <span class="title">Convolution Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-infnt_FT" class="internal"><span class="codenumber">6.1.9</span> <span class="title">Choice of infinite Sine or Cosine Transforms to Boundary Value Problems</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesA.html" class="internal"><span class="codenumber">6.2</span> <span class="title">ExamplesA</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prop_LapTrans" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Properties of Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Lap_linear" class="internal"><span class="codenumber">6.3.1.1</span> <span class="title">Linear Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Ishift" class="internal"><span class="codenumber">6.3.1.2</span> <span class="title">First-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Inv_LapTrans" class="internal"><span class="codenumber">6.3.1.3</span> <span class="title">Inverse Laplace Transforms</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-derv_LT" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Laplace Transform of the Derivative of <span class="process-math">\(f(t)\)</span></span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-nderv_LT" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Laplace Transform of Derivative of order <span class="process-math">\(n\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Int_LT" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Laplace Transform of Integral of <span class="process-math">\(f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prod_LT" class="internal"><span class="codenumber">6.3.3</span> <span class="title">Laplace Transform of <span class="process-math">\(t^{n}f(t)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-scale_LT" class="internal"><span class="codenumber">6.3.4</span> <span class="title">The Change of Scale Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-frac_LT" class="internal"><span class="codenumber">6.3.5</span> <span class="title">Laplace Transform of <span class="process-math">\(\frac{1}{t}f(t)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesB.html" class="internal"><span class="codenumber">6.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Solution of Differential Equations by Laplace Transforms</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-usf_LT1" class="internal"><span class="codenumber">6.5.1</span> <span class="title">Unit Step Function</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-ssp_LT" class="internal"><span class="codenumber">6.5.2</span> <span class="title">Second-Shifting Property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-pf_LT" class="internal"><span class="codenumber">6.5.3</span> <span class="title">Priodic Functions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-conv_LT" class="internal"><span class="codenumber">6.5.4</span> <span class="title">Convolution Theorem</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesC.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Examples C</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_sixth.html" class="internal"><span class="codenumber">6.7</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch_seventh.html" class="internal"><span class="codenumber">7</span> <span class="title">Partial Differential Equation (PDE)</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html" class="internal"><span class="codenumber">7.1</span> <span class="title">1D Wave Equation in Stretched String</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-sol_vs" class="internal"><span class="codenumber">7.1.1</span> <span class="title">Solution of Wave Equation for Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-dalembert" class="internal"><span class="codenumber">7.1.2</span> <span class="title">D’Alembert’s Solution of Vibrating String</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwaveeqn" class="internal"><span class="codenumber">7.1.3</span> <span class="title">Two Dimensional Wave Equation for Vibrating Membrane</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwave_sol" class="internal"><span class="codenumber">7.1.4</span> <span class="title">Solution of Two Dimensional Wave Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-rect_memb" class="internal"><span class="codenumber">7.1.4.1</span> <span class="title">Rectangular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-cir_memb" class="internal"><span class="codenumber">7.1.4.2</span> <span class="title">Circular Membrane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-3D_wave" class="internal"><span class="codenumber">7.1.4.3</span> <span class="title">Three Dimensional Wave Equation</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesA.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Examples A</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Heat Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-1D_heat" class="internal"><span class="codenumber">7.3.1</span> <span class="title">1D Equation of Heat Flow</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_0ed" class="internal"><span class="codenumber">7.3.1.1</span> <span class="title">If ends of a bar are at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_inslbar" class="internal"><span class="codenumber">7.3.1.2</span> <span class="title">If ends of the bar are insulated</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_u0" class="internal"><span class="codenumber">7.3.1.3</span> <span class="title">If one end of a bar at temperature <span class="process-math">\(u_{o}\)</span> and the other at temperature zero</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_infbar" class="internal"><span class="codenumber">7.3.1.4</span> <span class="title">Temperature in an infinite bar</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_heat" class="internal"><span class="codenumber">7.3.2</span> <span class="title">Two Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-Lapleqn" class="internal"><span class="codenumber">7.3.3</span> <span class="title">Laplace’s Equation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_lapleqn" class="internal"><span class="codenumber">7.3.4</span> <span class="title">Two Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_cartsn" class="internal"><span class="codenumber">7.3.4.1</span> <span class="title">In Cartesian Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_ccylnd" class="internal"><span class="codenumber">7.3.4.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_heat" class="internal"><span class="codenumber">7.3.5</span> <span class="title">Three Dimensional Equation of Heat Flow</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_lapleq" class="internal"><span class="codenumber">7.3.6</span> <span class="title">Three Dimensional Laplace’s Equation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplRect" class="internal"><span class="codenumber">7.3.6.1</span> <span class="title">In Rectangular Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl" class="internal"><span class="codenumber">7.3.6.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_lalpsph" class="internal"><span class="codenumber">7.3.6.3</span> <span class="title">In Spherical Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesB.html" class="internal"><span class="codenumber">7.4</span> <span class="title">ExamplesB</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_seventh.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Exercise</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A</span> <span class="title">List of Symbols</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B</span> <span class="title">The partial differential equation</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="backmatter-6.html" class="internal"><span class="title">Index</span></a></div></li>
+<li class="toc-item toc-references"><div class="toc-title-box"><a href="refs-list.html" class="internal"><span class="title">References</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-8.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec_first-vectinteg"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">1.4</span><span class="space"> </span><span class="title">Vector Integration</span>
+</h2>
+<section class="introduction" id="sec_first-vectinteg-2"><div class="para logical" id="sec_first-vectinteg-2-1">
+<div class="para">Integration is the reverse process of differentiation. Thus, if <span class="process-math">\(\frac{d}{dt}\vec{F}(t) =\vec{v}(t)\)</span> then,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int\vec{v}(t)dt=\int \frac{d}{dt}\vec{F}(t) dt=\vec{F}(t)+c 
+\end{equation*}
+</div>
+<div class="para">where the constant <span class="process-math">\(c\)</span> is known as the constant of integration. The value of <span class="process-math">\(c\)</span>is determined by  the initial or the geometrical conditions. The above integral is called an indefinite integral of <span class="process-math">\(\vec{v}(t)\)</span> with respect to <span class="process-math">\(t\text{.}\)</span> The integral    between the limits <span class="process-math">\(t = t_{1}\)</span> to <span class="process-math">\(t_{2}\text{,}\)</span> can be written as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int^{t_{2}}_{t_{1}}\left(\vec{v}(t) dt\right)= \left[\vec{F}(t)+c\right]^{t_{2}}_{t_{1}}= \vec{F}(t_{2})-\vec{F}(t_{1})
+\end{equation*}
+</div>
+<div class="para">and is called the definite integral of <span class="process-math">\(\vec{v}(t)\text{.}\)</span> It is also defined as the limit of the sum.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-vectinteg-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsection" id="subsec-lineint"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.4.1</span><span class="space"> </span><span class="title">The Line Integral</span>
+</h3>
+<figure class="figure figure-like" id="fig-fig15"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/fig15.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.4.1<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.4.1"><a href="#fig-fig15" title="Copy heading and permalink for Figure 1.4.1">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-lineint-3">
+<div class="para">Let us consider a curve <span class="process-math">\(AB\text{,}\)</span> as shown in <a href="sec_first-vectinteg.html#fig-fig15" class="xref" data-knowl="./knowl/xref/fig-fig15.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.4.1">Figure 1.4.1</a> and a vector function <span class="process-math">\(\vec{F}(x,y,z)\)</span> acting  at  a point  P  then the line integral of a vector function <span class="process-math">\(\vec{F}\)</span>  along  that  curve is  defined  as  integral of  the component of  <span class="process-math">\(\vec{F}\)</span> along the tangent to the curve <span class="process-math">\(AB\text{.}\)</span> Therefore, the component of <span class="process-math">\(\vec{F}\)</span> along a tangent <span class="process-math">\(PT\)</span> at  P = dot product of <span class="process-math">\(\vec{F}\)</span> with a unit vector along <span class="process-math">\(PT\text{.}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig15.html">
+\begin{equation*}
+\text{or,}\quad \vec{F}\cdot \hat{T}=\vec{F}\cdot \frac{\,d\vec{r}}{\,ds} 
+\end{equation*}
+</div>
+<div class="para">[<span class="process-math">\(\because \frac{\,d\vec{r}}{\,ds}\)</span>  is a unit vector along <span class="process-math">\(PT\)</span> and <span class="process-math">\(\,d\vec{r}\)</span> is a small element and <span class="process-math">\(\,ds\)</span> is a  small arc of curve at P.]</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig15.html">
+\begin{equation*}
+\therefore  \text{Line integral}\quad = \sum\vec{F}\cdot \frac{\,d\vec{r}}{\,ds}, 
+\end{equation*}
+</div>
+<div class="para">from A to B along the curve</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig15.html">
+\begin{equation*}
+=\int_{c}\left(\vec{F}\cdot \frac{\,d\vec{r}}{\,ds}\right) \,ds = \int_{c}\vec{F}\cdot \,d\vec{r}. 
+\end{equation*}
+</div>
+<div class="para">If a force  <span class="process-math">\(\vec{F}\)</span> is acting on a particle along arc AB, then the line integral gives the total work done by the force as work done = <span class="process-math">\(\int^{B}_{A} \vec{F}\cdot \,d\vec{r}\text{.}\)</span> If <span class="process-math">\(\vec{F}\)</span> be the velocity of a liquid, then the line integral <span class="process-math">\(\int_{c}\vec{F}\cdot \,d\vec{r}\)</span> is called the flow of a vector field along the curve <span class="process-math">\(\mathcal{C}\)</span> or the circulation of <span class="process-math">\(\vec{F}\)</span> around the curve <span class="process-math">\(\mathcal{C}\text{.}\)</span>  If <span class="process-math">\(\int_{c}\vec{F}\cdot \,d\vec{r} = 0\text{,}\)</span> then, <span class="process-math">\(\vec{F}\)</span> is called an irrotational vector. The integration around a closed curve is denoted by the symbol <span class="process-math">\(\oint\)</span> in place of <span class="process-math">\(\int\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-lineint-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.4.1: The Line Integral"><a href="#subsec-lineint" title="Copy heading and permalink for Subsection 1.4.1: The Line Integral">🔗</a></div></section><section class="subsection" id="subsec-surf_int"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.4.2</span><span class="space"> </span><span class="title">The Surface Integral</span>
+</h3>
+<figure class="figure figure-like" id="fig-fig16"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/fig16.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.4.2<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.4.2"><a href="#fig-fig16" title="Copy heading and permalink for Figure 1.4.2">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-surf_int-3">
+<div class="para"> Let us consider the surface S in a vector field of function <span class="process-math">\(\vec{F}\text{,}\)</span> as shown in <a href="sec_first-vectinteg.html#fig-fig16" class="xref" data-knowl="./knowl/xref/fig-fig16.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.4.2">Figure 1.4.2</a>. The  surface integral of a vector function <span class="process-math">\(\vec{F}\)</span> over the surface S  is  defined as the integral of  the components of <span class="process-math">\(\vec{F}\)</span> along the normal to the surface. Therefore, component of <span class="process-math">\(\vec{F}\)</span> along the normal <span class="process-math">\(=\vec{F}\cdot \hat{n}\)</span> where <span class="process-math">\(\hat{n}\)</span> is the unit normal vector to an element <span class="process-math">\(\,ds\)</span> and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig16.html">
+\begin{equation*}
+\hat{n} = \frac{\text{ grad } f}{\mid \text{ grad } f \mid}
+\end{equation*}
+</div>
+<div class="para">here, <span class="process-math">\(f\)</span> is a scalar function and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig16.html">
+\begin{equation*}
+\vec{\nabla} f = \frac{\partial f}{\partial n}\hat{n} = \mid \vec{\nabla f}\mid \hat{n},
+\end{equation*}
+</div>
+<div class="para">also</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig16.html">
+\begin{equation*}
+\,ds= \frac{\,dx\,dy}{\mid \hat{n} \cdot \hat{k}\mid}.
+\end{equation*}
+</div>
+<div class="para">[The projection of <span class="process-math">\(\,ds\)</span> on the <span class="process-math">\(x~y\)</span> plane is <span class="process-math">\(\mid \hat{n}\,ds\cdot \hat{k}\mid \quad \)</span> or, <span class="process-math">\(\mid \hat{n}\cdot \hat{k}\mid \,ds = \,dx\,dy\)</span>].</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-surf_int-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-surf_int-4">
+<div class="para">
+<span class="process-math">\(\therefore\)</span> Surface integral of <span class="process-math">\(\vec{F}\)</span> over S</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=\sum  \vec{F}\cdot \hat{n}=\iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right) ds.
+\end{equation*}
+</div>
+<div class="para"><dfn class="terminology">Note:</dfn></div>
+<div class="displaymath process-math">
+\begin{equation*}
+Flux  = \iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right) \,ds
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\vec{F}\)</span> is the velocity of fluid and <span class="process-math">\((\vec{F}\cdot \hat{n})\,ds\)</span> denotes the amount of fluid passing normally through the surface element  <span class="process-math">\(\,ds\)</span> per unit time. [If <span class="process-math">\(\iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right)\,ds = 0\text{,}\)</span> then <span class="process-math">\(\vec{F}\)</span> is said to be a solenoidal vector].</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-surf_int-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.4.2: The Surface Integral"><a href="#subsec-surf_int" title="Copy heading and permalink for Subsection 1.4.2: The Surface Integral">🔗</a></div></section><section class="subsection" id="subsec-volint"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.4.3</span><span class="space"> </span><span class="title">The Volume Integral</span>
+</h3>
+<figure class="figure figure-like" id="fig-fig17"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/fig17.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.4.3<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.4.3"><a href="#fig-fig17" title="Copy heading and permalink for Figure 1.4.3">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-volint-3">
+<div class="para">Let us consider the volume <span class="process-math">\(V\)</span> is enclosed by a closed the surface <span class="process-math">\(S\text{,}\)</span> as shown in <a href="sec_first-vectinteg.html#fig-fig17" class="xref" data-knowl="./knowl/xref/fig-fig17.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.4.3">Figure 1.4.3</a> which is lying in the vector field of function <span class="process-math">\(\vec{F}\text{,}\)</span> then the</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig17.html">
+\begin{equation*}
+\text{Volume Integral} = \iiint\limits_{V}\vec{F}\,dV. 
+\end{equation*}
+</div>
+<div class="para">If  <span class="process-math">\(\phi\)</span> is scalar point function in volume <span class="process-math">\(V\text{,}\)</span> then  <span class="process-math">\(\iiint\phi \,dV\)</span> is a volume integral.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-volint-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 1.4.3: The Volume Integral"><a href="#subsec-volint" title="Copy heading and permalink for Subsection 1.4.3: The Volume Integral">🔗</a></div></section><section class="subsection" id="subsec-divergence_thrm"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.4.4</span><span class="space"> </span><span class="title">Gauss’s Divergence Theorem</span>
+</h3>
+<div class="para logical" id="subsec-divergence_thrm-2">
+<div class="para"> The surface integral of the normal component of function <span class="process-math">\(\vec{F}\)</span> over the boundary of a closed surface <span class="process-math">\(S\)</span> of any shape is equal to the volume integral of the divergence of <span class="process-math">\(\vec{F}\)</span> taken throughout the enclosed volume V, i.e.,</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\mathop{\vcenter{\huge\unicode{x222F}\,}}_{S} \vec{F} \cdot \hat{n} \,dS =\iiint_{V}(\vec{\nabla}\cdot \vec{F})\,dV
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-divergence_thrm-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-divergence_thrm-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-divergence_thrm-3-1">
+<div class="para">From right - hand side of the above equation, we have -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig22.html" id="eqn-gauss1">
+\begin{equation}
+\iiint\limits_{V}(\vec{\nabla}\cdot \vec{F})\,dV=\iiint\limits_{V}\left[\frac{\partial F_{x}}{\partial x}+\frac{\partial F_{y}}{\partial y} 
++\frac{\partial F_{z}}{\partial z}\right] \,dV\tag{1.4.1}
+\end{equation}
+</div>
+<div class="para">Since the theorem is valid for any shape. We chose parallelopiped of volume V enclosed by the surface S, as showh in the figure <a href="sec_first-vectinteg.html#fig-fig22" class="xref" data-knowl="./knowl/xref/fig-fig22.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.4.4">Figure 1.4.4</a>.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-divergence_thrm-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-fig22"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/fig22.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.4.4<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.4.4"><a href="#fig-fig22" title="Copy heading and permalink for Figure 1.4.4">🔗</a></div></figcaption></figure><div class="para logical" id="subsec-divergence_thrm-3-3">
+<div class="para">From eqn. <a href="sec_first-vectinteg.html#eqn-gauss1" class="xref" data-knowl="./knowl/xref/eqn-gauss1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.1">(1.4.1)</a> let us first evaluate -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss1.html">
+\begin{equation*}
+\iiint\limits_{V}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz \quad \text{from z' to z''.} 
+\end{equation*}
+</div>
+<div class="para">That is,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss1.html">
+\begin{equation*}
+\iiint\limits_{z'}^{z"}\frac{\delta F_{z}}{\delta z}\,dx\,dy\,dz 
+\end{equation*}
+</div>
+<div class="para">[value of <span class="process-math">\(\vec{F}\)</span> along z axis is <span class="process-math">\(F_{z}(x,y,z)\)</span>]</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss1.html">
+\begin{equation*}
+\therefore \hspace{2pt} \iint\limits_{S}[F_{z}(x,y,z")-F_{z}(x,y,z')\,dx\,dy]  
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss1.html" id="eqn-gauss2">
+\begin{equation}
+=\iint\limits_{S_{2}}F_{z}(x,y,z")\,dx\,dy-\iint\limits_{S_{1}}F_{z}(x,y,z')\,dx\,dy\tag{1.4.2}
+\end{equation}
+</div>
+<div class="para">But, <span class="process-math">\(\hat{n_{1}}\cdot\hat{k}\,dS_{1}=-\,dx\,dy\)</span> (bottom surface ) and <span class="process-math">\(\hat{n_{2}}\cdot\hat{k}dS_{2}=\,dx\,dy\)</span> (top).</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-divergence_thrm-3-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-divergence_thrm-3-4">
+<div class="para">Hence from eqn. <a href="sec_first-vectinteg.html#eqn-gauss2" class="xref" data-knowl="./knowl/xref/eqn-gauss2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.2">(1.4.2)</a>, we get-</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss2.html ">
+\begin{equation*}
+\iiint\limits_{z'}^{z"}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz 
+=\iint\limits_{S_{2}}F_{z}(x,y,z")\hat{n_{2}}\cdot\hat{k}\,dS_{2}+\iint\limits_{S_{1}}F_{z}(x,y,z')\hat{n_{1}}\cdot\hat{k}dS_{1}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss2.html " id="eqn-gauss3">
+\begin{equation}
+\therefore\quad \iiint\limits_{z'}^{z"}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz  = \mathop{\vcenter{\huge\unicode{x222F}\,}}_{S} F_{z}\hat{k} \cdot \hat{n} \,dS \tag{1.4.3}
+\end{equation}
+</div>
+<div class="para">where surface integrals of the other sides are zero because <span class="process-math">\(\hat{k}\)</span> is perpendicular to the surfaces <span class="process-math">\(\,dS_{3},\,dS_{4},\,dS_{5},\,dS_{6}\text{.}\)</span>  Similarly, we can show that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss2.html " id="eqn-gauss4">
+\begin{equation}
+\iiint\limits_{V}\frac{\partial F_{x}}{\partial x}dxdydz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{x}\hat{i} \cdot \hat{n} \,dS \tag{1.4.4}
+\end{equation}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss2.html " id="eqn-gauss5">
+\begin{equation}
+\iiint\limits_{V}\frac{\partial F_{y}}{\partial y}\,dx\,dy\,dz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{y}\hat{j} \cdot \hat{n} \,dS \tag{1.4.5}
+\end{equation}
+</div>
+<div class="para">Adding eqns. <a href="sec_first-vectinteg.html#eqn-gauss3" class="xref" data-knowl="./knowl/xref/eqn-gauss3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.3">(1.4.3)–(1.4.5)</a>, we get-</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-gauss2.html ">
+\begin{equation*}
+\iiint\limits_{V}(\vec{\nabla}\cdot \vec{F})\,dV  
+= \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} (F_{x}\hat{i}+F_{y}\hat{j}+F_{z}\hat{k}) \cdot \hat{n} \,dS 
+=  \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} \vec{F}\cdot\vec{\,dS} 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-divergence_thrm-3-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 1.4.4.1"><a href="#subsec-divergence_thrm-3" title="Copy heading and permalink for Proof 1.4.4.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 1.4.4: Gauss’s Divergence Theorem"><a href="#subsec-divergence_thrm" title="Copy heading and permalink for Subsection 1.4.4: Gauss’s Divergence Theorem">🔗</a></div></section><section class="subsection" id="subsec-stoke_thrm"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.4.5</span><span class="space"> </span><span class="title">Stoke’s Theorem</span>
+</h3>
+<div class="para logical" id="subsec-stoke_thrm-2">
+<div class="para">The line integral of the tangential component of a vector <span class="process-math">\(\vec{F}\)</span> taken around a simple closed curve C is equal to the surface integral of normal component of the curl of <span class="process-math">\(\vec{F}\)</span> taken over any surface S having C as its boundary, i.e.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig23.html">
+\begin{equation*}
+\oint\limits_{C}\vec{F}\cdot\vec{\,dr}=\iint\limits_{S} \left(\vec{\nabla} \times \vec{F}\right)\cdot\hat{n}\,dS
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\hat{n}\)</span> is a unit normal vector over the surface ds, as shown in <a href="sec_first-vectinteg.html#fig-fig23" class="xref" data-knowl="./knowl/xref/fig-fig23.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.4.5">Figure 1.4.5</a>.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-stoke_thrm-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-fig23"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/fig23.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.4.5<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.4.5"><a href="#fig-fig23" title="Copy heading and permalink for Figure 1.4.5">🔗</a></div></figcaption></figure><details id="subsec-stoke_thrm-4" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period">.</span></span></h4></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsec-stoke_thrm-4-1">
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\oint\limits_{C}\vec{F}\cdot\vec{\,dr}=\iint\limits_{S} \left(\vec{\nabla} \times \hat{i}F_{x}+\vec{\nabla} \times \hat{j}F_{y}+\vec{\nabla} \times \hat{k}F_{z}\right)\cdot\hat{n}\,dS
+\end{equation*}
+</div>
+<div class="para">Let us first prove,</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html" id="eqn-stoke1">
+\begin{equation}
+\iint_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\hat{n}\cdot\hat{j}-\frac{\partial F_{x}}{\partial y}\hat{n}\cdot\hat{k}\right]\,dS\tag{1.4.6}
+\end{equation}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\left[\because \vec{\nabla} \times \hat{i}F_{x} = \left(\hat{i}\frac{\partial}{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\times \hat{i} F_{x}=-\hat{k}\frac{\partial F_{x}}{\partial y}+\hat{j}\frac{\partial F_{x}}{\partial z}\right] 
+\end{equation*}
+</div>
+<div class="para">Let <span class="process-math">\(f(x,y,z)\)</span> be the equation of surface S and its projection on x-y plane is</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html" id="eqn-stoke2">
+\begin{equation}
+\hat{n}\cdot\hat{k}\,dS = \,dx\,dy\tag{1.4.7}
+\end{equation}
+</div>
+<div class="para">but on the surface S, we have <span class="process-math">\(F_{x}(x,y,z)=F_{x}[f(x,y),y,z]\text{.}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html" id="eqn-stoke3">
+\begin{equation}
+\therefore \,dF_{x}= \frac{\partial F_{x}}{\partial y}\,dy+\frac{\partial F_{x}}{\partial z}\,dz\tag{1.4.8}
+\end{equation}
+</div>
+<div class="para">and <span class="process-math">\(\vec{\,dr}= \,dy\hat{j}+\,dz\hat{k}\text{;}\)</span> where  <span class="process-math">\(\vec{\,dr}\)</span> is tangent to the surface ds at point A and is perpendicular to <span class="process-math">\(\hat{n}\text{.}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\therefore    \vec{\,dr}\cdot\hat{n} = 0 =\,dy\hat{n}\cdot\hat{j}	+\,dz\hat{n}\cdot\hat{k}
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\hat{n}\cdot\hat{j}= \frac{\,dz}{\,dy}\hat{n}\cdot\hat{k} = -\frac{\,dz}{\,dy}\left(\frac{\,dx\,dy}{\,dS}\right)
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html" id="eqn-stoke4">
+\begin{equation}
+\therefore \hat{n}\cdot\hat{j}\,dS=-\,dx\,dz  \tag{1.4.9}
+\end{equation}
+</div>
+<div class="para">putting the values of eqns. <a href="sec_first-vectinteg.html#eqn-stoke2" class="xref" data-knowl="./knowl/xref/eqn-stoke2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.7">(1.4.7)–(1.4.9)</a>  in eqn. <a href="sec_first-vectinteg.html#eqn-stoke1" class="xref" data-knowl="./knowl/xref/eqn-stoke1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.4.6">(1.4.6)</a>, we get-</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = -\iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\,dz +\frac{\partial F_{x}}{\partial y}\,dy\right]\,dx 
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+=\int \,dx\int\limits_{y_{1},z_{1}}^{y_{2},z_{2}}\,dF_{x} =-\int\left[F_{x}(x,y_{2},z_{2})-F_{x}(x,y_{1},z_{1}) \right]\,dx
+\end{equation*}
+</div>
+<div class="para">At point <span class="process-math">\(P_{1}\text{,}\)</span> <span class="process-math">\(\,dx\)</span> is +ve (front part) and at <span class="process-math">\(P_{2}\text{,}\)</span> <span class="process-math">\(\,dx\)</span> is -ve (back part).</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\therefore \iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \int F_{x}(x,y_{2},z_{2})\,dx+F_{x}(x,y_{1},z_{1})\,dx  
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+= \int\limits_{C} F_{x}\,dx
+\end{equation*}
+</div>
+<div class="para">Similarly, we can find,</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\iint\limits_{S} \left[\vec{\nabla} \times \hat{j}F_{y}\right]\cdot\hat{n}\,dS = \int\limits_{C} F_{y}\,dy
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\iint\limits_{S} \left[\vec{\nabla} \times \hat{k}F_{z}\right]\cdot\hat{n}\,dS = \int\limits_{C} F_{z}\,dz 
+\end{equation*}
+</div>
+<div class="para">Combining these we get,</div>
+<div class="displaymath process-math" data-contains-math-knowls=" ./knowl/xref/eqn-stoke1.html">
+\begin{equation*}
+\iint\limits_{S} \left[\vec{\nabla} \times \vec{F}\right]\cdot\hat{n}\,dS = \oint_{C} \vec{F}\cdot \vec{\,dr} 
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-stoke_thrm-4-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Proof 1.4.5.1"><a href="#subsec-stoke_thrm-4" title="Copy heading and permalink for Proof 1.4.5.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 1.4.5: Stoke’s Theorem"><a href="#subsec-stoke_thrm" title="Copy heading and permalink for Subsection 1.4.5: Stoke’s Theorem">🔗</a></div></section><div class="autopermalink" data-description="Section 1.4: Vector Integration"><a href="#sec_first-vectinteg" title="Copy heading and permalink for Section 1.4: Vector Integration">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec_first-examplesA.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_first-examplesB.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>
