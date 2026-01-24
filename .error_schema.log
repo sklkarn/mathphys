@@ -1,5 +1,5 @@
-/home/sk/Desktop/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_NOELEM: Expecting an element nbsp, got nothing
-/home/sk/Desktop/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element blockquote, got p
-/home/sk/Desktop/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMWRONG: Did not expect element p there
-/home/sk/Desktop/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element sidebyside, got p
-/home/sk/Desktop/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element proof, got p
+/home/sk/Desktop/book25/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_NOELEM: Expecting an element nbsp, got nothing
+/home/sk/Desktop/book25/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element blockquote, got p
+/home/sk/Desktop/book25/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMWRONG: Did not expect element p there
+/home/sk/Desktop/book25/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element sidebyside, got p
+/home/sk/Desktop/book25/mathphys/source/main.ptx:58:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element proof, got p

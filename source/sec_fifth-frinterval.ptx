@@ -129,18 +129,15 @@
       </me>
         Substituting these values in equation <xref ref="eqn-fourier_intg1"/>, we get -
         <me>
-           f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt 
+           f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt  + \frac{1}{l}\sum \limits_{n=1}^{\infty} \left[\int\limits_{-l}^{l}f(t) \{\cos \left(\frac{n\pi x}{l}\right) \} \cos \left(\frac{n\pi t}{l}\right)\right.
         </me>
-        <me>
-          + \frac{1}{l}\sum\limits_{n=1}^{\infty}\left[\int\limits_{-l}^{l}f(t)\left\{\cos \left(\frac{n\pi x}{l}\right) \cos \left(\frac{n\pi t}{l}\right)\right.
-        </me>
-        <me>
-          \left.+ \sin \left(\frac{n\pi x}{l}\right)\sin \left(\frac{n\pi t}{l}\right)\right\}\,dt \right]
+          <me>
+          \left. + \sin \left(\frac{n\pi x}{l}\right)\sin \left(\frac{n\pi t}{l}\right)\} \,dt \right]
         </me>
         
-        or,
+       
         <men xml:id="eqn-fourier_intg2">
-          f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt+ \frac{1}{l}\sum\limits_{n=1}^{\infty}f(t) \cos \left[\frac{n\pi}{l}(x-t)\right]\,dt
+         or, \,  f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt+ \frac{1}{l}\sum\limits_{n=1}^{\infty}f(t) \cos \left[\frac{n\pi}{l}(x-t)\right]\,dt
         </men>
         If we set
         <m> u=\frac{n\pi}{l} </m>  so that  <m> \bigtriangleup u= \frac{\bigtriangleup n\pi}{l}, </m>
@@ -150,17 +147,17 @@
           <me>
            f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt+ \frac{1}{\pi}\sum\limits_{u=\pi/l}^{\infty}\bigtriangleup u \int\limits_{-l}^{l}f(t) \cos \left[u(x-t)\right]\,dt  
           </me>
-          or,
+        
            <men xml:id="eqn-fourier_intg3">
-            f(x) = \frac{1}{\pi}\int\limits_{0}^{\infty}\, du \int\limits_{-\infty}^{\infty}[u(x-t)]\,dt 
+            or, \,  f(x) = \frac{1}{\pi}\int\limits_{0}^{\infty}\, du \int\limits_{-\infty}^{\infty}[u(x-t)]\,dt 
            </men>
-            Since
+          
             <me>
-               \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt \rightarrow 0,
+             \because \,  \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt \rightarrow 0,
             </me>
-           and 
+          
            <me>
-             \sum\limits_{u=\pi/l}^{\infty}\bigtriangleup u \rightarrow   \int\limits_{0}^{\infty} \,du 
+          and \,    \sum\limits_{u=\pi/l}^{\infty}\bigtriangleup u \rightarrow   \int\limits_{0}^{\infty} \,du 
            </me>
           [as <m>l\rightarrow \infty</m>]. Equation <xref ref="eqn-fourier_intg3"/>
            is called the Fourier integral formula.
