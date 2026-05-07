@@ -102,15 +102,15 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.11.10';
+eBookConfig.runestone_version = '7.13.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.3dca4b99808f4053.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.80892ed1280c2803.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.6ec5960970d8b364.css">
+<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
 <script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -915,7 +915,7 @@ y= e^{x}\int \bar{Q}(x)e^{-x}\,dx +C_{2}e^{x}  \tag{4.2.10}
 <div class="autopermalink" data-description="Solution 4.2.4.1"><a href="#sec_fourth-examplesA-5-2" title="Copy heading and permalink for Solution 4.2.4.1">🔗</a></div>
 </div></details></div>
 <div class="autopermalink" data-description="Example 4.2.4"><a href="#sec_fourth-examplesA-5" title="Copy heading and permalink for Example 4.2.4">🔗</a></div></article><section class="paragraphs" id="sec_fourth-examplesA-6"><h3 class="heading"><span class="title">Python Code for Differential Equation.</span></h3>
-<ol class="decimal ol-marker-7" id="sec_fourth-examplesA-6-2">
+<ol class="decimal ol-marker-6" id="sec_fourth-examplesA-6-2">
 <li id="sec_fourth-examplesA-6-2-1">
 <div class="para logical" id="sec_fourth-examplesA-6-2-1-1">
 <div class="para">For equation</div>
@@ -929,63 +929,7 @@ y= e^{x}\int \bar{Q}(x)e^{-x}\,dx +C_{2}e^{x}  \tag{4.2.10}
 </div>
 <div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-2">from sympy.interactive import printing<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-3">printing.init_printing(use_latex=True)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-4">from sympy import *<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-5">import sympy as sp<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-6">t=sp.Symbol(’t’, real=True)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-7">I=sp.Function(’I’)(t)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-7" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-8">R, L, E=sp.symbols(’R, L, E’, real=True)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-8" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-9">diffeq=Eq(I.diff(t)+R/L*I,E/L)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-9" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-10">display(diffeq)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-10" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-11">dsolve(diffeq,I)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-11" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-12">import numpy as np<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-12" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-13">from scipy.integrate import odeint<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-13" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-14">import matplotlib.pyplot as plt<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-14" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-15">E=5<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-15" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-16">R=5<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-16" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-17">L=0.02<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-17" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-18">Io=0<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-18" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-19">t=np.arange(0,0.025,0.001)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-19" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-20">def f(I,t,E,L,R):<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-20" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-21">dIdt =-(R/L)*I+(E/L)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-21" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-22">return dIdt<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-22" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-23">Is=odeint(f,Io,t,args=(E,L,R))<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-23" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-24">plt.plot(t,Is, ’-’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-24" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-25">plt.plot(t,Is, ’ro’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-25" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-26">plt.title(’DI(t)+RI(t)/L=E/L’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-26" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-27">plt.xlabel(’t(s)’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-27" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-28">plt.ylabel(’I(A)’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-28" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-29">plt.show()<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-29" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-1-30">Since <span class="process-math">\(e^{RC_{1}}\)</span> is a constant, the general solution of this equation is <span class="process-math">\(I(t) = \left[\frac{E}{R}+Ce^{-Rt/L}\right]\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-30" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec_fourth-examplesA-6-2-1-2">Since <span class="process-math">\(e^{RC_{1}}\)</span> is a constant, the general solution of this equation is <span class="process-math">\(I(t) = \left[\frac{E}{R}+Ce^{-Rt/L}\right]\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-1-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" data-description="Item 1"><a href="#sec_fourth-examplesA-6-2-1" title="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
@@ -993,54 +937,6 @@ y= e^{x}\int \bar{Q}(x)e^{-x}\,dx +C_{2}e^{x}  \tag{4.2.10}
 <div class="para" id="sec_fourth-examplesA-6-2-2-1">
 <span class="process-math">\(y"+a^2*y=0\)</span> <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/odeQ2.png" class="contained"></div>
 <div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-2">from sympy.interactive import printing<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-3">printing.init_printing(use_latex=True)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-4">from sympy import *<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-5">import sympy as sp<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-6">t,y =sp.symbols(’t,y’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-7">a=sp.Symbol(’a’,positive=True)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-7" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-8">y=sp.Function(’y’)(t)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-8" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-9">diffeq=Eq(y.diff(t,2)+a**2*y,0)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-9" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-10">display(diffeq)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-10" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-11">dsolve(diffeq,y)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-11" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-12">import numpy as np<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-12" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-13">from scipy.integrate import odeint<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-13" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-14">import matplotlib.pyplot as plt<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-14" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-15">def f(u,t): return (u[1], -5*u[0])<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-15" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-16">yo=[0,4]<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-16" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-17">xs=np.arange(0,5,0.1)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-17" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-18">us=odeint(f,yo,xs)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-18" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-19">ys=us[:,0]<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-19" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-20">plt.plot(xs,ys, ’-’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-20" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-21">plt.plot(xs,ys, ’ro’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-21" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-22">plt.title(’(D**2+5)y=0’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-22" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-23">plt.xlabel(’t values’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-23" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-24">plt.ylabel(’y values’)<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-24" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="sec_fourth-examplesA-6-2-2-25">plt.show()<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-6-2-2-25" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" data-description="Item 2"><a href="#sec_fourth-examplesA-6-2-2" title="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
@@ -1235,15 +1131,21 @@ y'' +\frac{1}{x}y'-\frac{1}{x^{2}}y = e^{x} \tag{4.2.18}
 y=x\left[-\int\frac{e^{x}.\frac{1}{x}}{-\frac{2}{x}}\,dx +C_{1}\right]+\frac{1}{x}\left[\int\frac{e^{x}.x}{-\frac{2}{x}}\,dx+C_{2}\right]
 \end{equation*}
 </div>
-<div class="para"><details class="ptx-footnote" aria-live="polite" id="sec_fourth-examplesA-9-2-1-16"><summary class="ptx-footnote__number" title="Footnote 4.2.1"><sup> 1 </sup></summary><div class="ptx-footnote__contents" id="sec_fourth-examplesA-9-2-1-16">If <span class="process-math">\(x=e^{z}\)</span> then <span class="process-math">\(z=\log x\)</span> and  <span class="process-math">\(\frac{\,dz}{\,dx}=\frac{1}{x} \)</span> hence,<div class="displaymath process-math">
+<div class="para"><details class="ptx-footnote" aria-live="polite" id="sec_fourth-examplesA-9-2-1-16"><summary class="ptx-footnote__number" title="Footnote 4.2.1"><sup> 1 </sup></summary><div class="ptx-footnote__contents" id="sec_fourth-examplesA-9-2-1-16"><div class="para logical" id="sec_fourth-examplesA-9-2-1-16-1">
+<div class="para">If <span class="process-math">\(x=e^{z}\)</span> then <span class="process-math">\(z=\log x\)</span> and  <span class="process-math">\(\frac{\,dz}{\,dx}=\frac{1}{x} \)</span> hence,</div>
+<div class="displaymath process-math">
 \begin{equation*}
 \frac{\,dy}{\,dx} =\frac{\,dy}{\,dz}\cdot \frac{\,dz}{\,dx} =\frac{1}{x}\cdot \frac{\,dy}{\,dz} 
 \end{equation*}
-</div>or,<div class="displaymath process-math">
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math">
 \begin{equation*}
 x\frac{\,dy}{\,dx}=\frac{\,dy}{\,dz}=Dy   
 \end{equation*}
-</div>also,<div class="displaymath process-math">
+</div>
+<div class="para">also,</div>
+<div class="displaymath process-math">
 \begin{equation*}
 x^{2}\frac{\,d^{2}y}{\,dx^{2}}
 \end{equation*}
@@ -1253,7 +1155,8 @@ x^{2}\frac{\,d^{2}y}{\,dx^{2}}
 = \frac{\,d^{2}y}{\,dz^{2}}-\frac{\,dy}{\,dz}=D^{2}y-Dy =D(D-1)y
 \end{equation*}
 </div>
-</div></details></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-examplesA-9-2-1-16-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></div></details></div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-vcoef4.html ./knowl/xref/eqn-vcoef7.html">
 \begin{equation*}
 =x\left[\frac{e^{x}}{2}+C_{1}\right]+\frac{1}{x}\left[-\frac{1}{2}e^{x}x^{2}+xe^{x}-e^{x}+C_{2}\right] 

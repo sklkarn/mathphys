@@ -102,15 +102,15 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.11.10';
+eBookConfig.runestone_version = '7.13.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.3dca4b99808f4053.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.80892ed1280c2803.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.6ec5960970d8b364.css">
+<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
 <script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -566,10 +566,58 @@ eBookConfig.enable_chatcodes =  false;
 <main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="chapter" id="ch_third"><h2 class="heading">
 <span class="type">Chapter</span><span class="space"> </span><span class="codenumber">3</span><span class="space"> </span><span class="title">Tensor Analysis</span>
 </h2>
-<section class="introduction" id="ch_third-2"><div class="para" id="ch_third-2-1">Tensor is a convenient tool to establish  relativistic invariance among the laws of nature. It was introduced by G. Ricci and it is used by Einstein to describe a general theory of relativity. Tensor is an entity which is invariant in coordinate transformation. It is a mathematical object that represents a physical quantity which is independent of the choice of coordinate system. Tensors are used to describe many physical phenomena, including the behavior of fluids and gases, the motion of objects under gravity, and the behavior of electromagnetic fields.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="introduction" id="ch_third-2"><div class="para" id="ch_third-2-1">A <em class="emphasis">tensor</em> is a powerful mathematical tool that helps express the laws of nature in a form that remains unchanged under coordinate transformations - ensuring <em class="emphasis">relativistic invariance</em>. Tensor calculus was developed by the Italian mathematician <em class="emphasis">Gregorio Ricci-Curbastro</em> (often referred to as G. Ricci) in the late 19th century. It was later used by <em class="emphasis">Albert Einstein</em> in collaboration with Marcel Grossmann to formulate the <em class="emphasis">General Theory of Relativity</em>.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="ch_third-2-2">
-<div class="para">Tensors are a natural and logical generalization of vectors. A scalar is simply a number (positive, negative, and zero). The magnitude of a scalar is independent of the reference system if the system of unit is fixed, e.g., the temperature (scalars) at a point in space is fixed irrespective of the reference system but obviously, <span class="process-math">\(0^{o}C=32^{o}F.\)</span> The magnitude of a vector remains constant irrespective of the frames of reference if the system of unit is fixed. However, the components of a vector depend upon both the frame of reference and system of units. If the system of units is changed the magnitude of a vector also changes, e.g., the magnitude and the direction of acceleration due to gravity at a point in space is fixed irrespective of the reference system but <span class="process-math">\(g = 9.8m/s^{2} = 32 ft/s^{2}\)</span> (no change in direction). In vector algebra, the sums and products of two vectors can be defined very clearly but the quotient of two vectors has no meaning. Tensors arise physically in this situations. For example, consider a stress system which is defined as a force per unit area, i.e., <span class="process-math">\(stress = \frac{\vec{F}}{\vec{A}}\text{.}\)</span> However, the division by a vector is undefined; hence in a stress system, force can be defined as a product of a new entity T with a vector area <span class="process-math">\(A\text{,}\)</span> i.e., a force <span class="process-math">\(F =A\cdot T\text{,}\)</span> where <span class="process-math">\(T\)</span> is a tensor associated with at least two directions. Similarly, <span class="process-math">\(\vec{a} = \frac{\vec{F}}{m}\)</span> and <span class="process-math">\(\vec{j} = \sigma \vec{E}\)</span> but these relations hold only on isotropic media. In an anisotropic medium, the acceleration, <span class="process-math">\(\vec{a}\)</span> is not necessarily parallel to the applied force, and the current flows in a direction different from that of electric field. In such a sutuation the above equation can be generalized as -</div>
+<div class="para" id="ch_third-2-2">In simple terms, a tensor is a mathematical object that represents a physical quantity independent of the choice of coordinate system. Its components may change when the coordinate system is changed, but the tensor itself remains invariant. This coordinate-independent nature makes tensors extremely useful in physics.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch_third-2-3">
+<div class="para">Tensors are widely used to describe a broad range of physical phenomena, including:</div>
+<ul class="disc" id="ch_third-2-3-1">
+<li id="ch_third-2-3-1-1">
+<div class="para" id="p-derived-ch_third-2-3-1-1">The behavior of fluids and gases (fluid dynamics)</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-3-1-1" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-3-1-2">
+<div class="para" id="p-derived-ch_third-2-3-1-2">Gravitational fields and the motion of objects under gravity</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-3-1-2" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-3-1-3">
+<div class="para" id="p-derived-ch_third-2-3-1-3">Electromagnetic fields and their interactions</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-3-1-3" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-3-1-4">
+<div class="para" id="p-derived-ch_third-2-3-1-4">Stress and strain in elastic materials</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-3-1-4" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-3-1-5">
+<div class="para" id="p-derived-ch_third-2-3-1-5">Space-time curvature in general relativity</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-3-1-5" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-4">Tensors are a natural and logical generalization of scalars and vectors. A scalar is a quantity that has only magnitude (a number that can be positive, negative, or zero). Its value is independent of the coordinate system, provided the unit system is fixed. For example, the temperature at a particular point in space has a definite value regardless of the reference frame, even though its numerical value changes with the scale used (e.g., <span class="process-math">\(0^\circ\text{C} = 32^\circ\text{F}\)</span>).<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-5">Similarly, the magnitude of a vector remains the same in all inertial frames if the unit system is unchanged. However, its components depend on the choice of coordinate system. If the unit system is changed, the magnitude itself also changes. For instance, the acceleration due to gravity at a point has a fixed magnitude and direction, but its numerical value differs: <span class="process-math">\(g = 9.8\ \text{m/s}^2 = 32\ \text{ft/s}^2\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-6">In vector algebra, addition and various products (dot product and cross product) of vectors are well-defined. However, the division of one vector by another has no meaning. Tensors arise naturally in physical situations where such a “division” by a vector is required.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch_third-2-7">
+<div class="para">For example, <em class="emphasis">stress</em> is physically defined as force per unit area, i.e., <span class="process-math">\(\text{stress} = \frac{\vec{F}}{\vec{A}}\text{.}\)</span> Since division by a vector is undefined, we express this relationship using a new mathematical entity called a <em class="emphasis">tensor</em> <span class="process-math">\(\mathbf{T}\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec{F} = \mathbf{T} \cdot \vec{A}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-7" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-8">Here, the tensor <span class="process-math">\(\mathbf{T}\)</span> (specifically a rank-2 tensor, or stress tensor) relates two vectors and possesses at least two directions.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-8" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-9">Similar situations occur in other physical laws. In <em class="emphasis">isotropic</em> media (where properties are the same in all directions), we have simple relations such as <span class="process-math">\(\vec{a} = \frac{\vec{F}}{m}\)</span> (Newton’s second law) and <span class="process-math">\(\vec{j} = \sigma \vec{E}\)</span> (Ohm’s law). However, in <em class="emphasis">anisotropic</em> media (where properties vary with direction), the acceleration <span class="process-math">\(\vec{a}\)</span> is not necessarily parallel to the applied force <span class="process-math">\(\vec{F}\text{,}\)</span> and the current density <span class="process-math">\(\vec{j}\)</span> is not necessarily parallel to the electric field <span class="process-math">\(\vec{E}\text{.}\)</span> In such cases, the simple scalar relations must be replaced by tensorial relations.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-9" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch_third-2-10">
+<div class="para">In an anisotropic medium, the acceleration, is not necessarily parallel to the applied force, and the current flows in a direction different from that of electric field. In such a sutuation the above equation can be generalized as -</div>
 <div class="displaymath process-math">
 \begin{equation*}
 j_{x} = \sigma_{xx} E_{x} + \sigma_{xy} E_{y} + \sigma_{xz} E_{z},
@@ -586,15 +634,35 @@ j_{z} = \sigma_{zx} E_{x} + \sigma_{zy} E_{y} + \sigma_{zz} E_{z}
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(\sigma_{ij} = (i,j = x,y,z)\)</span> are said to be the components of conductivity tensors of the medium. Similar expression can be obtained for mass (or reciprocal mass) tensors of the particle in the medium. The laws of physics which express the nature are independent upon the choice of reference frame. <em class="emphasis">A study of the transformation of a physical quantity from one frame to another leads to the tensor analysis</em>.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-10" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_third-2-3">Tensors are characterized by their rank, which is the number of indices required to specify all of their components. A scalar quantity, such as temperature, is a tensor of rank zero. A vector, such as velocity or force, is a tensor of rank one. A tensor of rank two, such as the stress tensor or the electromagnetic field tensor, requires two indices to specify all of its components. Tensors are important in relativity theory, where the curvature of spacetime is described by a tensor called the Riemann tensor. In quantum field theory, the properties of particles and fields are described by tensors, such as the spin tensor and the polarization tensor.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="ch_third-2-11">
+<div class="para">Tensors are characterized by their **rank** (also called order), which is the number of indices required to specify all their components in a given coordinate system.</div>
+<ul class="disc" id="ch_third-2-11-1">
+<li id="ch_third-2-11-1-1">
+<div class="para" id="p-derived-ch_third-2-11-1-1">A <em class="emphasis">scalar</em> (e.g., temperature, mass, or electric potential) is a <em class="emphasis">tensor of rank zero</em> - it has only one component and needs no index.</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-11-1-1" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-11-1-2">
+<div class="para" id="p-derived-ch_third-2-11-1-2">A <em class="emphasis">vector</em> (e.g., velocity, force, momentum, or displacement) is a <em class="emphasis">tensor of rank one</em> - it requires one index to specify its components.</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-11-1-2" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch_third-2-11-1-3">
+<div class="para" id="p-derived-ch_third-2-11-1-3">A <em class="emphasis">tensor of rank two</em> (e.g., the stress tensor, strain tensor, or the electromagnetic field tensor) requires two indices to define its components.</div>
+<div class="autopermalink" data-description="Item"><a href="#ch_third-2-11-1-3" title="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-11" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_third-2-4">Let us consider a group of students who are measuring the maximum height attained by a projectile or an electric field at a point produced by a charge in a laboratory with their own sets of instrument. Each of them has their own frames of reference orientated in different directions independent of one another. Now if one measures the maximum height of the projectile as 2 meters would it be possible that the others may find it to be 5m, 1m, 10m etc? or if one finds the electric field at a certain point to be 40 N/C and directed eastward, is it likely that another would find it to be 30 N/C and directed southward, and the third would measure it to be 60  N/C and directed upward? Finally, would the height of the projectile or the value of electric field change for individuals just because each of them has distinct coordinate systems? The answer is no because we know that 5 ft person is 5 ft long and it does not matter who and how someone measures it. Thus it is clear that the physical phenomena appear to be the same for all observers stationary relative to each other, independent of the position of each observer, and of the orientation of their frames of refernce.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_third-2-12">Higher-rank tensors (rank 3, 4, etc.) are also possible and appear in advanced physics. For example, in the <em class="emphasis">General Theory of Relativity</em>, the curvature of spacetime is described by the <em class="emphasis">Riemann curvature tensor</em>, which is a tensor of rank four.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-12" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_third-2-5">The physical quantites which possess such invarience properties can only be taken into account in the formulation of physical laws. These quantities are scalars, vectors, and in general, tensors. The tensor is useful for describing the properties of substances which vary in directions. It must be noted that a tensor is an entity which is independent of the system of coordinates to which its components are referred. It is only its components which undergo transformation from one coordinate system to another. It is not possible to represent tensors as any geometrical pictures like scalars or vectors, hence tensors can be introduced only through their properties of transformation under coordinate transformations.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_third-2-13">Tensors play a central role in modern physics. In <em class="emphasis">quantum field theory</em>, various particle and field properties are described using tensors such as the spin tensor, energy-momentum tensor, and polarization tensor.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-13" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="ch_third-2-6">
+<div class="para" id="ch_third-2-14">Let us consider a group of students who are measuring the maximum height attained by a projectile or an electric field at a point produced by a charge in a laboratory with their own sets of instrument. Each of them has their own frames of reference orientated in different directions independent of one another. Now if one measures the maximum height of the projectile as 2 meters would it be possible that the others may find it to be 5m, 1m, 10m etc? or if one finds the electric field at a certain point to be 40 N/C and directed eastward, is it likely that another would find it to be 30 N/C and directed southward, and the third would measure it to be 60  N/C and directed upward? Finally, would the height of the projectile or the value of electric field change for individuals just because each of them has distinct coordinate systems? The answer is no because we know that 5 ft person is 5 ft long and it does not matter who and how someone measures it. Thus it is clear that the physical phenomena appear to be the same for all observers stationary relative to each other, independent of the position of each observer, and of the orientation of their frames of refernce.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-14" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_third-2-15">The physical quantites which possess such invarience properties can only be taken into account in the formulation of physical laws. These quantities are scalars, vectors, and in general, tensors. The tensor is useful for describing the properties of substances which vary in directions. It must be noted that a tensor is an entity which is independent of the system of coordinates to which its components are referred. It is only its components which undergo transformation from one coordinate system to another. It is not possible to represent tensors as any geometrical pictures like scalars or vectors, hence tensors can be introduced only through their properties of transformation under coordinate transformations.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-15" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch_third-2-16">
 <div class="para">Let <span class="process-math">\((x^{1}{,} x^{2}{,} x^{3}{,} \cdots{,} x^{n})\)</span> and <span class="process-math">\((\bar{x}^{1}{,} \bar{x}^{2}{,} \bar{x}^{3}{,} \cdots{,} \bar{x}^{n})\)</span> be coordinates of a point in two different frames of  reference. Suppose there exists <span class="process-math">\(n\)</span> independent relations between the coordinates of the two systems as</div>
 <div class="displaymath process-math">
 \begin{equation*}
@@ -616,7 +684,7 @@ j_{z} = \sigma_{zx} E_{x} + \sigma_{zy} E_{y} + \sigma_{zz} E_{z}
 \bar{x}^{n} = \bar{x}^{n}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}) 
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="ch_third-2-6-8">
+<div class="displaymath process-math" id="ch_third-2-16-8">
 \begin{align}
 \therefore \quad 		\bar{x}^{i} \amp = \bar{x}^{i}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}) \tag{3.0.1}\\
 \text{also,}\quad {x}^{i} \amp = {x}^{i}(\bar{x}^{1}, \bar{x}^{2}, \bar{x}^{3}, \cdots, \bar{x}^{n}), \tag{3.0.2}
@@ -624,10 +692,10 @@ j_{z} = \sigma_{zx} E_{x} + \sigma_{zy} E_{y} + \sigma_{zz} E_{z}
 </div>
 <div class="para">where <span class="process-math">\(i = 1,2,3, \cdots n\text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-16" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="ch_third-2-7">
-<div class="para">The eqns. <a href="ch_third.html#ch_third-2-6-8" class="xref" data-knowl="./knowl/xref/eqn-tens1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.1">(3.0.1)</a>  and <a href="ch_third.html#ch_third-2-6-8" class="xref" data-knowl="./knowl/xref/eqn-tens2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.2">(3.0.2)</a> define a transformation of coordinates from one frame to another. Differentiating eqn. <a href="ch_third.html#ch_third-2-6-8" class="xref" data-knowl="./knowl/xref/eqn-tens1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.1">(3.0.1)</a>, we get -</div>
+<div class="para logical" id="ch_third-2-17">
+<div class="para">The eqns. <a href="ch_third.html#ch_third-2-16-8" class="xref" data-knowl="./knowl/xref/eqn-tens1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.1">(3.0.1)</a>  and <a href="ch_third.html#ch_third-2-16-8" class="xref" data-knowl="./knowl/xref/eqn-tens2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.2">(3.0.2)</a> define a transformation of coordinates from one frame to another. Differentiating eqn. <a href="ch_third.html#ch_third-2-16-8" class="xref" data-knowl="./knowl/xref/eqn-tens1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.1">(3.0.1)</a>, we get -</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-tens1.html ./knowl/xref/eqn-tens2.html ./knowl/xref/eqn-tens1.html ./knowl/xref/eqn-tens3.html">
 \begin{equation*}
 \,d\bar{x}^{i} = \frac{\partial \bar{x}^{i} }{\partial x^{1}}\,dx^{1} 
@@ -643,12 +711,12 @@ j_{z} = \sigma_{zx} E_{x} + \sigma_{zy} E_{y} + \sigma_{zz} E_{z}
 \end{equation}
 </div>
 <div class="para">Eqn. <a href="ch_third.html#eqn-tens3" class="xref" data-knowl="./knowl/xref/eqn-tens3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.0.3">(3.0.3)</a> is a coordinate transformation equation.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-7" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-17" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_third-2-8">
-<em class="alert">Notations:</em> A collection of indices (subscripts and superscripts) is used to make the mathematical development of tensor analysis. The superscripts such as <span class="process-math">\(T^{ij\cdots}\)</span> is a contravarient tensor, the subscripts such as <span class="process-math">\(T_{ij\cdots}\)</span> is a covarient tensor, and <span class="process-math">\(T_{l m n\cdots}^{ij\cdots}\)</span> is a mixed tensor.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-8" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_third-2-18">
+<em class="alert">Notations:</em> A collection of indices (subscripts and superscripts) is used to make the mathematical development of tensor analysis. The superscripts such as <span class="process-math">\(T^{ij\cdots}\)</span> is a contravarient tensor, the subscripts such as <span class="process-math">\(T_{ij\cdots}\)</span> is a covarient tensor, and <span class="process-math">\(T_{l m n\cdots}^{ij\cdots}\)</span> is a mixed tensor.<div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-18" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_third-2-9">For pythone code visit <a class="external" href="https://docs.sympy.org/latest/tutorials/intro-tutorial/matrices.html" target="_blank"><code class="code-inline tex2jax_ignore">https://docs.sympy.org/latest/tutorials/intro-tutorial/matrices.html</code></a><div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-9" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_third-2-19">For python code visit <a class="external" href="https://docs.sympy.org/latest/tutorials/intro-tutorial/matrices.html" target="_blank"><code class="code-inline tex2jax_ignore">https://docs.sympy.org/latest/tutorials/intro-tutorial/matrices.html</code></a><div class="autopermalink" data-description="Paragraph"><a href="#ch_third-2-19" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><nav class="summary-links"><ul>
 <li><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></li>
 <li><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></li>
