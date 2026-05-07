@@ -5,7 +5,7 @@
   <introduction>
 
     <figure xml:id="fig-fig46">
-    <caption>hermite's Polynomial</caption>
+    <caption>Laguerre's Polynomial</caption>
     <image source="fig46.png" width ="45%"/>
 </figure>
 
@@ -126,27 +126,26 @@
  <subsection xml:id="subsec-laguer_pol">
   <title>Laguerre's Polynomial</title>
   <introduction>
-   
-  <paragraphs>
-    <title>Python Code:</title>
-    <p> import numpy as np </p>
- <p>from scipy.special import genlaguerre </p>
-<p> from scipy.special import laguerre </p>
-<p> import matplotlib.pyplot as plt </p>
-  <p>    x = np.arange(-1.0, 5.0, 0.01) </p>
-<p> fig, ax = plt.subplots() </p>
-<p> ax.set_ylim(-5.0, 5.0) </p>
-<p> ax.set_title(r'Laguerre polynomials $L_n$') </p>
-<p> for n in np.arange(0, 5): </p>
-  <p>  ax.plot(x, laguerre(n)(x), label=rf'$L_{n}(x)$') </p>
-<p> plt.legend(loc='best') </p>
-<p> plt.xlabel("x") </p>
-<p> plt.ylabel(r'$L_n(x)$') </p>
-<p> plt.legend(loc='lower right') </p>
-<p> plt.show() </p>
- 
-  </paragraphs>
- 
+  <p>
+    <idx><h>Laguerre's Polynomial</h></idx>
+    The solution of Laguerre's differential equation is known as Laguerre's polynomial. 
+    It is denoted by <m>L_{n}(x)</m>.  The family of Laguerre's polynomial is 
+    <me>
+      L_{n}(0)=n!; \quad L_{o}(x) =1;  \quad L_{1}(x) =1-x; 
+    </me>
+    <me>
+      L_{2}(x)  =x^{2}-4x+2^{2}; L_{3}(x) =-x^{3}+9x^{2}-36x+6;
+    </me>
+    
+    <me>
+   L_{4}(x) =x^{4}-16x^{3}+72x^{2}-96x+48;
+    </me>
+     and so on. Thus Laguerre's polynomial is the solution of equation.
+     <me>
+       xL''_{n}(x)+(1-x)L'_{n}(x)+nL_{n}(x)=0
+     </me>
+     The graph of Laguerre's polynomial is shown in figure <xref ref="fig-fig46"/>
+  </p>
   </introduction>
 
 

@@ -260,93 +260,7 @@
        </me>
       <term>the Python code is</term>  <image source="odeQ1.png" width="60%"/> 
       </p>
-       <p>
-        from sympy.interactive import printing 
-       </p>
-       <p>
-       printing.init_printing(use_latex=True) 
-       </p>
-<p>
-  from sympy import * 
-</p>
-<p>
-  import sympy as sp 
-</p>
-       <p>
-        t=sp.Symbol('t', real=True) 
-       </p>
-<p>
-   I=sp.Function('I')(t) 
-</p>
-<p>
-  R, L, E=sp.symbols('R, L, E', real=True)
-</p>
-       <p>
-        diffeq=Eq(I.diff(t)+R/L*I,E/L) 
-       </p>
-       <p>
-         display(diffeq)
-       </p>
-       <p>
-         dsolve(diffeq,I)
-       </p>
-       <p>
-        import numpy as np 
-       </p>
-        <p>
-           from scipy.integrate import odeint 
-        </p>
-        <p>
-          import matplotlib.pyplot as plt
-        </p>
-<p>
-  E=5 
-</p>
-       <p>
-         R=5 
-       </p> 
-       <p>
-         L=0.02 
-       </p>
-       <p>
-         Io=0 
-       </p>
-       <p>
-        t=np.arange(0,0.025,0.001)
-       </p>
-
-        <p>
-          def f(I,t,E,L,R): 
-        </p>
-        <p>
-           dIdt =-(R/L)*I+(E/L) 
-        </p>
-        <p>
-           return dIdt
-        </p>
-
- <p>
-  Is=odeint(f,Io,t,args=(E,L,R))
- </p>
- <p>
-   plt.plot(t,Is, '-') 
- </p>
- <p>
-  plt.plot(t,Is, 'ro') 
- </p>
- <p>
-  plt.title('DI(t)+RI(t)/L=E/L') 
- </p>
- <p>
-  plt.xlabel('t(s)') 
- </p>
- <p>
-  plt.ylabel('I(A)') 
- </p>
- <p>
-   plt.show()
- </p>
-
+      
        <p>
         Since <m> e^{RC_{1}}</m> is a constant, the general solution of this equation is 
      <m>I(t) = \left[\frac{E}{R}+Ce^{-Rt/L}\right]</m>. 
@@ -357,83 +271,6 @@
         <m>y"+a^2*y=0</m>
         <image source="odeQ2.png" width="60%"/> 
       </p>
-      <p> 
-        from sympy.interactive import printing
-      </p>
-      <p>
-        printing.init_printing(use_latex=True) 
-      </p>
-      <p>
-         from sympy import * 
-      </p>
-      <p>
-        import sympy as sp 
-      </p>
-
-      <p>
-        t,y =sp.symbols('t,y') 
-      </p>
-      <p>
-         a=sp.Symbol('a',positive=True) 
-      </p>
-      <p>
-          y=sp.Function('y')(t) 
-      </p>
-      <p>
-         diffeq=Eq(y.diff(t,2)+a**2*y,0) 
-      </p>
-      <p>
-         display(diffeq)
-      </p>
-      <p>
-         dsolve(diffeq,y)
-      </p>
-<p>
-  import numpy as np
-</p>
-<p>
-  from scipy.integrate import odeint
-</p>
-<p>
-  import matplotlib.pyplot as plt
-</p>
-<p>
-  def f(u,t):
-    return (u[1], -5*u[0])
-</p>
-<p>
-   yo=[0,4]
-</p>
-<p>
-   xs=np.arange(0,5,0.1)
-</p>
-
-<p>
-  us=odeint(f,yo,xs)
-</p>
-<p>
-  ys=us[:,0]
-</p>
-
-
-  <p>
-    plt.plot(xs,ys, '-')
-  </p>
-<p>
-  plt.plot(xs,ys, 'ro')
-</p>
-<p>
-  plt.title('(D**2+5)y=0')
-</p>
-<p>
-  plt.xlabel('t values')
-</p>
-<p>
-  plt.ylabel('y values')
-</p>
-<p>
-  plt.show()
-</p>
 </li>
 <li>
   <p> 
@@ -578,6 +415,7 @@
         y=x\left[-\int\frac{e^{x}.\frac{1}{x}}{-\frac{2}{x}}\,dx +C_{1}\right]+\frac{1}{x}\left[\int\frac{e^{x}.x}{-\frac{2}{x}}\,dx+C_{2}\right]
        </me>
        <fn> 
+        <p>
        If <m>x=e^{z}</m> then <m>z=\log x</m> and  <m>\frac{\,dz}{\,dx}=\frac{1}{x} </m>  
        hence, 
        <me>
@@ -594,6 +432,7 @@
         <me>
           = \frac{\,d^{2}y}{\,dz^{2}}-\frac{\,dy}{\,dz}=D^{2}y-Dy =D(D-1)y
         </me>
+         </p>
        </fn>
        <me>
          =x\left[\frac{e^{x}}{2}+C_{1}\right]+\frac{1}{x}\left[-\frac{1}{2}e^{x}x^{2}+xe^{x}-e^{x}+C_{2}\right] 

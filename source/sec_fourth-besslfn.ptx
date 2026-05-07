@@ -284,23 +284,7 @@
                     </p>
                 </proof>
 
-                <paragraphs>
-                  <title>Python Code:</title>
-                  <p>from scipy.special import j1  </p>
-                    <p>import numpy as np  </p>
-                    <p>import scipy as sp  </p>
-                     <p>import matplotlib.pyplot as plt  </p>
-                    <p> x = np.linspace(0, 20,100) </p>
-                     <p> for n in range(4):</p>
-                            <p>  y = sp.special.jn(n,x)</p>
-                            <p>   plt.plot(x, y, label=r'$J_{}(x)$'.format(n))</p>
-                             <p>  plt.title("Bessel's Function")</p>
-                            <p>    plt.xlabel("x")</p>
-                               <p>   plt.ylabel(r'$J_m(x)$')</p>
-                               <p>     plt.legend(loc='lower right')</p>
-                                      <p>      plt.show()</p>
-                     
-                </paragraphs>
+               
             </subsubsection>
 
 <subsubsection xml:id="subsubsec-bessl_intg">
@@ -392,6 +376,7 @@
 
 <subsubsection xml:id="subsubsec-bessl_recr">
   <title>Recurrence Relations for <m> J_{n}(x)</m></title>
+  <p>
     <ol>
       <li>
         <p>
@@ -433,7 +418,7 @@
           </p>
         </proof>
       </li>
-      ,<li>
+      <li>
         <p>
           <me>
             xJ'_{n}=-n J_{n}+xJ_{n-1}.
@@ -572,6 +557,7 @@
         </proof>
       </li>
     </ol>
+      </p>
 </subsubsection>
 
 <subsubsection xml:id="subsubsec-bessl_orth">

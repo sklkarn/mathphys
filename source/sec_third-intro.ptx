@@ -26,25 +26,48 @@
  <subsection xml:id="subsec-cont_cov">
   <title>Contravarient and Covarient Tensors</title>
   <introduction>
-    <p>
-      Covariance and contravariance describe how the quantitative description of physical entities 
-      change with a change of basis. A covariant tensor is one that transforms in the same way 
-      as the coordinate system itself. This means that the components of the tensor change in a 
-      particular way when the coordinates of the system are changed. A contravariant tensor, 
-      on the other hand, transforms in the opposite way to the coordinate system. 
-      This means that the components of the tensor change in a particular way when the coordinates 
-      of the system are changed. For a contravariant vector to be basis independent, 
-      the components of the vector must contra-vary 
-      (opposite manner) with a change of basis to compensate. That is, the components must vary with 
-      the inverse transformation to that of the change of basis. These componets of vectors are said 
-      to be contravariant. Examples of vectors with contravariant componets include the position of 
-      an object (displacement) relative to an observer, or any derivative of position with respect 
-      to time including velocity, acceleration, and jerk. For a covariant vector to be basis-independent, 
-      the components of the vector must co-vary (same manner) with change of basis to remain representing 
-      the same vector. That is, the componets must vary by the same transformation as the change of basis. 
-      The componets of these vectors are said to be covariant. Examples of covariant vectors apear when 
-      taking a gradiant of a function.
-    </p>
+    <p><em>Covariance and Contravariance</em> describe how the components of tensors and vectors 
+      change under a transformation of coordinates (change of basis). These concepts are fundamental in 
+      tensor analysis and essential for ensuring that physical laws remain independent of the choice of coordinate system.</p>
+
+<p>A <em>contravariant tensor</em> transforms in the <alert>opposite</alert> way to the coordinate system. 
+  Its components change according to the inverse of the coordinate transformation. 
+  For a vector to remain basis-independent (i.e., to represent the same physical entity), 
+  its components must <em>contra-vary</em> with the change of basis. Such vectors are said to have 
+  <em>contravariant components</em> and are usually denoted with superscript indices (e.g., <m>A^i</m>).</p>
+
+<p>Examples of quantities with contravariant components include:
+<ul>
+    <li>Position vector (displacement)</li>
+    <li>Velocity, acceleration, and higher time derivatives (jerk, etc.)</li>
+    <li>Momentum</li>
+</ul> 
+</p>
+<p>A <em>covariant tensor</em>, on the other hand, transforms in the <alert>same</alert> way as the 
+  coordinate differentials. Its components <em>co-vary</em> with the change of basis. These are usually 
+  denoted with subscript indices (e.g., <m>A_i</m>).</p>
+
+  <p>
+    Examples of quantities with covariant components include:
+<ul>
+    <li>The gradient of a scalar function</li>
+    <li>Covariant vectors obtained from differentials (such as \(dx_i\))</li>
+    <li>Force in some contexts, or electric field in certain formulations</li>
+</ul>
+  </p>
+<p>
+  <term>Summary:</term>  
+  Contravariant vectors (rank-1 contravariant tensors): Components transform with the inverse transformation law.  
+Covariant vectors (rank-1 covariant tensors): Components transform with the same transformation law as the coordinates.
+</p>
+<p>
+  The distinction between contravariant and covariant tensors is crucial for correctly formulating physical 
+  laws in a way that is independent of the choice of coordinate system. 
+  In Cartesian coordinates, the distinction may not be apparent because the basis vectors are 
+  orthogonal and of unit length, leading to identical transformation properties for both types of tensors. 
+  However, in non-orthogonal coordinate systems (like cylindrical or spherical coordinates) 
+  and in the context of General Relativity, this distinction becomes essential for accurately describing physical phenomena.  
+</p>   
     <p>
       If a set of components <m>A^{j}</m> of a physical quantity in a coordinate system 
       <m>(x^{1}{,} x^{2}{,} x^{3}{,} \cdots{,} x^{n})</m> are related to the set of components 

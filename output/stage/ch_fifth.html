@@ -102,15 +102,15 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.11.10';
+eBookConfig.runestone_version = '7.13.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.3dca4b99808f4053.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.80892ed1280c2803.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.6ec5960970d8b364.css">
+<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
 <script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -566,8 +566,12 @@ eBookConfig.enable_chatcodes =  false;
 <main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="chapter" id="ch_fifth"><h2 class="heading">
 <span class="type">Chapter</span><span class="space"> </span><span class="codenumber">5</span><span class="space"> </span><span class="title">Fourier Series</span>
 </h2>
-<section class="introduction" id="ch_fifth-2"><div class="para logical" id="ch_fifth-2-1">
-<div class="para">The Fourier series is a mathematical tool useful in representing a periodic function as a sum of simple sine and cosine functions (harmonics). Any periodic function with a well-defined period T can be expressed as an infinite sum of sine and cosine functions with different frequencies. The frequencies are integer multiples of the fundamental frequency, which is the reciprocal of the period (1/T). A note from various musical instruments or other sources are the complicated periodic function with the period of pure tone. This complicated function may be expressed as a series of sines and cosines in the form of</div>
+<section class="introduction" id="ch_fifth-2"><div class="para" id="ch_fifth-2-1">The <em class="emphasis">Fourier series</em> is a powerful mathematical tool used to represent any periodic function as an infinite sum of simple sine and cosine functions, known as <em class="emphasis">harmonics</em>. Any periodic function <span class="process-math">\(f(x)\)</span> with a well-defined period <span class="process-math">\(T\)</span> can be expressed as an infinite sum of sine and cosine terms with frequencies that are integer multiples of a fundamental frequency. The fundamental frequency is given by <span class="process-math">\(f_0 = \frac{1}{T}\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ch_fifth-2-2">A musical note produced by instruments (such as a guitar, flute, or piano) is a complex periodic wave. Using Fourier series, this complex waveform can be decomposed into a fundamental tone (pure sine wave of frequency <span class="process-math">\(f_0\)</span> plus several higher harmonics (integer multiples of <span class="process-math">\(f_0\)</span>)). This decomposition helps us understand the timbre or quality of sound that distinguishes one musical instrument from another.<div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch_fifth-2-3">
+<div class="para">This complicated function may be expressed as a series of sines and cosines in the form of</div>
 <div class="displaymath process-math">
 \begin{equation*}
 f(x)= \frac{a_{o}}{2}+a_{1}\cos x + a_{2}\cos 2x + \cdots + a_{n}\cos nx + \cdots 
@@ -585,11 +589,11 @@ f(x)= \frac{a_{o}}{2}+a_{1}\cos x + a_{2}\cos 2x + \cdots + a_{n}\cos nx + \cdot
 </div>
 <div class="para">This infinite series is called Fourier series where <span class="process-math">\(a_{o} {,}a_{1} {,} a_{2}  
 \cdots{,} a_{n} {,}\cdots {,} b_{1} {,} b_{2} {,} \cdots{,} b_{n}{,} \cdots, \)</span> etc. are called Fourier coefficients.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_fifth-2-2">The Fourier series has numerous applications in various fields, including signal processing, image compression, physics, engineering, and many areas of applied mathematics. It provides a powerful tool for decomposing complex periodic functions into simpler components and understanding their behavior.<div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_fifth-2-4">The Fourier series has numerous applications in various fields, including signal processing, image compression, physics, engineering, and many areas of applied mathematics. It provides a powerful tool for decomposing complex periodic functions into simpler components and understanding their behavior.<div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch_fifth-2-3">for python code visit <a class="external" href="https://docs.sympy.org/latest/modules/series/fourier.html" target="_blank"><code class="code-inline tex2jax_ignore">https://docs.sympy.org/latest/modules/series/fourier.html</code></a><div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch_fifth-2-5">for python code visit <a class="external" href="https://docs.sympy.org/latest/modules/series/fourier.html" target="_blank"><code class="code-inline tex2jax_ignore">https://docs.sympy.org/latest/modules/series/fourier.html</code></a><div class="autopermalink" data-description="Paragraph"><a href="#ch_fifth-2-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><nav class="summary-links"><ul>
 <li><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></li>
 <li><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></li>

@@ -8,7 +8,6 @@
     function in order for its Fourier series representation to converge to the function 
     itself. In other words, to apply Fourier series representation of any 
     function <m>f(x)</m>, it is necessary that <m>f(x)</m> must satisfy the following conditions. 
-    </p>
     <ol>
       <li>
         <p>
@@ -42,7 +41,8 @@
           or, a series must be convergent.
         </p>
       </li>
-    </ol>   
+    </ol>  
+    </p> 
 <p>
 If a function satisfies these three conditions, then its Fourier series representation 
 converges to the function pointwise, except at the points of discontinuity where the series 
@@ -174,7 +174,7 @@ convergence in those cases.
         <men xml:id="eqn-fourier1">
           	f(x) = \frac{a_{o}}{2} + \sum\limits_{n=1}^{\infty}\left[a_{n}\cos nx + b_{n}\sin nx\right]
         </men>
-        </p>
+
         <ol>
           <li>
             <p>
@@ -228,6 +228,7 @@ convergence in those cases.
             </p>
           </li>
         </ol>
+                </p>
     </subsection>
 
   </section>

@@ -134,8 +134,7 @@
           <me>
           \left. + \sin \left(\frac{n\pi x}{l}\right)\sin \left(\frac{n\pi t}{l}\right)\} \,dt \right]
         </me>
-        
-       
+             
         <men xml:id="eqn-fourier_intg2">
          or, \,  f(x) = \frac{1}{2l}\int\limits_{-l}^{l}f(t) \,dt+ \frac{1}{l}\sum\limits_{n=1}^{\infty}f(t) \cos \left[\frac{n\pi}{l}(x-t)\right]\,dt
         </men>

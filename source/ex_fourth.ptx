@@ -360,7 +360,7 @@
   <p>
     Prove that 
     <me>
-      L_{n}(x)= \sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!}\comb{n}{r}x^{r}.
+      L_{n}(x)= \sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!}\binom{n}{r}x^{r}.
     </me>
     </p>
 </exercise>
@@ -370,7 +370,8 @@
     	Find the values of 
       <ol>
         <li>
-        <me>
+       <p>
+         <me>
           \int\limits_{0}^{\infty}e^{-x}L_{2}(x)L_{5}(x)\,dx
         </me>
         <answer>
@@ -378,16 +379,21 @@
             0.
           </me>
         </answer>
+       </p>
         </li>
         <li>
-          <me>
+        <p>
+            <me>
             \int\limits_{0}^{\infty}e^{-x}L^{2}_{4}(x)\,dx
           </me>
           <answer>
-            <me>
+          <p>
+              <me>
               1.
             </me>
+          </p>
           </answer>
+        </p>
           </li>
       </ol>
     </p>

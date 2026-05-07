@@ -293,19 +293,20 @@ cosines of <m>\vec{r}</m>. Obviously,
   of the basis vectors <m>\vec{i}</m>, <m>\vec{j}</m>, and <m>\vec{k}</m>, such that 
   <m>\vec{r}= x\vec{i}+y\vec{j}+z\vec{k}</m>. <idx>linear combination of vectors</idx>.
 </p>
-<p>
-<alert> Basis Vectors</alert> are a set of linearly independent vectors that span a vector space. 
+<paragraphs>
+  <title>Basis Vectors</title>
+  <p>
+Basis Vectors are a set of linearly independent vectors that span a vector space. 
   A vector space can have many different bases, but any two bases of the same vector space have 
-  the same number of vectors, 
-  which is known as the dimension of the vector space. For example, in two-dimensional space, 
+  the same number of vectors, which is known as the dimension of the vector space. For example, in two-dimensional space, 
   the standard basis vectors are (1, 0) and (0, 1), which are perpendicular to each other 
   and span the entire space. Any vector in the plane can be written as a linear combination 
   of these two vectors. Similarly, in three-dimensional space, the standard basis vectors are 
   (1, 0, 0), (0, 1, 0), and (0, 0, 1), which are mutually orthogonal and span the entire space. 
   Any vector in three-dimensional space can be expressed as a linear combination of these three vectors.
 </p>
+</paragraphs>
 
-   </subsection>
 
 <example>
   <statement>
@@ -393,6 +394,9 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
   </solution>
 </example>
 
+   </subsection>
+
+
 <subsection xml:id="subsec-prodvect">
   <title>Product of Two Vectors</title>
   <introduction>
@@ -444,7 +448,7 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
     </li>
   </ol>
 </p>
- </subsubsection>
+
 
  <paragraphs>
   <title>Properties:</title>
@@ -492,7 +496,7 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
    </ol>
   </p>
  </paragraphs>
-
+ </subsubsection>
 
  <subsubsection xml:id="subsubsec-crosprod">
   <title>Vector or Cross Product</title>
@@ -537,7 +541,7 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
        </ol>
        Hence, a vector product of two vectors is the vector area of a parallelogram constructed by the given vectors. 
   </p>
- </subsubsection>
+
 
  <paragraphs>
   <title>Properties:</title>
@@ -618,6 +622,8 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
         </sidebyside>
   </figure>
  </paragraphs>
+  </subsubsection>
+
 
 </subsection>
 
@@ -722,7 +728,7 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
     =\left( \vec{a}\cdot\vec{c}\right)\vec{b} - \left( \vec{a}\cdot\vec{b}\right)\vec{c}
    </me>
   </p>
- </subsection>
+
 
  <paragraphs>
   <title>Properties:</title> 
@@ -753,49 +759,99 @@ These values of <m>l, m, n </m> satisfies the eqn.<xref ref="eqn-1v"/>, hence fo
   </p>
    
  </paragraphs>
-
+ </subsection>
+ 
  <subsection xml:id="subsec-recvec">
   <title>Reciprocal Vectors</title>
-  <p>
-    If the three vectors <m>\vec{a}</m>, <m>\vec{b}</m>, and <m>\vec{c}</m> are non-coplanar, i.e., 
-    <m>[\vec{a}\vec{b}\vec{c}] \neq 0,</m> and 
-    the vectors <m>\vec{a'}</m>, <m>\vec{b'}</m>, and <m>\vec{c'}</m> are defind as 
-    <me>\vec{a'} = \frac{\vec{b}\times\vec{c}}{[\vec{a}\vec{b}\vec{c}]}; \quad \vec{b'} 
-    = \frac{\vec{c}\times\vec{a}}{[\vec{a}\vec{b}\vec{c}]}; \quad \text{and}\quad \vec{c'} 
-    = \frac{\vec{a}\times\vec{b}}{[\vec{a}\vec{b}\vec{c}]}</me>
-     then the vectors <m>\vec{a}</m>, <m>\vec{b}</m>, <m>\vec{c}</m> and  <m>\vec{a'}</m>,
-      <m>\vec{b'}</m>, <m>\vec{c'}</m> are called the reciprocal sets of vectors.
+ 
+  <p>If three vectors <m>\vec{a}</m>, <m>\vec{b}</m>, and <m>\vec{c}</m> are non-coplanar, 
+    i.e., their scalar triple product satisfies <m>[\vec{a} \ \vec{b} \ \vec{c}] \neq 0</m>, 
+    then the vectors <m>\vec{a'}</m>, <m>\vec{b'}</m>, and <m>\vec{c'}</m> defined as</p>
+<p>
+<me>
+\vec{a'} = \frac{\vec{b} \times \vec{c}}{[\vec{a} \ \vec{b} \ \vec{c}]}, \quad 
+\vec{b'} = \frac{\vec{c} \times \vec{a}}{[\vec{a} \ \vec{b} \ \vec{c}]}, \quad 
+\vec{c'} = \frac{\vec{a} \times \vec{b}}{[\vec{a} \ \vec{b} \ \vec{c}]}
+</me>
+</p>
+
+<p>are called the <em>reciprocal vectors</em> of <m>\vec{a}</m>, <m>\vec{b}</m>, and <m>\vec{c}</m>. 
+  The two sets {<m>\vec{a}</m>, <m>\vec{b}</m>, <m>\vec{c}</m>} and {<m>\vec{a'}</m>, <m>\vec{b'}</m>, <m>\vec{c'}</m>} 
+  together form a <em>reciprocal set of vectors</em>.</p>
+
+
+  <paragraphs>
+    <title>Properties:</title>
+    <p>
+       The reciprocal vectors possess the following useful properties: 
+       <ol marker ="i.">
+        <li>
+          <p>
+             Dot Product Properties (Orthogonality relations): <ul>
+              <li>
+                <p>
+                   <me>
+            \vec{a} \cdot \vec{a'} = 1, \quad \vec{b} \cdot \vec{b'} = 1, \quad \vec{c} \cdot \vec{c'} = 1 
+                </me>
+                </p>
+                <p>
+                    <m> \vec{a}\cdot \vec{a'} = \vec{a}\cdot \frac{\vec{b}\times\vec{c}}{[\vec{a}\vec{b}\vec{c}]} 
+         = \frac{[\vec{a}\vec{b}\vec{c}]}{[\vec{a}\vec{b}\vec{c}]} = 1.</m>
+          Similarly, <m> \vec{b}\cdot \vec{b'} = \vec{c}\cdot \vec{c'} = 1.</m>
+                </p>
+              </li>
+              <li>
+                <p>
+                    <me>
+\vec{a} \cdot \vec{b'} = 0, \quad \vec{a} \cdot \vec{c'} = 0, \quad \vec{b} \cdot \vec{a'} = 0, \quad 
+\vec{b} \cdot \vec{c'} = 0, \quad \vec{c} \cdot \vec{a'} = 0, \quad \vec{c} \cdot \vec{b'} = 0
+</me>
+                </p>
+                <p>
+                    <m> \vec{a}\cdot \vec{b'} = \vec{a}\cdot \frac{\vec{c}\times\vec{a}}{[\vec{a}\vec{b}\vec{c}]} 
+         = \frac{[\vec{a}\vec{c}\vec{a}]}{[\vec{a}\vec{b}\vec{c}]} = 0.</m>
+          <m>\because \quad [\vec{a}\vec{c}\vec{a}] = 0</m>. Similarly other relations can be obtained.
+                </p>
+              </li>
+             </ul>
+          </p>
+        </li>
+        <li>
+          <p>
+              Scalar Triple Product:<me>
+[\vec{a'} \ \vec{b'} \ \vec{c'}] = \frac{1}{[\vec{a} \ \vec{b} \ \vec{c}]}
+</me>
+          </p>
+        </li>
+        <li>
+          <p>
+             Reciprocal of Reciprocal:
+The reciprocal of the reciprocal set returns the original vectors. That is, if <m>\vec{a''}</m>, 
+<m>\vec{b''}</m>, <m>\vec{c''}</m> are the reciprocal vectors of <m>\vec{a'}</m>, <m>\vec{b'}</m>, <m>\vec{c'}</m>, 
+then <me>
+\vec{a''} = \vec{a}, \quad \vec{b''} = \vec{b}, \quad \vec{c''} = \vec{c}
+</me>
+          </p>
+        </li>
+        <li>
+          <p>
+              Expansion of a Vector:
+Any vector <m>\vec{r}</m> in space can be expressed as:<me>
+\vec{r} = (\vec{r} \cdot \vec{a'}) \vec{a} + (\vec{r} \cdot \vec{b'}) \vec{b} + (\vec{r} \cdot \vec{c'}) \vec{c}
+</me>
+          </p>
+        </li>
+       </ol>
+    </p>
+  </paragraphs>
+  
+ <p>
+The reciprocal vectors are particularly useful for expressing any vector in terms of the original vectors. 
+These vectors are especially important in crystallography, solid state physics, and when working with non-orthogonal (oblique) coordinate systems.
   </p>
  </subsection>
 
- <paragraphs>
-  <title>Properties:</title>
-  <p>
-    <ol marker="i">
-      <li>
-       <m> \vec{a}\cdot \vec{a'} = \vec{b}\cdot \vec{b'} = \vec{c}\cdot \vec{c'} = 1.</m>
-      </li>
-      <proof>
-        <p>
-         <m> \vec{a}\cdot \vec{a'} = \vec{a}\cdot \frac{\vec{b}\times\vec{c}}{[\vec{a}\vec{b}\vec{c}]} 
-         = \frac{[\vec{a}\vec{b}\vec{c}]}{[\vec{a}\vec{b}\vec{c}]} = 1.</m>
-          Similarly, <m> \vec{b}\cdot \vec{b'} = \vec{c}\cdot \vec{c'} = 1.</m>
-        </p>
-      </proof>
-      <li>
-        <m>\vec{a}\cdot \vec{b'} = \vec{a}\cdot \vec{c'} = \vec{b}\cdot \vec{c'} = \vec{b}\cdot \vec{a'} 
-        = \vec{c}\cdot \vec{a'} = \vec{c}\cdot \vec{b'} = 0.</m>
-      </li>
-      <proof>
-        <p>
-         <m> \vec{a}\cdot \vec{b'} = \vec{a}\cdot \frac{\vec{c}\times\vec{a}}{[\vec{a}\vec{b}\vec{c}]} 
-         = \frac{[\vec{a}\vec{c}\vec{a}]}{[\vec{a}\vec{b}\vec{c}]} = 0.</m>
-        </p>
-      </proof>
-      </ol>
-        <m>\because \quad [\vec{a}\vec{c}\vec{a}] = 0</m>. Similarly other relations can be obtained.
-  </p>
-</paragraphs>
+ 
 
   <subsection xml:id="subsec-diffvects">
     <title>Differentiation of a Vector with respect to Scalars</title>

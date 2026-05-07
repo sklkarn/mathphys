@@ -8,14 +8,19 @@
   <title>Fourier Series</title>
    
   <introduction>
+   <p>The <em>Fourier series</em> is a powerful mathematical tool used to represent any periodic 
+    function as an infinite sum of simple sine and cosine functions, known as <em>harmonics</em>. 
+    Any periodic function <m>f(x)</m> with a well-defined period <m>T</m> can be expressed as an 
+    infinite sum of sine and cosine terms with frequencies that are integer multiples of a fundamental 
+    frequency. The fundamental frequency is given by <m>f_0 = \frac{1}{T}</m>.</p>
+    <p>A musical note produced by instruments (such as a guitar, flute, or piano) is a 
+      complex periodic wave. Using Fourier series, this complex waveform can be decomposed 
+      into a fundamental tone (pure sine wave of frequency <m>f_0</m> plus several higher harmonics 
+      (integer multiples of <m>f_0</m>)). This decomposition helps us understand the timbre or quality 
+      of sound that distinguishes one musical instrument from another.</p>
+
+
     <p>
-    The Fourier series is a mathematical tool useful in representing a periodic 
-    function as a sum of simple sine and cosine functions (harmonics). Any periodic 
-    function with a well-defined period T can be expressed as an infinite sum of 
-    sine and cosine functions with different frequencies. The frequencies are 
-    integer multiples of the fundamental frequency, which is the reciprocal of 
-    the period (1/T). A note from various musical instruments or other sources 
-    are the complicated periodic function with the period of pure tone. 
     This complicated function may be expressed as a series of sines and cosines in the form of
     <me>
       f(x)= \frac{a_{o}}{2}+a_{1}\cos x + a_{2}\cos 2x + \cdots + a_{n}\cos nx + \cdots 

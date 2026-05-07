@@ -141,26 +141,10 @@ Hence deduce that
     </p>
 </exercise>
 
-<paragraphs>
-  <title>Python Code 1</title>
-  <p>
-    from sympy import fourier_series, pi, plot
-from sympy.abc import x
-f = x
-s = fourier_series(f, (x, 0, pi))
-s1 = s.truncate(n = 5)
-s2 = s.truncate(n = 7)
-s3 = s.truncate(n = 9)
-p = plot(f, s1, s2, s3, (x, 0, pi), show=False, legend=True)
-s
-  </p>
-  <p>
-   p.show()
-  </p>
   <p>
     <url href="https://docs.sympy.org/latest/modules/series/fourier.html#sympy.series.fourier.FourierSeries">python code</url>
   </p>
-</paragraphs>
+
 
  </exercises>
 

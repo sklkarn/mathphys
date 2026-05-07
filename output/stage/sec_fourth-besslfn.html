@@ -102,15 +102,15 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.11.10';
+eBookConfig.runestone_version = '7.13.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.3dca4b99808f4053.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.80892ed1280c2803.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.6ec5960970d8b364.css">
+<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
 <script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -927,34 +927,7 @@ e^{\frac{x}{2}(e^{i\theta}-e^{-i\theta})}=e^{ix\sin\theta}=\sum\limits_{n=-\inft
 </div>
 <div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.7.1.1.1"><a href="#subsubsec-bessl_genfn-3" title="Copy heading and permalink for Proof 4.7.1.1.1">🔗</a></div></article></details><section class="paragraphs" id="subsubsec-bessl_genfn-4"><h5 class="heading"><span class="title">Python Code:.</span></h5>
-<div class="para" id="subsubsec-bessl_genfn-4-2">from scipy.special import j1<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-3">import numpy as np<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-4">import scipy as sp<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-5">import matplotlib.pyplot as plt<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-6">x = np.linspace(0, 20,100)<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-6" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-7">for n in range(4):<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-7" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-8">y = sp.special.jn(n,x)<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-8" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-9">plt.plot(x, y, label=r’$J_{}(x)$’.format(n))<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-9" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-10">plt.title("Bessel’s Function")<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-10" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-11">plt.xlabel("x")<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-11" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-12">plt.ylabel(r’$J_m(x)$’)<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-12" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-13">plt.legend(loc=’lower right’)<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-13" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para" id="subsubsec-bessl_genfn-4-14">plt.show()<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-4-14" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" data-description="Paragraphs: Python Code:"><a href="#subsubsec-bessl_genfn-4" title="Copy heading and permalink for Paragraphs: Python Code:">🔗</a></div></section><div class="autopermalink" data-description="Subsubsection 4.7.1.1: Generating Function for J_{n}(x)"><a href="#subsubsec-bessl_genfn" title="Copy heading and permalink for Subsubsection 4.7.1.1: Generating Function for J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_intg"><h4 class="heading hide-type">
+<div class="autopermalink" data-description="Proof 4.7.1.1.1"><a href="#subsubsec-bessl_genfn-3" title="Copy heading and permalink for Proof 4.7.1.1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 4.7.1.1: Generating Function for J_{n}(x)"><a href="#subsubsec-bessl_genfn" title="Copy heading and permalink for Subsubsection 4.7.1.1: Generating Function for J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_intg"><h4 class="heading hide-type">
 <span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.2</span><span class="space"> </span><span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span>
 </h4>
 <div class="para logical" id="subsubsec-bessl_intg-2">
@@ -1068,17 +1041,18 @@ J_{o}(x)= \frac{1}{\pi}	\int\limits_{0}^{\pi}\cos(x\sin\theta)\,d\theta.
 <div class="autopermalink" data-description="Proof 4.7.1.2.1"><a href="#subsubsec-bessl_intg-3" title="Copy heading and permalink for Proof 4.7.1.2.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)"><a href="#subsubsec-bessl_intg" title="Copy heading and permalink for Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_recr"><h4 class="heading hide-type">
 <span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.3</span><span class="space"> </span><span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span>
 </h4>
-<ol class="decimal" id="subsubsec-bessl_recr-2">
-<li id="subsubsec-bessl_recr-2-1">
-<div class="para logical" id="subsubsec-bessl_recr-2-1-1">
+<div class="para logical" id="subsubsec-bessl_recr-2">
+<ol class="decimal" id="subsubsec-bessl_recr-2-1">
+<li id="subsubsec-bessl_recr-2-1-1">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-1-1">
 <div class="displaymath process-math">
 \begin{equation*}
 xJ'_{n}=n J_{n} -xJ_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-2-1">
+<details id="subsubsec-bessl_recr-2-1-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-1-2-1">
 <div class="para">we know that</div>
 <div class="displaymath process-math" id="eqn-bessl_rec1">
 \begin{equation}
@@ -1124,20 +1098,20 @@ xJ'_{n}=nJ_{n}+x\sum\limits_{s=0}^{\infty}\frac{(-1)^{s+1}}{s!(n+s+1)!}\left(\fr
 \therefore \quad xJ'_{n}=nJ_{n}-xJ_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 1.1"><a href="#subsubsec-bessl_recr-2-1-2" title="Copy heading and permalink for Proof 1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 1"><a href="#subsubsec-bessl_recr-2-1" title="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" data-description="Proof 1.1"><a href="#subsubsec-bessl_recr-2-1-1-2" title="Copy heading and permalink for Proof 1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 1"><a href="#subsubsec-bessl_recr-2-1-1" title="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="subsubsec-bessl_recr-2-2">
-<div class="para logical" id="subsubsec-bessl_recr-2-2-1">
+<li id="subsubsec-bessl_recr-2-1-2">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-2-1">
 <div class="displaymath process-math">
 \begin{equation*}
 xJ'_{n}=-n J_{n}+xJ_{n-1}.
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-2-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-2-2-1">
+<details id="subsubsec-bessl_recr-2-1-2-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-2-2-1">
 <div class="para">From equation <a href="sec_fourth-besslfn.html#eqn-bessl_rec1" class="xref" data-knowl="./knowl/xref/eqn-bessl_rec1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.25">(4.7.25)</a> of relation 1, we have</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
 \begin{equation*}
@@ -1169,20 +1143,20 @@ xJ'_{n}=	\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(n+2r)}{r!(n+r)!}\left(\frac{x}
 =xJ_{n-1}-nJ_{n}. 
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 2.1"><a href="#subsubsec-bessl_recr-2-2-2" title="Copy heading and permalink for Proof 2.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 2"><a href="#subsubsec-bessl_recr-2-2" title="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" data-description="Proof 2.1"><a href="#subsubsec-bessl_recr-2-1-2-2" title="Copy heading and permalink for Proof 2.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 2"><a href="#subsubsec-bessl_recr-2-1-2" title="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="subsubsec-bessl_recr-2-3">
-<div class="para logical" id="subsubsec-bessl_recr-2-3-1">
+<li id="subsubsec-bessl_recr-2-1-3">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-3-1">
 <div class="displaymath process-math">
 \begin{equation*}
 2J'_{n} =J_{n-1}-J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-3-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-3-2-1">
+<details id="subsubsec-bessl_recr-2-1-3-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-3-2-1">
 <div class="para">We know that</div>
 <div class="displaymath process-math">
 \begin{equation*}
@@ -1207,20 +1181,20 @@ xJ'_{n}=-nJ_{n}+xJ_{n-1}
 2J'_{n} =J_{n-1}-J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-3-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-3-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 3.1"><a href="#subsubsec-bessl_recr-2-3-2" title="Copy heading and permalink for Proof 3.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 3"><a href="#subsubsec-bessl_recr-2-3" title="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" data-description="Proof 3.1"><a href="#subsubsec-bessl_recr-2-1-3-2" title="Copy heading and permalink for Proof 3.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 3"><a href="#subsubsec-bessl_recr-2-1-3" title="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
-<li id="subsubsec-bessl_recr-2-4">
-<div class="para logical" id="subsubsec-bessl_recr-2-4-1">
+<li id="subsubsec-bessl_recr-2-1-4">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-4-1">
 <div class="displaymath process-math">
 \begin{equation*}
 2nJ_{n}=x(J_{n-1} +J_{n+1})
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-4-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-4-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-4-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-4-2-1">
+<details id="subsubsec-bessl_recr-2-1-4-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-4-2-1">
 <div class="para">We know that -</div>
 <div class="displaymath process-math">
 \begin{equation*}
@@ -1245,20 +1219,20 @@ xJ'_{n}=-nJ_{n}+xJ_{n-1}
 2nJ_{n} =x(J_{n-1}+J_{n+1})
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-4-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-4-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.1"><a href="#subsubsec-bessl_recr-2-4-2" title="Copy heading and permalink for Proof 4.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 4"><a href="#subsubsec-bessl_recr-2-4" title="Copy heading and permalink for Item 4">🔗</a></div>
+<div class="autopermalink" data-description="Proof 4.1"><a href="#subsubsec-bessl_recr-2-1-4-2" title="Copy heading and permalink for Proof 4.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 4"><a href="#subsubsec-bessl_recr-2-1-4" title="Copy heading and permalink for Item 4">🔗</a></div>
 </li>
-<li id="subsubsec-bessl_recr-2-5">
-<div class="para logical" id="subsubsec-bessl_recr-2-5-1">
+<li id="subsubsec-bessl_recr-2-1-5">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-5-1">
 <div class="displaymath process-math">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{-n}J_{n}\right)=-x^{-n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-5-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-5-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-5-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-5-2-1">
+<details id="subsubsec-bessl_recr-2-1-5-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-5-2-1">
 <div class="para">We know that</div>
 <div class="displaymath process-math">
 \begin{equation*}
@@ -1283,20 +1257,20 @@ x^{-n}J'_{n}-nx^{-n-1}J_{n}=-x^{-n}J_{n+1}
 \frac{\,d}{\,dx}\left(x^{-n}J_{n}\right)-x^{-n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-5-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-5-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 5.1"><a href="#subsubsec-bessl_recr-2-5-2" title="Copy heading and permalink for Proof 5.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 5"><a href="#subsubsec-bessl_recr-2-5" title="Copy heading and permalink for Item 5">🔗</a></div>
+<div class="autopermalink" data-description="Proof 5.1"><a href="#subsubsec-bessl_recr-2-1-5-2" title="Copy heading and permalink for Proof 5.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 5"><a href="#subsubsec-bessl_recr-2-1-5" title="Copy heading and permalink for Item 5">🔗</a></div>
 </li>
-<li id="subsubsec-bessl_recr-2-6">
-<div class="para logical" id="subsubsec-bessl_recr-2-6-1">
+<li id="subsubsec-bessl_recr-2-1-6">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-6-1">
 <div class="displaymath process-math">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{n}J_{n}\right)=x^{n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-6-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-6-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-6-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-6-2-1">
+<details id="subsubsec-bessl_recr-2-1-6-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-6-2-1">
 <div class="para">We know that</div>
 <div class="displaymath process-math">
 \begin{equation*}
@@ -1321,11 +1295,13 @@ x^{n}J'_{n}+nx^{-n-1}J_{n}=x^{n}J_{n-1}
 \frac{\,d}{\,dx}\left(x^{n}J_{n}\right)=x^{n}J_{n-1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-6-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-6-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 6.1"><a href="#subsubsec-bessl_recr-2-6-2" title="Copy heading and permalink for Proof 6.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 6"><a href="#subsubsec-bessl_recr-2-6" title="Copy heading and permalink for Item 6">🔗</a></div>
+<div class="autopermalink" data-description="Proof 6.1"><a href="#subsubsec-bessl_recr-2-1-6-2" title="Copy heading and permalink for Proof 6.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 6"><a href="#subsubsec-bessl_recr-2-1-6" title="Copy heading and permalink for Item 6">🔗</a></div>
 </li>
 </ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" data-description="Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)"><a href="#subsubsec-bessl_recr" title="Copy heading and permalink for Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_orth"><h4 class="heading hide-type">
 <span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.4</span><span class="space"> </span><span class="title">Orthogonality of Bessel’s Functions</span>
 </h4>

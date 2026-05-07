@@ -332,6 +332,7 @@
 
   <paragraphs>
     <title>Note:</title>
+    <p>
     <ol>
       <li>
         <p>
@@ -443,6 +444,7 @@
         </p>
       </li>
     </ol>
+  </p> 
   </paragraphs>
   </introduction>
  
@@ -475,18 +477,21 @@
     Now, differentiating equation <xref ref="eqn-rodrg_legn2"/>, <m>(n+1)</m> times using 
     Leibnitz theorem, we get - 
     <me>
-      (x^{2}-1)\frac{d^{n+2}}{dx^{n+2}}v + \comb{n+1}{1} (2x)\frac{d^{n+1}}{dx^{n+1}}v+\comb{n+1}{2} (2)\frac{d^{n}}{dx^{n}}v
+      (x^2 - 1) \frac{d^{n+2}v}{dx^{n+2}} 
++ \binom{n+1}{1} (2x) \frac{d^{n+1}v}{dx^{n+1}} 
++ \binom{n+1}{2} \cdot 2 \cdot \frac{d^n v}{dx^n}
     </me>
+   
     <me>
-      =2n\left[x	\frac{d^{n+1}}{dx^{n+1}}v+\comb{n+1}{1}(1)\frac{d^{n}}{dx^{n}}\right].
+      =2n\left[x	\frac{d^{n+1}}{dx^{n+1}}v+\binom{n+1}{1}(1)\frac{d^{n}}{dx^{n}}\right].
     </me>
     
     or,
     <me>
-      (x^{2}-1)\frac{d^{n+2}}{dx^{n+2}}v +2x\left[\comb{n+1}{1} -n\right]\frac{d^{n+1}}{dx^{n+1}}v
+      (x^{2}-1)\frac{d^{n+2}}{dx^{n+2}}v +2x\left[\binom{n+1}{1} -n\right]\frac{d^{n+1}}{dx^{n+1}}v
     </me>
     <me>
-      +2\left[\comb{n+1}{2} -n \comb{n+1}{1}\right]\frac{d^{n}}{dx^{n}}v=0
+      +2\left[\binom{n+1}{2} -n \binom{n+1}{1}\right]\frac{d^{n}}{dx^{n}}v=0
     </me>
     
     or,
@@ -511,7 +516,7 @@
     </me>
     so that 
     <me>
-      \frac{d^{n}v}{dx^{n}}=(x+1)^{n}\frac{d^{n}}{dx^{n}}(x-1)^{n}+\comb{n}{1}n(x+1)^{n-1}\frac{d^{n-1}}{dx^{n-1}}(x-1)^{n}
+      \frac{d^{n}v}{dx^{n}}=(x+1)^{n}\frac{d^{n}}{dx^{n}}(x-1)^{n}+\binom{n}{1}n(x+1)^{n-1}\frac{d^{n-1}}{dx^{n-1}}(x-1)^{n}
     </me>
     <me>
       +\cdots+(x-1)^{n}\frac{d^{n}}{dx^{n}}(x+1)^{n}.
@@ -608,7 +613,7 @@
  <alert>Note:</alert>
  we can evaluate <m>P_{n}(x)</m> by expanding <m>(x^{2}-1)^{n}</m> from Binomial theorem.
  <me>
-  (x^{2}-1)^{n}=\sum\limits_{r=0}^{n}{\comb{n}{r}(x^{2})^{n-r}(-1)^{r}}
+  (x^{2}-1)^{n}=\sum\limits_{r=0}^{n}{\binom{n}{r}(x^{2})^{n-r}(-1)^{r}}
  </me>
  <me>
   =	\sum\limits_{r=0}^{n}(-1)^{r}\frac{n!}{r!(n-r)!}(x^{2n-2r})
@@ -638,28 +643,7 @@
     r =\frac{1}{2}(n-1) \quad \text{(for n odd)}.
   </me>
  </p>
-<paragraphs>
-  <title>Python Code:</title>
-  <p>import numpy as np </p>
-  <p> from scipy.special import eval_legendre </p>
- <p> import matplotlib.pyplot as plt </p>
- <p> from scipy.linalg import det </p>
 
-<p> N = range(0, 6) </p>
-<p>eval_legendre(N, 0) </p>
-
-<p> X = np.linspace(-1, 1)</p>
-
-<p> for n in range(0, 6):  </p>
- <p>   y = eval_legendre(n, X)  </p>
- <p>   plt.plot(X, y, label=r'$P_{}(x)$'.format(n))  </p>
-  <p>  plt.title("Legendre Polynomials")  </p>
-    <p>plt.xlabel("x")  </p>
-    <p> plt.ylabel(r'$P_n(x)$')  </p>
-   <p> plt.legend(loc='lower right')  </p>
-     <p> plt.show()  </p>
-  
-</paragraphs>
  
 </subsubsection>
 
@@ -703,15 +687,15 @@
           \left[\because (1-x)^{n}= 1-nx+\frac{n(n-1)}{2!}x^{2}-\frac{n(n-1)(n-2)}{3!}x^{2}+\cdots\right]
         </me>
         <me>
-         \left[\because (x+y)^{n}= x^{n}+\comb{n}{1}x^{n-1}y+\comb{n}{2}x^{n-2}y^{2}+\cdots\right]
+         \left[\because (x+y)^{n}= x^{n}+\binom{n}{1}x^{n-1}y+\binom{n}{2}x^{n-2}y^{2}+\cdots\right]
         </me>
         </fn>
         But,
         <me>
-          z^{n}(2x-z)^{n}=z^{n}(2x^{n}+\cdots 
+          z^{n}(2x-z)^{n}=z^{n}(2x^{n}+\cdots)
         </me>
         <me>
-          z^{n-1}(2x-z)^{n-1}=z^{n-1}\left[(2x)^{n-1}-\comb{n-1}{1}(2x)^{n-2}z+\cdots\right] 
+          z^{n-1}(2x-z)^{n-1}=z^{n-1}\left[(2x)^{n-1}-\binom{n-1}{1}(2x)^{n-2}z+\cdots\right] 
         </me>
         <me>
           = z^{n-1}(2x)^{n-1}-(n-1)(2x)^{n-2}z^{n}+\cdots 
@@ -721,7 +705,7 @@
           z^{n-2}(2x-z)^{n-2}
         </me>
         <me>
-          =z^{n-2}\left[(2x)^{n-2}-\comb{n-2}{1}(2x)^{n-3}z+\cdots+\comb{n-2}{2}(2x)^{n-4}z^{2}+\cdots\right]
+          =z^{n-2}\left[(2x)^{n-2}-\binom{n-2}{1}(2x)^{n-3}z+\cdots+\binom{n-2}{2}(2x)^{n-4}z^{2}+\cdots\right]
         </me>
         <me>
            =z^{n-2}(2x)^{n-2}-(n-2)(2x)^{n-3}z^{n-1}+\frac{(n-2)(n-3)}{2!}(2x)^{n-4}z^{n}+\cdots
@@ -761,6 +745,7 @@
 
 <subsubsection xml:id="subsubsec-Legn_import">
   <title>Some Important Results</title>
+  <p>
   <ol marker="i.">
     <li>
       <p>
@@ -869,6 +854,7 @@
       </p>
     </li>
   </ol>
+  </p>
 </subsubsection>
 
 <subsubsection xml:id="subsubsec-legn_recurrnc">
@@ -876,7 +862,6 @@
   <p>
     Recurrence relations are the relationship among the polynomials of different orders 
     and their derivatives of differential orders. 
-     </p>
     <ol marker ="I.">
       <li>
         <p>
@@ -1069,7 +1054,7 @@
         </p>
       </li>
     </ol>
-
+ </p>
 </subsubsection>
 
 <subsubsection xml:id="subsubsec-legn_orth">
