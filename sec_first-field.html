@@ -17,70 +17,35 @@
 <title>Field</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
-<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
-<script>
-var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
-window.MathJax = {
-  "tex": {
-    "inlineMath": [
-      [
-        "\\(",
-        "\\)"
-      ]
-    ],
-    "tags": "none",
-    "tagSide": "right",
-    "tagIndent": ".8em",
-    "packages": {
-      "[+]": [
-        "base",
-        "extpfeil",
-        "ams",
-        "amscd",
-        "color",
-        "newcommand",
-        "knowl"
-      ]
-    }
-  },
-  "options": {
-    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
-    "processHtmlClass": "process-math"
-  },
-  "chtml": {
-    "scale": 0.98,
-    "mtextInheritFont": true
-  },
-  "loader": {
-    "load": [
-      "input/asciimath",
-      "[tex]/extpfeil",
-      "[tex]/amscd",
-      "[tex]/color",
-      "[tex]/newcommand",
-      "[pretext]/mathjaxknowl3.js"
-    ],
-    "paths": {
-      "pretext": "_static/pretext/js/lib"
-    }
-  },
-  "startup": {
-    pageReady() {
-      return MathJax.startup.defaultPageReady().then(function () {
-      console.log("in ready function");
-      rsMathReady();
-      }
-    )}
-  }
-};
-</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: ' '; }
+@counter-style ptx-marker-2 { system: extends upper-roman; prefix: ''; suffix: ' '; }
+@counter-style ptx-marker-3 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-4 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-5 { system: extends upper-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-7 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta property="og:type" content="book">
-<meta property="book:title" content="Mathematical Methods">
-<meta property="book:author" content="Sunil Karna">
-<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<meta name="twitter:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta property="og:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta property="book:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta name="twitter:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta property="og:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
 <!--** Runestone components to run locally in reader's browser **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
@@ -102,35 +67,61 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.13.5';
+eBookConfig.runestone_version = '8.4.4';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
-<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
 <body id="changeme" class="pretext book ignore-math">
-<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
-<h1 class="heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></h1>
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></div>
 <p class="byline">Sunil Karna</p>
 </div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
-<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="searchbox">
-<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
-<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
-<div class="search-results-controls">
-<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
 </div>
-<h2 class="search-results-heading">Search Results: </h2>
-<div id="searchempty" class="searchempty"><span>No results.</span></div>
-<ol id="searchresults" class="searchresults"></ol>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
 </div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
 </div>
-<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="sec_first-intro.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_first.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_first-examplesA.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec_first-intro.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_first.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_first-examplesA.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} 
 \newcommand{\Z}{\mathbb Z} 
 \newcommand{\Q}{\mathbb Q} 
@@ -142,10 +133,10 @@ eBookConfig.enable_chatcodes =  false;
 \newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
 \)</span></div>
 <div class="ptx-page">
-<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
 <li class="toc-item toc-frontmatter">
 <div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
 <li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
 <li class="toc-item toc-dedication"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Dedication</span></a></div></li>
 <li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
@@ -154,13 +145,14 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter contains-active">
 <div class="toc-title-box"><a href="ch_first.html" class="internal"><span class="codenumber">1</span> <span class="title">Vector Analysis</span></a></div>
-<ul class="structural toc-item-list contains-active">
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch_first">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_first-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-intro.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Vector Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-intro" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-intro.html#subsec_addvec-subsection" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Addition of Vectors</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec_addvec-subsection" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_subvec" class="internal"><span class="codenumber">1.1.1.1</span> <span class="title">Subtraction of Vectors</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_mltvec" class="internal"><span class="codenumber">1.1.1.2</span> <span class="title">Scalar Multiplication of a Vector</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_compntvec" class="internal"><span class="codenumber">1.1.1.3</span> <span class="title">Components of a Vector</span></a></div></li>
@@ -171,7 +163,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lincombvects" class="internal"><span class="codenumber">1.1.4</span> <span class="title">Linear Combination of Vectors</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-intro.html#subsec-prodvect" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Product of Two Vectors</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-prodvect" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-dotprod" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">Scalar or Dot Product</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-crosprod" class="internal"><span class="codenumber">1.1.5.2</span> <span class="title">Vector or Cross Product</span></a></div></li>
 </ul>
@@ -184,28 +176,28 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-section contains-active">
 <div class="toc-title-box"><a href="sec_first-field.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Field</span></a></div>
-<ul class="structural toc-item-list active">
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec_first-field">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-gradscf" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gradient of a Scalar Function</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-gradscf" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-delphi" class="internal"><span class="codenumber">1.2.1.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-dirderv" class="internal"><span class="codenumber">1.2.1.2</span> <span class="title">Directional Derivative</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-div_vecfunc" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Divergence of  a  Vector  Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-div_vecfunc" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-curl_vect" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Curl of a Vector Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-curl_vect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
 </li>
 </ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesA.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-vectinteg.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Vector Integration</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-vectinteg" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-lineint" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The Line Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-surf_int" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The Surface Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-volint" class="internal"><span class="codenumber">1.4.3</span> <span class="title">The Volume Integral</span></a></div></li>
@@ -216,7 +208,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesB.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-curvcord.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Curvilinear Coordinates</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-curvcord" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-grad_curvcord" class="internal"><span class="codenumber">1.6.1</span> <span class="title">The Gradient in Curvilinear Coordinates</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-div_curvcord" class="internal"><span class="codenumber">1.6.2</span> <span class="title">The Divergence in Curvilinear Coordinates</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-curl_curvcord" class="internal"><span class="codenumber">1.6.3</span> <span class="title">The Curl in Curvilinear Coordinates</span></a></div></li>
@@ -231,16 +223,19 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_second.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Vector Space</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_second" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_second-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_second-intro.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector Space</span></a></div>
-<ul class="structural toc-item-list">
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div></li>
-<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li>
+<ul id="ptx-toc-group-sec_second-intro" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div>
+<ul id="ptx-toc-group-subsec-2add_vects" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li></ul>
+</li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_depnd" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Linear Dependence and Independence</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-intro.html#subsec-2dimen_vect" class="internal"><span class="codenumber">2.1.3</span> <span class="title">Dimensionality of a Vector Space</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2dimen_vect" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-inner_prod" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Inner Product</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2gram_orth" class="internal"><span class="codenumber">2.1.3.2</span> <span class="title">Gram Schmidt’s Orthogonalization</span></a></div></li>
 </ul>
@@ -252,10 +247,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesA.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_second-matrix.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Matrix</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_second-matrix" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-matrix.html#subsec-matrx_algb" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Matrix Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-matrx_algb" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-add_subt" class="internal"><span class="codenumber">2.3.1.1</span> <span class="title">Addition</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-multp" class="internal"><span class="codenumber">2.3.1.2</span> <span class="title">Multiplication</span></a></div></li>
 </ul>
@@ -265,7 +260,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-herm_conj" class="internal"><span class="codenumber">2.3.4</span> <span class="title">Hermitian Conjugate of a Matrix, <span class="process-math">\(A^{\dagger}\)</span></span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-matrix.html#subsec-sq_mat" class="internal"><span class="codenumber">2.3.5</span> <span class="title">Special Square Matrices</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-sq_mat" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unit_mat" class="internal"><span class="codenumber">2.3.5.1</span> <span class="title">Unit or Identity Matrix:</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-dia_mat" class="internal"><span class="codenumber">2.3.5.2</span> <span class="title">Diagonal Matrix</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-inv_mat" class="internal"><span class="codenumber">2.3.5.3</span> <span class="title">The Inverse, Singular, and Non - Singular Matrices</span></a></div></li>
@@ -291,13 +286,14 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_third.html" class="internal"><span class="codenumber">3</span> <span class="title">Tensor Analysis</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_third" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_third-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_third-intro" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_third-intro.html#subsec-cont_cov" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Contravarient and Covarient Tensors</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-cont_cov" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-skew_tens" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Symmetric and Antisymmetric Tensors</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-coord_trans" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Transformation of Coordinates</span></a></div></li>
@@ -305,7 +301,7 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_third-tens_alg" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-dummy" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Dummy Suffix</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-metric" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The line element and a metric tensor</span></a></div></li>
 </ul>
@@ -313,21 +309,22 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_third-examplesA.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-mit.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Moment of Inertia Tensor</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_third-mit" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Exercise</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_fourth.html" class="internal"><span class="codenumber">4</span> <span class="title">Differential Equations</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_fourth" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_fourth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-diff.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Solution of a Differential Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_fourth-diff" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-first_order-diff" class="internal"><span class="codenumber">4.1.1</span> <span class="title">First Order Linear Differential Equation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-second_order-diff" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Second Order Linear Differential Equations</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-second_order-diff" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-leqconst_coeff" class="internal"><span class="codenumber">4.1.2.1</span> <span class="title">Linear Equations with Constant Coefficients</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-PI-funct" class="internal"><span class="codenumber">4.1.2.2</span> <span class="title">General Method of Finding the Particular Integral of Any Function <span class="process-math">\(\phi(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-var_coef" class="internal"><span class="codenumber">4.1.2.3</span> <span class="title">Linear Equations with Variable Coefficients</span></a></div></li>
@@ -338,14 +335,14 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesA.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-power.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Power Series Method</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_fourth-power" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesB.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-spfunc.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Special Functions</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-spfunc" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsec-Legnd_eq" class="internal"><span class="codenumber">4.5.1</span> <span class="title">Legendre’s Differential Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-Legnd_eq" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_rodrg" class="internal"><span class="codenumber">4.5.1.1</span> <span class="title">Rodrigue’s Formula</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legnd" class="internal"><span class="codenumber">4.5.1.2</span> <span class="title">Legendre Polynomials</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-genrt_legn" class="internal"><span class="codenumber">4.5.1.3</span> <span class="title">Generating Function for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
@@ -359,9 +356,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesC.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Examples C</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-besslfn.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Bessel’s Differential Equation</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-besslfn" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsec-bessl_fn" class="internal"><span class="codenumber">4.7.1</span> <span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-bessl_fn" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn" class="internal"><span class="codenumber">4.7.1.1</span> <span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_intg" class="internal"><span class="codenumber">4.7.1.2</span> <span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_recr" class="internal"><span class="codenumber">4.7.1.3</span> <span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
@@ -372,9 +369,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesD.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Examples D</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-hermtfn.html" class="internal"><span class="codenumber">4.9</span> <span class="title">Hermite Differential Equation</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-hermtfn" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsec-hermit-pol" class="internal"><span class="codenumber">4.9.1</span> <span class="title">Hermite Polynomials <span class="process-math">\(H_{n}(x)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-hermit-pol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_genfn" class="internal"><span class="codenumber">4.9.1.1</span> <span class="title">Generating Function for <span class="process-math">\(H_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_rodrg" class="internal"><span class="codenumber">4.9.1.2</span> <span class="title">Rodrigue’s Formula for Hermite Polynomials</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_recr" class="internal"><span class="codenumber">4.9.1.3</span> <span class="title">Recurrence Relation for Hermite Polynomials</span></a></div></li>
@@ -385,9 +382,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesE.html" class="internal"><span class="codenumber">4.10</span> <span class="title">Examples E</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-lagurfn.html" class="internal"><span class="codenumber">4.11</span> <span class="title">Laguerre Differential Equation</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-lagurfn" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsec-laguer_pol" class="internal"><span class="codenumber">4.11.1</span> <span class="title">Laguerre’s Polynomial</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-laguer_pol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_genfn" class="internal"><span class="codenumber">4.11.1.1</span> <span class="title">Generating Function for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_rodr" class="internal"><span class="codenumber">4.11.1.2</span> <span class="title">Rodrigue’s Differential Formula for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_recr" class="internal"><span class="codenumber">4.11.1.3</span> <span class="title">Recurrence Relation for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
@@ -401,23 +398,24 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_fifth.html" class="internal"><span class="codenumber">5</span> <span class="title">Fourier Series</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_fifth" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_fifth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_fifth-intro" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-trig.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Fourier Cosine and Sine Series</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fifth-trig" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fifth-trig.html#subsec-fourier_sum" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Summing of Fourier Series</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-fourier_sum" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
 </li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesB.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-frinterval.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Change of Interval</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_fifth-frinterval" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_complex" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Complex Form of Fourier Series</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_intg" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Fourier Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-gibbs_phen" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Gibb’s Phenomenon</span></a></div></li>
@@ -429,14 +427,15 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_sixth.html" class="internal"><span class="codenumber">6</span> <span class="title">Integral Transform</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_sixth" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_sixth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-ftrans.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Dirac Delta Function</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-ftrans" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-dirac_prop" class="internal"><span class="codenumber">6.1.1</span> <span class="title">Properties of Delta functions</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fourier_trans" class="internal"><span class="codenumber">6.1.2</span> <span class="title">Fourier Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-fourier_trans" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fourier_inttrans" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Fourier Integral Theorem</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fint_forms" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Different Forms of Fourier Integral.</span></a></div></li>
 </ul>
@@ -453,10 +452,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesA.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-Ltrans" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prop_LapTrans" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Properties of Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-Prop_LapTrans" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Lap_linear" class="internal"><span class="codenumber">6.3.1.1</span> <span class="title">Linear Property</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Ishift" class="internal"><span class="codenumber">6.3.1.2</span> <span class="title">First-Shifting Property</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Inv_LapTrans" class="internal"><span class="codenumber">6.3.1.3</span> <span class="title">Inverse Laplace Transforms</span></a></div></li>
@@ -464,7 +463,7 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-derv_LT" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Laplace Transform of the Derivative of <span class="process-math">\(f(t)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-derv_LT" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-nderv_LT" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Laplace Transform of Derivative of order <span class="process-math">\(n\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Int_LT" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Laplace Transform of Integral of <span class="process-math">\(f(t)\)</span></span></a></div></li>
 </ul>
@@ -477,16 +476,16 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesB.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Solution of Differential Equations by Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-diffLT" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-usf_LT1" class="internal"><span class="codenumber">6.5.1</span> <span class="title">Unit Step Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-usf_LT1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-ssp_LT" class="internal"><span class="codenumber">6.5.2</span> <span class="title">Second-Shifting Property</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-pf_LT" class="internal"><span class="codenumber">6.5.3</span> <span class="title">Priodic Functions</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-conv_LT" class="internal"><span class="codenumber">6.5.4</span> <span class="title">Convolution Theorem</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-conv_LT" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
 </li>
 </ul>
 </li>
@@ -496,16 +495,17 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_seventh.html" class="internal"><span class="codenumber">7</span> <span class="title">Partial Differential Equation (PDE)</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_seventh" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_seventh-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_seventh-waveeq.html" class="internal"><span class="codenumber">7.1</span> <span class="title">1D Wave Equation in Stretched String</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_seventh-waveeq" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-sol_vs" class="internal"><span class="codenumber">7.1.1</span> <span class="title">Solution of Wave Equation for Vibrating String</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-dalembert" class="internal"><span class="codenumber">7.1.2</span> <span class="title">D’Alembert’s Solution of Vibrating String</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwaveeqn" class="internal"><span class="codenumber">7.1.3</span> <span class="title">Two Dimensional Wave Equation for Vibrating Membrane</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwave_sol" class="internal"><span class="codenumber">7.1.4</span> <span class="title">Solution of Two Dimensional Wave Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2Dwave_sol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-rect_memb" class="internal"><span class="codenumber">7.1.4.1</span> <span class="title">Rectangular Membrane</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-cir_memb" class="internal"><span class="codenumber">7.1.4.2</span> <span class="title">Circular Membrane</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-3D_wave" class="internal"><span class="codenumber">7.1.4.3</span> <span class="title">Three Dimensional Wave Equation</span></a></div></li>
@@ -516,10 +516,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesA.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Heat Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_seventh-heateq" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-1D_heat" class="internal"><span class="codenumber">7.3.1</span> <span class="title">1D Equation of Heat Flow</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-1D_heat" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_0ed" class="internal"><span class="codenumber">7.3.1.1</span> <span class="title">If ends of a bar are at temperature zero</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_inslbar" class="internal"><span class="codenumber">7.3.1.2</span> <span class="title">If ends of the bar are insulated</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_u0" class="internal"><span class="codenumber">7.3.1.3</span> <span class="title">If one end of a bar at temperature <span class="process-math">\(u_{o}\)</span> and the other at temperature zero</span></a></div></li>
@@ -530,7 +530,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-Lapleqn" class="internal"><span class="codenumber">7.3.3</span> <span class="title">Laplace’s Equation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_lapleqn" class="internal"><span class="codenumber">7.3.4</span> <span class="title">Two Dimensional Laplace’s Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2D_lapleqn" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_cartsn" class="internal"><span class="codenumber">7.3.4.1</span> <span class="title">In Cartesian Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_ccylnd" class="internal"><span class="codenumber">7.3.4.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
 </ul>
@@ -538,7 +538,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_heat" class="internal"><span class="codenumber">7.3.5</span> <span class="title">Three Dimensional Equation of Heat Flow</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_lapleq" class="internal"><span class="codenumber">7.3.6</span> <span class="title">Three Dimensional Laplace’s Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-3D_lapleq" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplRect" class="internal"><span class="codenumber">7.3.6.1</span> <span class="title">In Rectangular Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl" class="internal"><span class="codenumber">7.3.6.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_lalpsph" class="internal"><span class="codenumber">7.3.6.3</span> <span class="title">In Spherical Coordinates</span></a></div></li>
@@ -552,93 +552,106 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-backmatter">
 <div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
-<ul class="structural toc-item-list">
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A</span> <span class="title">List of Symbols</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B</span> <span class="title">The partial differential equation</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A.</span> <span class="title">List of Symbols</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B.</span> <span class="title">The partial differential equation</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C.</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D.</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
 <li class="toc-item toc-index"><div class="toc-title-box"><a href="backmatter-6.html" class="internal"><span class="title">Index</span></a></div></li>
 <li class="toc-item toc-references"><div class="toc-title-box"><a href="refs-list.html" class="internal"><span class="title">References</span></a></div></li>
 <li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-8.html" class="internal"><span class="title">Colophon</span></a></div></li>
 </ul>
 </li>
 </ul></nav></div>
-<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec_first-field"><h2 class="heading hide-type">
-<span class="type">Section</span><span class="space"> </span><span class="codenumber">1.2</span><span class="space"> </span><span class="title">Field</span>
-</h2>
-<section class="introduction" id="sec_first-field-2"><div class="para" id="sec_first-field-2-1">A physical quantity which has one or more definite values at each point of a region of space is said to be a point function in that region, and the region in which the physical quantity is defined is called a field. There are two types of point functions, the scalar point function and the vector point function. The physical quantities which are non - directional can be expressed at each point of a region of space by a scalar point function, <span class="process-math">\(\phi\text{.}\)</span> For example, the density of a body and its temperature at any instant of time are scalar point functions, and the region is called a scalar field. If the physical quantities are directional then they can be expressed at each point of a region of space by a vector point function, <span class="process-math">\(\vec{V}\text{,}\)</span> e.g., the velocity of a moving fluid at any instant, the distribution of electric or magnetic field intensity at a point of space are vector point functions, and the region of this space is called a vector field. If <span class="process-math">\(\phi (x,y,z)\)</span> is a scalar function associated with every point <span class="process-math">\((x,y,z)\)</span> of any region in space, then <span class="process-math">\(\phi\)</span>  is called a scalar point function and the region is defined as a scalar field. Again, if <span class="process-math">\(\vec{V}(x,y,z)\)</span> is a vector associated with every point <span class="process-math">\((x,y,z)\)</span> of any region in space, then <span class="process-math">\(\vec{V}\)</span> is called a vector point function and the region is defined as a vector field. Remember, the gravitational field is a vector field which expresses the value of force, and Higg’s field is a scalar field which defines the mass or energy of a particle.<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-field-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec_first-field">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Field</span>
+</h1>
+<section class="introduction" id="sec_first-field-2">
+<div class="para" id="sec_first-field-2-1">A physical quantity which has one or more definite values at each point of a region of space is said to be a point function in that region, and the region in which the physical quantity is defined is called a field. There are two types of point functions, the scalar point function and the vector point function. The physical quantities which are non - directional can be expressed at each point of a region of space by a scalar point function, <span class="process-math">\(\phi\text{.}\)</span> For example, the density of a body and its temperature at any instant of time are scalar point functions, and the region is called a scalar field. If the physical quantities are directional then they can be expressed at each point of a region of space by a vector point function, <span class="process-math">\(\vec{V}\text{,}\)</span> e.g., the velocity of a moving fluid at any instant, the distribution of electric or magnetic field intensity at a point of space are vector point functions, and the region of this space is called a vector field. If <span class="process-math">\(\phi (x,y,z)\)</span> is a scalar function associated with every point <span class="process-math">\((x,y,z)\)</span> of any region in space, then <span class="process-math">\(\phi\)</span>  is called a scalar point function and the region is defined as a scalar field. Again, if <span class="process-math">\(\vec{V}(x,y,z)\)</span> is a vector associated with every point <span class="process-math">\((x,y,z)\)</span> of any region in space, then <span class="process-math">\(\vec{V}\)</span> is called a vector point function and the region is defined as a vector field. Remember, the gravitational field is a vector field which expresses the value of force, and Higg’s field is a scalar field which defines the mass or energy of a particle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_first-field-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="sec_first-field-2-2">
-<dfn class="terminology">Level Surfaces:</dfn> The portion of a scalar field upon which the scalar function has a fixed value is called a level surface. Isothermal surfaces and equipotential surfaces are examples of level surfaces for temperature and potential, respectively.<div class="autopermalink" data-description="Paragraph"><a href="#sec_first-field-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></section><section class="subsection" id="subsec-gradscf"><h3 class="heading hide-type">
-<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.2.1</span><span class="space"> </span><span class="title">Gradient of a Scalar Function</span>
-</h3>
-<section class="introduction" id="subsec-gradscf-2"><div class="para logical" id="subsec-gradscf-2-1">
+<dfn class="terminology">Level Surfaces:</dfn> The portion of a scalar field upon which the scalar function has a fixed value is called a level surface. Isothermal surfaces and equipotential surfaces are examples of level surfaces for temperature and potential, respectively.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_first-field-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-gradscf">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Gradient of a Scalar Function</span>
+</h2>
+<section class="introduction" id="subsec-gradscf-2">
+<div class="para logical" id="subsec-gradscf-2-1">
 <div class="para">The gradient of a scalar point function <span class="process-math">\(\phi\)</span>  is defined as</div>
 <div class="displaymath process-math" id="subsec-gradscf-2-1-2">
-\begin{align*}
-\text{grad}\phi \amp =\hat{i}\frac{\partial \phi}{\partial x} + \hat{j}\frac{\partial \phi}{\partial y} 
+\begin{equation*}
+\text{grad}\phi =\hat{i}\frac{\partial \phi}{\partial x} + \hat{j}\frac{\partial \phi}{\partial y} 
 + \hat{k}\frac{\partial \phi}{\partial z} = \left(\hat{i}\frac{\partial}{\partial x} + 
-\hat{j}\frac{\partial}{\partial y} + \hat{k}\frac{\partial}{\partial z}\right)\phi = \vec{\nabla\phi}  
-\end{align*}
+\hat{j}\frac{\partial}{\partial y} + \hat{k}\frac{\partial}{\partial z}\right)\phi = \vec{\nabla\phi}  \\
+\end{equation*}
 </div>
 <div class="para">where an operator <span class="process-math">\(\nabla = \hat{i}\frac{\partial}{\partial x} + \hat{j}\frac{\partial}{\partial y} 
 + \hat{k}\frac{\partial}{\partial z}\)</span> is known as <span class="process-math">\('Del'\)</span> operator and read as a gradient or a grad, which is a vector quantity.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsec-gradscf-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></section><section class="subsubsection" id="subsubsec-delphi"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.2.1.1</span><span class="space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-gradscf-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsubsection" id="subsubsec-delphi">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span>
+</h3>
 <figure class="figure figure-like" id="fig-delphi"><div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;"><img src="external/fig11.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.1<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.2.1"><a href="#fig-delphi" title="Copy heading and permalink for Figure 1.2.1">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec-delphi-3">
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.1"><a tabindex="-1" href="#fig-delphi" title="Copy heading and permalink for Figure 1.2.1" aria-label="Copy heading and permalink for Figure 1.2.1">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="subsubsec-delphi-3">
 <div class="para">Let <span class="process-math">\(S_{1}\)</span> and <span class="process-math">\(S_{2}\)</span> be two level surfaces having scalar point functions <span class="process-math">\(\phi\)</span> and <span class="process-math">\(\phi+\,d\phi\)</span> respectively. The <span class="process-math">\(\hat{n}\)</span> be an unit normal vector at point A and <span class="process-math">\(dn\)</span> be the distance between the surfaces <span class="process-math">\(S_{1}\)</span>  and <span class="process-math">\(S_{2}\)</span> along <span class="process-math">\(\hat{n}\text{.}\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="eqn-delphi1">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-10">
+\begin{gather}
 \therefore \,dn = \,dr \cos\theta = \hat{n}\cdot \vec{\,dr} \tag{1.2.1}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">where <span class="process-math">\(\theta\)</span> is the angle between <span class="process-math">\(\vec{AC}\)</span>  and <span class="process-math">\(\vec{AB}\text{,}\)</span> as shown in <a href="sec_first-field.html#fig-delphi" class="xref" data-knowl="./knowl/xref/fig-delphi.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.1">Figure 1.2.1</a>. Due to  a small vector <span class="process-math">\(\vec{dr}\)</span>  point B and C are very close to each other. Hence the rate of change of <span class="process-math">\(\phi\)</span> at point A in the direction of <span class="process-math">\(\hat{n}\)</span>  is  greatest and is equal to <span class="process-math">\(\frac{\partial\phi}{\partial n}\text{,}\)</span> and the total differential,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="eqn-delphi2">
-\begin{equation}
-\,d\phi = \frac{\partial\phi}{\partial n} \,dn  = \frac{\partial\phi}{\partial n} \hat{n}\cdot \vec{\,dr}              \tag{1.2.2}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-19">
+\begin{gather}
+\,d\phi = \frac{\partial\phi}{\partial n} \,dn  = \frac{\partial\phi}{\partial n} \hat{n}\cdot \vec{\,dr}    \tag{1.2.2}
+\end{gather}
 </div>
 <div class="para">But, if <span class="process-math">\(\phi (x,y,z)\)</span> be a function of three independent variables <span class="process-math">\((x,y,z)\)</span> then its total differential <span class="process-math">\(\,d\phi\)</span> is given by</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-23">
 \begin{equation*}
 \,d \phi = \frac{\partial\phi}{\partial x} dx + \frac{\partial\phi}{\partial y} dy 
 + \frac{\partial\phi}{\partial z} dz
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="eqn-delphi3">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-24">
+\begin{gather}
 \therefore \,d \phi = \left(\hat{i}\frac{\partial}{\partial x} + \hat{j}\frac{\partial}{\partial y} 
 + \hat{k}\frac{\partial}{\partial z}\right)\phi \cdot \left(\hat{i}dx+ \hat{j}dy +\hat{k}dz\right) 
 = \vec{ \nabla \phi}\cdot \vec{d r} \tag{1.2.3}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">From equations <a href="sec_first-field.html#eqn-delphi2" class="xref" data-knowl="./knowl/xref/eqn-delphi2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.2">(1.2.2)</a> and <a href="sec_first-field.html#eqn-delphi3" class="xref" data-knowl="./knowl/xref/eqn-delphi3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.3">(1.2.3)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html">
+<div class="para">From equations <a href="sec_first-field.html#subsubsec-delphi-3-19" class="xref" data-knowl="./knowl/xref/eqn-delphi2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.2">(1.2.2)</a> and <a href="sec_first-field.html#subsubsec-delphi-3-24" class="xref" data-knowl="./knowl/xref/eqn-delphi3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.3">(1.2.3)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-27">
 \begin{equation*}
 \vec{ \nabla \phi}\cdot \vec{d r} = \frac{\partial\phi}{\partial n} \hat{n}\cdot \vec{dr}
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="eqn-delphi4">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html ./knowl/xref/eqn-delphi2.html ./knowl/xref/eqn-delphi3.html" id="subsubsec-delphi-3-28">
+\begin{gather}
 \therefore \quad \vec{ \nabla \phi} = \frac{\partial\phi}{\partial n} \hat{n} \tag{1.2.4}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">Hence the gradient of a scalar function <span class="process-math">\(\phi\)</span> is defined as the maximum rate of change of <span class="process-math">\(\phi\)</span> with respect to the space variables and has the direction of that change. If <span class="process-math">\(\vec{dr}\)</span> and <span class="process-math">\(\vec{ \nabla \phi}\)</span>  are in the same direction then <span class="process-math">\(d\phi
 = \mid\vec{ \nabla \phi}\mid\cdot \mid\vec{dr}\mid\)</span> is maximum. If <span class="process-math">\(\vec{dr}\)</span> lies on the surface <span class="process-math">\(S_{1}\text{,}\)</span> then <span class="process-math">\(\,d\phi = \vec{ \nabla \phi}\cdot\vec{dr} = 0\text{,}\)</span> which represents <span class="process-math">\(\vec{dr}\)</span> and <span class="process-math">\(\vec{ \nabla \phi}\)</span>  are perpendicular to each other, i.e., <span class="process-math">\(\vec{dr}\)</span> lies along the direction of tangent on the given surface. Thus <span class="process-math">\(\vec{\nabla \phi}\)</span> is normal to the surface of equation <span class="process-math">\(\phi (x,y,z) = constant\text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-delphi-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-delphi-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Subsubsection 1.2.1.1: Physical Significance of \vec{ \nabla \phi}"><a href="#subsubsec-delphi" title="Copy heading and permalink for Subsubsection 1.2.1.1: Physical Significance of \vec{ \nabla \phi}">🔗</a></div></section><section class="subsubsection" id="subsubsec-dirderv"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.2.1.2</span><span class="space"> </span><span class="title">Directional Derivative</span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.1.1: Physical Significance of \vec{ \nabla \phi}"><a tabindex="-1" href="#subsubsec-delphi" title="Copy heading and permalink for Subsubsection 1.2.1.1: Physical Significance of \vec{ \nabla \phi}" aria-label="Copy heading and permalink for Subsubsection 1.2.1.1: Physical Significance of \vec{ \nabla \phi}">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-dirderv">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Directional Derivative</span>
+</h3>
 <div class="para logical" id="subsubsec-dirderv-2">
 <div class="para">If <span class="process-math">\(\phi (x,y,z)\)</span> be a scalar function at point <span class="process-math">\((x,y,z)\)</span> in space then <span class="process-math">\(\frac{\partial\phi}{\partial x}\)</span> is the rate of change of <span class="process-math">\(\phi\)</span> at <span class="process-math">\((x,yz)\)</span> in the direction of <span class="process-math">\(x\)</span>-axis and is called as the directional derivative of <span class="process-math">\(\phi\)</span> along <span class="process-math">\(x- axis\text{.}\)</span> Similarly, <span class="process-math">\(\frac{\partial\phi}{\partial y}\)</span>  and <span class="process-math">\(\frac{\partial\phi}{\partial z}\)</span> are the directional derivative of <span class="process-math">\(\phi\)</span> along <span class="process-math">\(y\)</span>- and <span class="process-math">\(z\)</span>-axes, respectively. The directional derivative of <span class="process-math">\(\phi\)</span>  at A along AB is defined as <span class="process-math">\(\frac{\partial\phi}{\partial r}\)</span> such that</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html" id="subsubsec-dirderv-2-16">
 \begin{equation*}
 \frac{\partial\phi}{\partial r} = \frac{\partial\phi}{\partial n} \frac{\partial n}{\partial r} 
 = \frac{\partial\phi}{\partial n} cos\theta   =  \frac{\partial\phi}{\partial n} \hat{n} \cdot\hat{a} 
@@ -646,149 +659,158 @@ eBookConfig.enable_chatcodes =  false;
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(\hat{a}\)</span> is the unit vector along \textbf{AB}, as shown in <a href="sec_first-field.html#fig-delphi" class="xref" data-knowl="./knowl/xref/fig-delphi.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.1">Figure 1.2.1</a>. Hence the directional derivative of function <span class="process-math">\(\phi\)</span> along the given direction is the projection of a gradient of that function along this direction, i.e.,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-delphi.html" id="subsubsec-dirderv-2-20">
 \begin{equation*}
 \frac{\partial\phi}{\partial r}  = \text{projection of}\quad \vec{ \nabla \phi}\quad \text{along}\quad \hat{a}.
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-dirderv-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dirderv-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Subsubsection 1.2.1.2: Directional Derivative"><a href="#subsubsec-dirderv" title="Copy heading and permalink for Subsubsection 1.2.1.2: Directional Derivative">🔗</a></div></section><div class="autopermalink" data-description="Subsection 1.2.1: Gradient of a Scalar Function"><a href="#subsec-gradscf" title="Copy heading and permalink for Subsection 1.2.1: Gradient of a Scalar Function">🔗</a></div></section><section class="subsection" id="subsec-div_vecfunc"><h3 class="heading hide-type">
-<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.2.2</span><span class="space"> </span><span class="title">Divergence of  a  Vector  Function</span>
-</h3>
-<section class="introduction" id="subsec-div_vecfunc-2"><div class="para logical" id="subsec-div_vecfunc-2-1">
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.1.2: Directional Derivative"><a tabindex="-1" href="#subsubsec-dirderv" title="Copy heading and permalink for Subsubsection 1.2.1.2: Directional Derivative" aria-label="Copy heading and permalink for Subsubsection 1.2.1.2: Directional Derivative">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.1: Gradient of a Scalar Function"><a tabindex="-1" href="#subsec-gradscf" title="Copy heading and permalink for Subsection 1.2.1: Gradient of a Scalar Function" aria-label="Copy heading and permalink for Subsection 1.2.1: Gradient of a Scalar Function">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-div_vecfunc">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Divergence of  a  Vector  Function</span>
+</h2>
+<section class="introduction" id="subsec-div_vecfunc-2">
+<div class="para logical" id="subsec-div_vecfunc-2-1">
 <div class="para"> If <span class="process-math">\(\vec{F}=F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\)</span> be the vector point function then divergence of a vector  is defined as</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsec-div_vecfunc-2-1-3">
 \begin{equation*}
-\,div \vec{F}  =  \vec{\nabla}\cdot\vec{F} 
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
-= \left(\hat{i}\frac{\partial }{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\cdot \left(F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\right)  
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+\,div \vec{F}  =  \vec{\nabla}\cdot\vec{F}  \\
+= \left(\hat{i}\frac{\partial }{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\cdot \left(F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\right)  \\
 =\left(\frac{\partial F_{1} }{\partial x}+\frac{\partial F_{2}}{\partial y}+\frac{\partial F_{3}}{\partial z}\right).
 \end{equation*}
 </div>
 <div class="para">which is a scalar quantity.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsec-div_vecfunc-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></section><section class="subsubsection" id="subsubsec-signif_diver"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.2.2.1</span><span class="space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-div_vecfunc-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsubsection" id="subsubsec-signif_diver">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span>
+</h3>
 <figure class="figure figure-like" id="fig-div_vect"><div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;"><img src="external/fig13.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.2<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.2.2"><a href="#fig-div_vect" title="Copy heading and permalink for Figure 1.2.2">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec-signif_diver-3">
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.2"><a tabindex="-1" href="#fig-div_vect" title="Copy heading and permalink for Figure 1.2.2" aria-label="Copy heading and permalink for Figure 1.2.2">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="subsubsec-signif_diver-3">
 <div class="para">Let <span class="process-math">\(\vec{v}=v_{1}\hat{i}+v_{2}\hat{j}+v_{3}\hat{k}\)</span> be the velocity of fluid at point P <span class="process-math">\((x,y,z)\text{.}\)</span> If P be the centre of an  elementary parallelopiped considering in the moving fluid and <span class="process-math">\(\,dx, \,dy, \,dz\)</span> are the  edges of such element, then  the  x- component of velocity at point P = <span class="process-math">\(v_{x} (x,y,z)\text{,}\)</span> as shown in figure. The x- component of velocity at the middle of the face ABCD  = <span class="process-math">\(v_{x} (x-\frac{\,dx}{2},y,z)\)</span>
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-3-6">
 \begin{equation*}
 = v_{x} (x,y,z)-\frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx 
 \end{equation*}
 </div>
 <div class="para">[using Taylor’s series, <span class="process-math">\(f(x+\,dx) = f(x)+f'(x)\,dx+ f"(x)/2 (\,dx)^{2} +\cdots \)</span>]</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_diver-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_diver-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="subsubsec-signif_diver-4">
 <div class="para">Similarly, x- component of velocity at the middle of face EFGH</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-1">
 \begin{equation*}
 =v_{x} (x+\frac{\,dx}{2},y,z)	
 = v_{x}(x,y,z) + \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx.
 \end{equation*}
 </div>
 <div class="para">Since the parallelopiped is very small, the value at the middle of face is considered as the average  over that face. The volume of fluid entering per unit time through the face ABCD =velocity <span class="process-math">\(\times\)</span> area of the face</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-3">
 \begin{equation*}
 =\left( v_{x} - \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz 
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-4">
 \begin{equation*}
 [\because  \frac{volume}{time} = \frac{area\cdot length}{time} = velocity\cdot area]
 \end{equation*}
 </div>
 <div class="para">and volume of fluid leaving per unit time through face EFGH</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-5">
 \begin{equation*}
 =\left( v_{x} + \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz. 
 \end{equation*}
 </div>
 <div class="para">Therefore, loss in volume of fluid per unit time along x- axis</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-6">
 \begin{equation*}
-=\left( v_{x} + \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz - \left(v_{x} - \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz 
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+=\left( v_{x} + \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz - \left(v_{x} - \frac{1}{2}\frac{\partial v_{x}}{\partial x} \,dx\right) \,dy \,dz  \\
 = \frac{\partial v_{x}}{\partial x} \,dx \,dy \,dz 
 \end{equation*}
 </div>
 <div class="para">Similarly, losses in volume per unit time along y- and z- axes, respectively are</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-7">
 \begin{equation*}
 \frac{\partial v_{y}}{\partial y}dx dy dz \hspace{5pt}\text{and} \hspace{5pt} \frac{\partial v_{z}}{\partial z}\,dx \,dy \,dz. 
 \end{equation*}
 </div>
 <div class="para">Hence, total loss in volume per unit time = <span class="process-math">\(\frac{\,dV}{\,dt}\)</span>
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-9">
 \begin{equation*}
 = \left(\frac{\partial v_{x}}{\partial x}+\frac{\partial v_{y}}{\partial y}+\frac{\partial v_{z}}{\partial z}\right)\,dx \,dy \,dz 
 \end{equation*}
 </div>
 <div class="para">or,  total loss in volume per unit time per unit volume = <span class="process-math">\(\frac{1}{\,dV}\frac{\,dV}{\,dt}\)</span>
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_diver-4-11">
 \begin{equation*}
-=\left(\frac{\partial v_{x}}{\partial x}+\frac{\partial v_{y}}{\partial y}+\frac{\partial v_{z}}{\partial z}\right)  
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
-=\left(\hat{i}\frac{\partial}{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\cdot \left(v_{x}\hat{i}+v_{y}\hat{j}+v_{z}\hat{k}\right) 
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+=\left(\frac{\partial v_{x}}{\partial x}+\frac{\partial v_{y}}{\partial y}+\frac{\partial v_{z}}{\partial z}\right)  \\
+=\left(\hat{i}\frac{\partial}{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\cdot \left(v_{x}\hat{i}+v_{y}\hat{j}+v_{z}\hat{k}\right)  \\
 = \vec{\nabla}\cdot\vec{v} =  div \vec{v}
 \end{equation*}
 </div>
 <div class="para">The divergence of a vector field at a point gives the rate at which the fluid is diverging from that point per unit volume. If div <span class="process-math">\(\vec{v}\)</span> is positive at a point, then either the fluid is expanding and its density at that point is decreasing with time, or the point is a source of the fluid. If div <span class="process-math">\(\vec{v}\)</span> is negative, then either the fluid is condensing and its density is increasing at that point, or the point is a sink. If the fluid is incompressible, then there is no loss or gain in volume.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_diver-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_diver-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsubsec-signif_diver-5">Hence, div <span class="process-math">\(\vec{v} =0\text{,}\)</span> and <span class="process-math">\(\vec{v}\)</span> is called a solenoidal vector function.<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_diver-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsubsec-signif_diver-5">Hence, div <span class="process-math">\(\vec{v} =0\text{,}\)</span> and <span class="process-math">\(\vec{v}\)</span> is called a solenoidal vector function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_diver-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Subsubsection 1.2.2.1: Physical Significance of \vec{\bigtriangledown}\cdot\vec{F}"><a href="#subsubsec-signif_diver" title="Copy heading and permalink for Subsubsection 1.2.2.1: Physical Significance of \vec{\bigtriangledown}\cdot\vec{F}">🔗</a></div></section><div class="autopermalink" data-description="Subsection 1.2.2: Divergence of  a  Vector  Function"><a href="#subsec-div_vecfunc" title="Copy heading and permalink for Subsection 1.2.2: Divergence of  a  Vector  Function">🔗</a></div></section><section class="subsection" id="subsec-curl_vect"><h3 class="heading hide-type">
-<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">1.2.3</span><span class="space"> </span><span class="title">Curl of a Vector Function</span>
-</h3>
-<section class="introduction" id="subsec-curl_vect-2"><div class="para logical" id="subsec-curl_vect-2-1">
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.2.1: Physical Significance of \vec{\bigtriangledown}\cdot\vec{F}"><a tabindex="-1" href="#subsubsec-signif_diver" title="Copy heading and permalink for Subsubsection 1.2.2.1: Physical Significance of \vec{\bigtriangledown}\cdot\vec{F}" aria-label="Copy heading and permalink for Subsubsection 1.2.2.1: Physical Significance of \vec{\bigtriangledown}\cdot\vec{F}">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.2: Divergence of  a  Vector  Function"><a tabindex="-1" href="#subsec-div_vecfunc" title="Copy heading and permalink for Subsection 1.2.2: Divergence of  a  Vector  Function" aria-label="Copy heading and permalink for Subsection 1.2.2: Divergence of  a  Vector  Function">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-curl_vect">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Curl of a Vector Function</span>
+</h2>
+<section class="introduction" id="subsec-curl_vect-2">
+<div class="para logical" id="subsec-curl_vect-2-1">
 <div class="para"> If <span class="process-math">\(\vec{F}=F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\)</span>  be the vector point function at a point in space then curl of <span class="process-math">\(\vec{F}\)</span> is defined as</div>
 <div class="displaymath process-math" id="subsec-curl_vect-2-1-4">
-\begin{align*}
-\,curl\vec{F} \amp = \vec{\nabla}\times \vec{F}\\
-\amp= \left(\hat{i}\frac{\partial}{\partial x}+ \hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\times \left(F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\right)  \\
-\amp = {\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ \frac{\partial}{\partial x} &amp; \frac{\partial}{\partial y} &amp; \frac{\partial}{\partial z}\\F_{1} &amp; F_{2} &amp; F_{3} \end{vmatrix}}\\
-\amp =\hat{i}\left(\frac{\partial F_{3}}{\partial y}-\frac{\partial F_{2}}{\partial z}\right)+\hat{j}\left(\frac{\partial F_{1}}{\partial z}-\frac{\partial F_{3}}{\partial x}\right)+\hat{k}\left(\frac{\partial F_{2}}{\partial x}-\frac{\partial F_{1}}{\partial y}\right) 
-\end{align*}
+\begin{equation*}
+\,curl\vec{F} = \vec{\nabla}\times \vec{F} \\
+= \left(\hat{i}\frac{\partial}{\partial x}+ \hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\times \left(F_{1}\hat{i}+F_{2}\hat{j}+F_{3}\hat{k}\right)  \\
+= {\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ \frac{\partial}{\partial x} &amp; \frac{\partial}{\partial y} &amp; \frac{\partial}{\partial z}\\F_{1} &amp; F_{2} &amp; F_{3} \end{vmatrix}} \\
+=\hat{i}\left(\frac{\partial F_{3}}{\partial y}-\frac{\partial F_{2}}{\partial z}\right)+\hat{j}\left(\frac{\partial F_{1}}{\partial z}-\frac{\partial F_{3}}{\partial x}\right)+\hat{k}\left(\frac{\partial F_{2}}{\partial x}-\frac{\partial F_{1}}{\partial y}\right) 
+\end{equation*}
 </div>
 <div class="para">which is a vector quantity.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsec-curl_vect-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></section><section class="subsubsection" id="subsubsec-signif_curl"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">1.2.3.1</span><span class="space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span>
-</h4>
-<div class="para" id="subsubsec-signif_curl-2">Consider a small rectangular plane area in a region of a non-lamellar vector field. A field is called a <dfn class="terminology">non-lamellar</dfn> if its line integral around a cloased path is non-zero. When the rectangular area is placed in the position ABCD, i.e. perpendicular  to  the vector field <span class="process-math">\(\vec{v}\)</span> as shown in <a href="sec_first-field.html#fig-fig14a" class="xref" data-knowl="./knowl/xref/fig-fig14a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.3.(a)">Figure 1.2.3.(a)</a>, then the field is normal to  each  side of  the rectangle and  hence the line integral  along  all  sides is zero. In  the position of <span class="process-math">\(A_{o}B_{o}C_{o}D_{o}\text{,}\)</span> rectangle is parallel to the field and the line integrals along <span class="process-math">\(B_{o}C_{o}\)</span> and <span class="process-math">\(D_{o}A_{o}\)</span>  are zero while that along <span class="process-math">\(A_{o}B_{o}\)</span> and <span class="process-math">\(C_{o}D_{o}\)</span> have finite  values. Thus the line integral around the boundary of the rectangle has a finite value. The value of a vector field along the upper and lower edges is assumed to be different in non-lamellar vector fields, the value of the line integral around a closed path depends upon the orientation of the small area considered in the region of the vector field. There is a certain orientation of the plane area for which the line integral of the vector field is maximum. This maximum line integral when computed for unit area is called the curl of the vector field. It is a vector quantity directed along the normal to the exploring area. The normal is determined by the right-hand screw rule. Actually, curl is a measurement of the circulation of vector field around a point. If a component of vector field is tangentail to the contour, then the curl will be positive; if the component is opposite to the tangential direction of the contour, then the curl will be negative; and curl is zero at the center point of contour.<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_curl-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curl_vect-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsubsection" id="subsubsec-signif_curl">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span>
+</h3>
+<div class="para" id="subsubsec-signif_curl-2">Consider a small rectangular plane area in a region of a non-lamellar vector field. A field is called a <dfn class="terminology">non-lamellar</dfn> if its line integral around a cloased path is non-zero. When the rectangular area is placed in the position ABCD, i.e. perpendicular  to  the vector field <span class="process-math">\(\vec{v}\)</span> as shown in <a href="sec_first-field.html#fig-fig14a" class="xref" data-knowl="./knowl/xref/fig-fig14a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.3(a)">Figure 1.2.3(a)</a>, then the field is normal to  each  side of  the rectangle and  hence the line integral  along  all  sides is zero. In  the position of <span class="process-math">\(A_{o}B_{o}C_{o}D_{o}\text{,}\)</span> rectangle is parallel to the field and the line integrals along <span class="process-math">\(B_{o}C_{o}\)</span> and <span class="process-math">\(D_{o}A_{o}\)</span>  are zero while that along <span class="process-math">\(A_{o}B_{o}\)</span> and <span class="process-math">\(C_{o}D_{o}\)</span> have finite  values. Thus the line integral around the boundary of the rectangle has a finite value. The value of a vector field along the upper and lower edges is assumed to be different in non-lamellar vector fields, the value of the line integral around a closed path depends upon the orientation of the small area considered in the region of the vector field. There is a certain orientation of the plane area for which the line integral of the vector field is maximum. This maximum line integral when computed for unit area is called the curl of the vector field. It is a vector quantity directed along the normal to the exploring area. The normal is determined by the right-hand screw rule. Actually, curl is a measurement of the circulation of vector field around a point. If a component of vector field is tangentail to the contour, then the curl will be positive; if the component is opposite to the tangential direction of the contour, then the curl will be negative; and curl is zero at the center point of contour.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_curl-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<figure class="figure figure-like" id="subsubsec-signif_curl-3"><div class="sidebyside"><div class="sbsrow" style="margin-left:10%;margin-right:10%;">
-<div class="sbspanel top" style="width:37.5%;"><figure class="figure figure-like" id="fig-fig14a"><img src="external/fig14a.png" class="contained"><figcaption><span class="codenumber">(a)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.2.3.(a)"><a href="#fig-fig14a" title="Copy heading and permalink for Figure 1.2.3.(a)">🔗</a></div></figcaption></figure></div>
-<div class="sbspanel top" style="width:37.5%;"><figure class="figure figure-like" id="fig-fig14b"><img src="external/fig14b.png" class="contained"><figcaption><span class="codenumber">(b)</span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.2.3.(b)"><a href="#fig-fig14b" title="Copy heading and permalink for Figure 1.2.3.(b)">🔗</a></div></figcaption></figure></div>
-</div></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.3<span class="period">.</span></span><span class="space"> </span><div class="autopermalink" data-description="Figure 1.2.3"><a href="#subsubsec-signif_curl-3" title="Copy heading and permalink for Figure 1.2.3">🔗</a></div></figcaption></figure><div class="para logical" id="subsubsec-signif_curl-4">
-<div class="para">Let <span class="process-math">\(\vec{v}=v_{1}\hat{i}+v_{2}\hat{j}+v_{3}\hat{k}\)</span> be the vector field at point P(x,y,z). If P be the center of a test area as shown in <a href="sec_first-field.html#fig-fig14b" class="xref" data-knowl="./knowl/xref/fig-fig14b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.3.(b)">Figure 1.2.3.(b)</a> and <span class="process-math">\(\,dx\)</span> and <span class="process-math">\(\,dy\)</span> are its sides, then the value of field at the middle of side <span class="process-math">\(ab\)</span>
+<figure class="figure figure-like" id="subsubsec-signif_curl-3">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:10%;margin-right:10%;grid-template-columns:37.5% 37.5%;column-gap:20%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig-fig14a"><div class="image-box"><img src="external/fig14a.png" class="contained"></div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.3(a)"><a tabindex="-1" href="#fig-fig14a" title="Copy heading and permalink for Figure 1.2.3(a)" aria-label="Copy heading and permalink for Figure 1.2.3(a)">🔗</a></div></figcaption>
+</figure>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig-fig14b"><div class="image-box"><img src="external/fig14b.png" class="contained"></div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.3(b)"><a tabindex="-1" href="#fig-fig14b" title="Copy heading and permalink for Figure 1.2.3(b)" aria-label="Copy heading and permalink for Figure 1.2.3(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 1.2.3"><a tabindex="-1" href="#subsubsec-signif_curl-3" title="Copy heading and permalink for Figure 1.2.3" aria-label="Copy heading and permalink for Figure 1.2.3">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="subsubsec-signif_curl-4">
+<div class="para">Let <span class="process-math">\(\vec{v}=v_{1}\hat{i}+v_{2}\hat{j}+v_{3}\hat{k}\)</span> be the vector field at point P(x,y,z). If P be the center of a test area as shown in <a href="sec_first-field.html#fig-fig14b" class="xref" data-knowl="./knowl/xref/fig-fig14b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 1.2.3(b)">Figure 1.2.3(b)</a> and <span class="process-math">\(\,dx\)</span> and <span class="process-math">\(\,dy\)</span> are its sides, then the value of field at the middle of side <span class="process-math">\(ab\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-6">
 \begin{equation*}
 = v_{x}\left(x,y-\frac{\,dy}{2},z\right)
 =v_{x}\left(x,y,z\right)-\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy
@@ -796,76 +818,68 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="para">the value of field at middle of side <span class="process-math">\(cd\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-8">
 \begin{equation*}
 = v_{x}\left(x,y+\frac{\,dy}{2},z\right)=v_{x}\left(x,y,z\right)+\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy 
 \end{equation*}
 </div>
 <div class="para">the value of field at middle of side <span class="process-math">\(bc\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-10">
 \begin{equation*}
 = v_{y}\left(x+\frac{\,dx}{2},y,z\right)=v_{y}\left(x,y,z\right)+\frac{1}{2}\frac{\partial v_{y}}{\partial x}\,dx 
 \end{equation*}
 </div>
 <div class="para">the value of field at the middle of side <span class="process-math">\(da\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-12">
 \begin{equation*}
 = v_{y}\left(x-\frac{\,dx}{2},y,z\right)=v_{y}\left(x,y,z\right)-\frac{1}{2}\frac{\partial v_{y}}{\partial x}\,dx 
 \end{equation*}
 </div>
 <div class="para">Since the test area is so small that the value of field at the middle of side is taken as an average along that side. Therefore, the line integral of field along <span class="process-math">\(ab\)</span> and <span class="process-math">\(cd\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-15">
 \begin{equation*}
-=\vec{v}_{ab}\cdot \vec{dx}+\vec{v}_{cd}\cdot \vec{\,dx} 
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
-\begin{equation*}
-=\left[\left(v_{x}-\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy\right)\right] - \left[\left(v_{x}+\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy\right)\right]\,dx  
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
-\begin{equation*}
+=\vec{v}_{ab}\cdot \vec{dx}+\vec{v}_{cd}\cdot \vec{\,dx}  \\
+=\left[\left(v_{x}-\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy\right)\right] - \left[\left(v_{x}+\frac{1}{2}\frac{\partial v_{x}}{\partial y}\,dy\right)\right]\,dx   \\
 = -\frac{\partial v_{x}}{\partial y}\,dx\,dy
 \end{equation*}
 </div>
 <div class="para">Similarly, the line integral along <span class="process-math">\(bc\)</span> and  <span class="process-math">\(da\text{.}\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-18">
 \begin{equation*}
 =\frac{\partial v_{y}}{\partial x}\,dx\,dy.
 \end{equation*}
 </div>
 <div class="para">Therefore, the line integral around the rectangle <span class="process-math">\(abcd\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig14b.html" id="subsubsec-signif_curl-4-20">
 \begin{equation*}
 = \left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right)\,dx\,dy = \left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right)\,ds\hat{k}
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(\,ds\)</span> is area of a rectangle and <span class="process-math">\(\hat{k}\)</span> gives its direction.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_curl-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_curl-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="subsubsec-signif_curl-5">
 <div class="para">Therefore, line integral per unit area</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_curl-5-1">
 \begin{equation*}
 =\left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right)\hat{k}.
 \end{equation*}
 </div>
 <div class="para">When the rectangle is placed in zx plane and yz plane then the line integral per unit area obtained will be <span class="process-math">\(\left(\frac{\partial v_{x}}{\partial z} - \frac{\partial v_{z}}{\partial x}\right)\hat{j},  \quad 
 \text{and}\quad \left(\frac{\partial v_{z}}{\partial y} - \frac{\partial v_{y}}{\partial z}\right)\hat{i},  \quad \text{ respectively.}\)</span> Thus, the line integral per unit area through the closed surface</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_curl-5-3">
 \begin{equation*}
 \left(\frac{\partial v_{z}}{\partial y} - \frac{\partial v_{y}}{\partial z}\right)\hat{i} 
 +\left(\frac{\partial v_{x}}{\partial z} - \frac{\partial v_{z}}{\partial x}\right)\hat{j} 
 +\left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right)\hat{k}
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-signif_curl-5-4">
 \begin{equation*}
 =  {\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 
 \frac{\partial}{\partial x} &amp; \frac{\partial}{\partial y} &amp; \frac{\partial}{\partial z} \\ 
@@ -873,15 +887,19 @@ v_{x} &amp; v_{y} &amp; v_{z} \end{vmatrix}}= \,curl\vec{v}.
 \end{equation*}
 </div>
 <div class="para">If <span class="process-math">\(\vec{\nabla}\times \vec{v}=0\)</span>	then vector <span class="process-math">\(\vec{v}\)</span> is called an <em class="emphasis">irrotational vector</em>.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-signif_curl-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-signif_curl-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Subsubsection 1.2.3.1: Physical Significance of \vec{\nabla}\times \vec{F}"><a href="#subsubsec-signif_curl" title="Copy heading and permalink for Subsubsection 1.2.3.1: Physical Significance of \vec{\nabla}\times \vec{F}">🔗</a></div></section><div class="autopermalink" data-description="Subsection 1.2.3: Curl of a Vector Function"><a href="#subsec-curl_vect" title="Copy heading and permalink for Subsection 1.2.3: Curl of a Vector Function">🔗</a></div></section><div class="autopermalink" data-description="Section 1.2: Field"><a href="#sec_first-field" title="Copy heading and permalink for Section 1.2: Field">🔗</a></div></section></div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.3.1: Physical Significance of \vec{\nabla}\times \vec{F}"><a tabindex="-1" href="#subsubsec-signif_curl" title="Copy heading and permalink for Subsubsection 1.2.3.1: Physical Significance of \vec{\nabla}\times \vec{F}" aria-label="Copy heading and permalink for Subsubsection 1.2.3.1: Physical Significance of \vec{\nabla}\times \vec{F}">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.3: Curl of a Vector Function"><a tabindex="-1" href="#subsec-curl_vect" title="Copy heading and permalink for Subsection 1.2.3: Curl of a Vector Function" aria-label="Copy heading and permalink for Subsection 1.2.3: Curl of a Vector Function">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.2: Field"><a tabindex="-1" href="#sec_first-field" title="Copy heading and permalink for Section 1.2: Field" aria-label="Copy heading and permalink for Section 1.2: Field">🔗</a></div>
+</section>
+</div>
 <div id="ptx-content-footer" class="ptx-content-footer">
 <a class="previous-button button" href="sec_first-intro.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_first-examplesA.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">
-<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
 </div>
 </body>
 </html>
