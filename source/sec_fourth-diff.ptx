@@ -5,31 +5,36 @@
   <introduction>
    <p>
     Let the differential equation
-    <men xml:id="eqn-diffsol1">
-      \frac{\,dy}{\,dx}=\frac{1}{x}
-    </men>
+    <md number="yes">
+   <mrow xml:id="eqn-diffsol1">   \frac{\,dy}{\,dx}=\frac{1}{x}
+    </mrow> 
+    </md>
     Integrating both sides of eqn. <xref ref="eqn-diffsol1"/>, we get -
-    <men xml:id="eqn-diffsol2">
-      y=\int\frac{1}{x}\,dx = \log x+C
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-diffsol2"> y=\int\frac{1}{x}\,dx = \log x+C 
+       </mrow> 
+    </md>
     The eqn. <xref ref="eqn-diffsol2"/> is called the general solution of differential eqn. 
     <xref ref="eqn-diffsol1"/> and <m>C</m> is an arbitrary constant. 
     Consider the another differential equation 
-    <men xml:id="eqn-diffsol3">
-      \frac{\,d^{2}y}{\,dx^{2}}=x
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-diffsol3">  \frac{\,d^{2}y}{\,dx^{2}}=x 
+      </mrow>
+    </md>
     Integrating both sides, we get -
-    <me>
+    <md>
        \int\,d\left(\frac{\,dy}{\,dx}\right)=\int x\,dx
-    </me>
+    </md>
     or,
-    <men xml:id="eqn-diffsol4">
-    \frac{\,dy}{\,dx}=\frac{x^{2}}{2}+C  
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-diffsol4">\frac{\,dy}{\,dx}=\frac{x^{2}}{2}+C  
+      </mrow>
+    </md>
     Integrating again, we get -
-    <men xml:id="eqn-diffsol5">
-      y=\frac{x^{3}}{6}+Cx+D
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-diffsol5">  y=\frac{x^{3}}{6}+Cx+D
+      </mrow>
+    </md>
     The eqn. <xref ref="eqn-diffsol5"/> is the general solution of differential eqn. <xref ref="eqn-diffsol3"/> 
     and C and D are two arbitrary constants. Hence it is clear from eqns. <xref ref="eqn-diffsol2"/> and 
     <xref ref="eqn-diffsol5"/> that if the order of differential equation is one the solution contains only 
@@ -48,130 +53,138 @@
   <p>
     The first order linear differential equation is obtained by putting <m>n = 1</m> in the standard form 
     of linear equation <xref ref="eqn-diffeq1"/>, i.e., 
-    <me>
+    <md>
        f_{o}(x)\frac{\,dy}{\,dx}+ f_{o}(x)y =F(x)
-    </me>
+    </md>
     or,
-    <men xml:id="eqn-diffsol6">
-      \frac{\,dy}{\,dx}+P(x)y = Q(x)
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-diffsol6">  \frac{\,dy}{\,dx}+P(x)y = Q(x)
+       </mrow>
+    </md>
     where <m>P(x)</m> and <m>Q(x)</m> are functions of <m>x</m> or constants. 
     To find its solution, first consider the homogeneous equation by setting <m>Q(x) = 0</m>.
-    <me>
+    <md>
       \frac{\,dy}{\,dx}+P(x)y = 0 
-    </me>
-    <me>
+    </md>
+    <md>
        \frac{1}{y}\frac{\,dy}{\,dx} =-P(x)y
-    </me>
+    </md>
     integrating, we get - 
-    <me>
+    <md>
       \log y =-\int P(x)\,dx +C
-    </me>
+    </md>
     where <m>C</m> is an arbitrary constant of integration.
-    <me>
+    <md>
        y=exp\left[-\int P(x)\,dx +C\right] = exp\left[-\int P(x)\,dx\right]e^{C}
-    </me>
+    </md>
     or,
-    <me>
+    <md>
        y=A exp\left[-\int P\,dx\right]
-    </me>
+    </md>
     where <m>A=e^{C}</m>.
    
-    <me>
+    <md>
       \text{or,} \quad ye^{\int P\,dx}=A
-    </me>
+    </md>
     Let,
-    <me>
+    <md>
       I = \int P(x)\,dx \quad \text{so that}\quad \frac{\,dI}{\,dx} =P(x)
-    </me>
-    <men xml:id="eqn-diffsol7">
-      \therefore \quad ye^{I}=A
-    </men>
+    </md>
+    <md number="yes">
+     <mrow xml:id="eqn-diffsol7">  \therefore \quad ye^{I}=A
+       </mrow>
+    </md>
     Differentiate eqn. <xref ref="eqn-diffsol7"/>w.r.t. 'x', we get -
-    <me>
+    <md>
       \frac{\,d}{\,dx}\left(ye^{I}\right)=0 
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \frac{\,dy}{\,dx}e^{I}+ye^{I}\frac{\,dI}{\,dx}=0
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \frac{dy}{dx}e^{I}+ye^{I}P=0
-    </me>
+    </md>
     or,
-    <men xml:id="eqn-diffsol8">
-      e^{I}\left(\frac{dy}{dx}+yP\right)=0
-    </men>
+    <md number="yes">
+      <mrow xml:id="eqn-diffsol8"> e^{I}\left(\frac{dy}{dx}+yP\right)=0
+         </mrow>
+    </md>
     Now multiplying eqn. <xref ref="eqn-diffsol6"/> by <m>e^{I} </m>, we get -
-    <men xml:id="eqn-diffsol9">
-     \left(\frac{\,dy}{\,dx}+Py\right)e^{I}=Qe^{I} 
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-diffsol9"> \left(\frac{\,dy}{\,dx}+Py\right)e^{I}=Qe^{I} 
+      </mrow> 
+    </md>
     which by using eqn. <xref ref="eqn-diffsol9"/>, becomes
-    <men xml:id="eqn-diffsol10">
-      \frac{\,d}{\,dx}\left(ye^{I}\right)=Qe^{I}
-    </men>
+    <md number="yes">
+      <mrow xml:id="eqn-diffsol10"> \frac{\,d}{\,dx}\left(ye^{I}\right)=Qe^{I} 
+       </mrow>
+    </md>
     Integrating, we get - 
-    <me>
+    <md>
       ye^{I}=\int Qe^{I}\,dx+C_{1}
-    </me>
+    </md>
       where <m>C_{1}</m> is an arbitrary constant.
-      <men xml:id="eqn-diffsol11">
-         \text{or,} \quad ye^{\int P\,dx}=\int\left(Qe^{\int P\,dx}\right)\,dx+C_{1}
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-diffsol11">  \text{or,} \quad ye^{\int P\,dx}=\int\left(Qe^{\int P\,dx}\right)\,dx+C_{1} 
+         </mrow>
+      </md>
      This is  the required solution and the factor <m>e^{\int P\,dx}</m> is known as 
      <term>integration factor (I.F.)</term>. Therefore the solution of first order linear 
      differential equation can be easily found by the formula  
-     <me>
+     <md>
        y[I.F.] = \int Q[I.F.]\,dx + \quad\text{constant}.
-     </me>
+     </md>
      Equation <xref ref="eqn-diffsol11"/> may be written as
-     <men xml:id="eqn-diffsol12">
-      y=C_{1}e^{-\int P\,dx}+e^{-\int P\,dx}\int\left(Qe^{\int P\,dx}\right)\,dx
-     </men>
+     <md number="yes">
+     <mrow xml:id="eqn-diffsol12">  y=C_{1}e^{-\int P\,dx}+e^{-\int P\,dx}\int\left(Qe^{\int P\,dx}\right)\,dx 
+      </mrow>
+     </md>
      i.e. the general solution of differential equation <xref ref="eqn-diffsol6"/> consists of two parts.
-     <men xml:id="eqn-diffsol13">
-      y=cu+v  \quad  \text{(say)}
-     </men>
+     <md number="yes">
+     <mrow xml:id="eqn-diffsol13">  y=cu+v  \quad  \text{(say)}
+       </mrow>
+     </md>
      where <m>u= e^{-\int P\,dx }</m>  and  <m>v=e^{-\int P\,dx}\int\left(Qe^{\int P\,dx}\right)\,dx</m> 
      also <m>C_{1}=c </m>.
     </p>
     <p>
       Now differentiating <m>u= e^{-\int P\,dx }</m> with respect to 'x', we have
-      <me>
+      <md>
         \frac{\,du}{\,dx} =-P e^{-\int P\,dx}=-Pu
-      </me>
+      </md>
       or,
-      <me>
+      <md>
         \frac{\,du}{\,dx} +Pu =0 
-      </me>
+      </md>
       or,
-      <me>
+      <md>
         \frac{\,d(cu)}{\,dx} +P(cu) =0
-      </me>
+      </md>
       which shows that <m>y=cu</m> is the solution of <m>\frac{\,du}{\,dx} +Pu =0</m>, again, differentiating 
-      <me>
+      <md>
          v=e^{-\int P\,dx}\int\left(Qe^{\int P\,dx}\right)\,dx
-      </me>
+      </md>
       w.r.t. 'x', we have -
-      <me>
+      <md>
          \frac{\,dv}{\,dx}=-Pe^{-\int P\,dx}\left(Qe^{\int P\,dx}\right)\,dx + e^{-\int P\,dx}Qe^{\int P\,dx}
-      </me>
+      </md>
       or,
-      <me>
+      <md>
          \frac{\,dv}{\,dx} =-Pv+Q 
-      </me>
-      <me>
+      </md>
+      <md>
        \text{or,}\quad  \frac{\,dv}{\,dx} +Pv=Q 
-      </me>
+      </md>
       which shows that <m>y=v</m> is the solution of <m>\frac{\,dy}{\,dx} +Py=Q</m>.
        Hence, the first part of the solution of differential equation is the solution of its 
        homogeneous equation and <m>cu </m> is known as <term>Complementry Function</term>. 
        Second part is free from any arbitrary constant and <m>v</m> is known as <term>Particular Integral</term>. 
        <m>\therefore</m> <term>Complete Solution = Complementry Function + Particular Integral</term>. That is,
-       <me>
+       <md>
          y   =    C.F.   +    P.I.
-       </me>
+       </md>
       </p>
  </subsection>
 
@@ -181,13 +194,13 @@
      <p>
     Putting <m>n = 2</m> in the standard form of linear differential equation <xref ref="eqn-diffeq1"/>
     gives the second order linear differential equation.
-    <me>
+    <md>
       f_{o}(x)\frac{\,d^{2}y}{\,dx^{2}}+f_{1}(x)\frac{\,dy}{\,dx}+Qy=R
-    </me>
+    </md>
     or,
-    <me>
+    <md>
        \frac{\,d^{2}y}{\,dx^{2}}+P\frac{\,dy}{\,dx}+Qy=R
-    </me>
+    </md>
     where <m>P {,} Q</m>, and <m>R</m> are functions of <m>x</m> or constants.
     </p>
     <p>
@@ -203,80 +216,76 @@
         <title>Linear Equations with Constant Coefficients</title>
         <p>
           The general form of linear differential equation of second order is 
-        <men xml:id="eqn-diffsol14">
-          	\frac{\,d^{2}y}{\,dx^{2}}+P\frac{\,dy}{\,dx}+Qy=R	
-        </men>
+        <md number="yes">
+          <mrow xml:id="eqn-diffsol14"> \frac{\,d^{2}y}{\,dx^{2}}+P\frac{\,dy}{\,dx}+Qy=R	
+             </mrow>	
+        </md>
         where <m>P</m> and <m>Q</m> are constants and <m>R</m> is a function of <m>x</m> or constant. 
         In the operator form,
-        <me>
+        <md>
           (D^{2}+PD+Q)y = R [f(D)]y=R 
-        </me>
+        </md>
         where,
-        <me>
+        <md>
           \frac{\,d}{\,dx}\equiv D.
-        </me>
+        </md>
           </p>
-     
-
-            <ol marker="a.">
+     <p>
+         <ol marker="a.">
             <li> 
               <p>
                Let <m>y=Ce^{mx}</m> be the trial solution of <m>C. F.</m> of eqn. <xref ref="eqn-diffsol14"/> 
               with m being root of the equation, then it satisfies the equation.
-              <me>
+              <md>
                 \therefore \quad \frac{\,dy}{\,dx}= mCe^{mx} = my
-              </me>
+              </md>
               or,
-              <me>
+              <md>
                 \frac{\,d^{2}y}{\,dx^{2}}=m^{2}Ce^{mx} =m^{2}y
-              </me>
+              </md>
               from eqn. <xref ref="eqn-diffsol14"/>,
-              <me>
+              <md>
                 m^{2}y+Pmy+Qy=0  \quad [\because  R=0]
-              </me>
+              </md>
               or,
-              <me>
+              <md>
                 (m^{2}+Pm+Q)y =0.
-              </me>
-              <me>
+              </md>
+              <md>
                \text{Since}, y=\frac{R}{f(D)}
-              </me>
+              </md>
               or,
-              <me>
-                 \frac{R}{f(m)}\neq 0
-              </me>
-              or,
-              <me>
-                \therefore \quad m^{2}+Pm+Q=0.
-              </me>
+              <md>
+                 \frac{R}{f(m)}\neq 0 \\
+                  \therefore \quad m^{2}+Pm+Q=0.
+              </md>
               It is called an <term>Auxiliary Equation (A.E.)</term>. Which is quadratic in m (or D), 
               roots of which can be appeared by three ways. Viz. real and unequal, real and equal, 
               or a complex pair. Also it should be noted that if <m>y_{1}</m> and <m>y_{2}</m> are two 
               linearly independent solution of the corresponding homogenous equation then 
               <m>y=C_{1}y_{1}+C_{2}y_{2}</m>. The condition for <m>y_{1}</m> and <m>y_{2}</m> to be linearly 
               independent is 	
-              <me>
+              <md>
                 \begin{vmatrix} 
                 y_{1} &amp; y_{2}\\ 
                 y'_{1} &amp; y'_{2} 
                 \end{vmatrix} \neq 0
-              </me>
+              </md>
                This determinant is called <term>Wornskian</term> of <m>y_{1}</m> and <m> y_{2}</m>.
               </p>
-              
-               <p>
+                  <p>
                  <alert>Case I. Roots are real and unequal:</alert> 
                If <m> m_{1}</m> and <m>m_{2}</m> are the roots of an A.E. then a C.F. is given by
-               <me>
+               <md>
                 y=C_{1}e^{m_{1}x}+C_{2}e^{m_{2}x} = C_{1} y_{1}+C_{2} y_{2}.
-               </me>
+               </md>
                The wronskian for <m>y_{1}</m> and <m>y_{2}</m> is 
-               <me>
+               <md>
                 \begin{vmatrix} 
                 C_{1}e^{m_{1}x} &amp; C_{2}e^{m_{2}x}\\ 
                 m_{1}C_{1}e^{m_{1}x} &amp; m_{2}C_{2}e^{m_{2}x} 
                 \end{vmatrix} 
-               </me>
+               </md>
                 since <m>m_{1}  \neq m_{2}</m>.  The wronskian <m>\neq 0</m>.  Hence <m>y_{1}</m> and 
                 <m>y_{2}</m> are linearly independent.
                </p>
@@ -290,63 +299,54 @@
               the solution must contain two constants in order to satisfy the given equation. 
               Hence we have to seek its solution by another way. Let's write equation 
               <xref ref="eqn-diffsol14"/> in the form
-            <me>
+            <md>
               (D-m)(D-m)y=0
-            </me>
+            </md>
             put 
-            <me>
+            <md>
              (D-m)y=z 
-            </me>
+            </md>
             then,
-            <me>
+            <md>
              (D-m)z=0
-            </me>
+            </md>
             or,
-            <me>
+            <md>
               Dz-mz=0
-            </me>
+            </md>
             or,
-            <me>
+            <md>
                \frac{\,dz}{\,dx}-mz=0 \quad\Rightarrow z=Ae^{mx}
-            </me>
+            </md>
             Thus,
-            <me>
+            <md>
                (D-m)y=Ae^{mx}
-            </me>
+            </md>
             or,
-            <me>
+            <md>
                \frac{\,dy}{\,dx}-my=Ae^{mx}.
-            </me>
+            </md>
             which is an inhomogenous first order linear differential equation. whose integrating factor is given by 
-            <me>
+            <md>
               I.F. = e^{\int P\,dx}=e^{-mx}
-            </me>
+            </md>
             Hence, the solution of this differential equation is given by equation <xref ref="eqn-diffsol11"/>
-            <me>
-              ye^{-mx} = \int Ae^{mx}\cdot e^{-mx}\,dx+B = \int A\,dx+B=Ax+B 
-            </me>
-            <me>
-              \therefore  \quad y=(Ax+B)e^{mx}.
-            </me>
+            <md>
+              ye^{-mx} = \int Ae^{mx}\cdot e^{-mx}\,dx+B = \int A\,dx+B=Ax+B  \\
+                \therefore  \quad y=(Ax+B)e^{mx}.
+            </md>
              </p>
              <p>
               <term>Case III. Roots are imaginary pair.</term> 
               If the roots are <m>\alpha \pm i\beta,</m> then the solution will be
-              <me>
-                 y=C_{1}e^{(\alpha + i\beta)x}+C_{2}e^{(\alpha - i\beta)x} = e^{\alpha x}\left[C_{1}e^{i\beta x}+C_{2}e^{-i\beta x}\right]
-              </me>
-              <me>
-                = e^{\alpha x}\left[C_{1}(\cos\beta x+i\sin\beta x)+C_{2}(\cos\beta x-i\sin\beta x)\right]
-              </me>
-              <me>
-                  =e^{\alpha x}\left[(C_{1}+C_{2})\cos\beta x+i(C_{1}-C_{2})\sin\beta x)\right]
-              </me>
-              <me>
-                  =e^{\alpha x}\left[A\cos\beta x+iB\sin\beta x)\right]
-              </me>
-              <me>
-                 =Ce^{\alpha x}\sin(\beta x+\gamma).
-              </me>
+              <md>
+                 y=C_{1}e^{(\alpha + i\beta)x}+C_{2}e^{(\alpha - i\beta)x} = e^{\alpha x}\left[C_{1}e^{i\beta x}+C_{2}e^{-i\beta x}\right] \\
+                  = e^{\alpha x}\left[C_{1}(\cos\beta x+i\sin\beta x)+C_{2}(\cos\beta x-i\sin\beta x)\right] \\
+                    =e^{\alpha x}\left[(C_{1}+C_{2})\cos\beta x+i(C_{1}-C_{2})\sin\beta x)\right] \\
+                      =e^{\alpha x}\left[A\cos\beta x+iB\sin\beta x)\right] \\
+                       =Ce^{\alpha x}\sin(\beta x+\gamma).
+              </md>
+          
               where C and <m> \gamma</m> are arbitrary constants.
              </p>
             </li>
@@ -357,81 +357,88 @@
               </p>
               </li>
           </ol>
+           </p>   
            </subsubsection>  
 
 
 <subsubsection xml:id="subsubsec-PI-funct">
   <title>General Method of Finding the Particular Integral of Any Function <m>\phi(x)</m></title>
   <p>
-    <me>
+    <md>
       P.I.=\frac{1}{D-a}\phi(x) =v
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \phi(x) = (D-a)v
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \phi(x) = Dv-av
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \frac{\,dv}{\,dx}-av = \phi(x)
-    </me>
+    </md>
     which is a first order linear differential equation. Its solution is  
-    <me>
+    <md>
       ve^{-\int a\,dx}=\int e^{-\int a\,dx}\phi(x)\,dx =\int e^{-ax}\phi(x) \,dx
-    </me>
-    <men xml:id="eqn-pisol1">
-      \therefore \quad v=e^{ax}\int e^{-ax}\phi(x)\,dx=P.I.
-    </men>
+    </md>
+    <md number="yes">
+     <mrow xml:id="eqn-pisol1">  \therefore \quad v=e^{ax}\int e^{-ax}\phi(x)\,dx=P.I.
+       </mrow>
+    </md>
     Particular Integral can also be obtained by inspection method which will be discussed 
     in examples given below. However, there may be developed a general method for solving 
     the differential equation directly, called the successive integration method. 
     Let the equation in the form 
-    <men xml:id="eqn-pisol2">
-      (D^{2}+PD+Q)y=f(x)
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-pisol2">  (D^{2}+PD+Q)y=f(x)
+      </mrow> 
+    </md>
     If <m>m_{1}=a</m> and <m>m_{2}=b</m> are the roots of A.E., then eqn. <xref ref="eqn-diffsol14"/> 
     can be written as 
-    <men xml:id="eqn-pisol3">
-      (D-a)(D-b)y=f(x)
-    </men>
+    <md number="yes">
+      <mrow xml:id="eqn-pisol3"> (D-a)(D-b)y=f(x)
+         </mrow>
+    </md>
     put,
-    <me>
+    <md>
        (D-b)y=v
-    </me>
+    </md>
     so that 
-    <me>
+    <md>
       (D-a)v=f(x)
-    </me>
+    </md>
     or,
-    <me>
+    <md>
        \frac{\,dv}{\,dx}-av=f(x)
-    </me>
+    </md>
     Its solution is 
-    <me>
+    <md>
       v\cdot e^{-\int a\,dx}=\int f(x)e^{-\int a\,dx}\,dx+C_{1}
-    </me>
-    <men xml:id="eqn-pisol4">
-      \therefore \quad v= e^{ax}\int f(x) e^{-ax}\,dx+C_{1} e^{ax}
-    </men>
+    </md>
+    <md number="yes">
+    <mrow xml:id="eqn-pisol4">  \therefore \quad v= e^{ax}\int f(x) e^{-ax}\,dx+C_{1} e^{ax}
+        </mrow>
+    </md>
     from eqn. <xref ref="eqn-pisol3"/>, we have
-    <me>
+    <md>
        (D-b)y=e^{ax}\int f(x)e^{-ax}\,dx+C_{1}e^{ax}
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \frac{\,dy}{\,dx}-by=\bar{Q}(x)
-    </me>
+    </md>
     or,
-    <men xml:id="eqn-pisol5">
-       \therefore  \quad y=e^{bx}\int\bar{Q}(x)e^{-bx}\,dx+C_{2}e^{bx}
-    </men>
+    <md number="yes">
+      <mrow xml:id="eqn-pisol5"> \therefore  \quad y=e^{bx}\int\bar{Q}(x)e^{-bx}\,dx+C_{2}e^{bx}
+         </mrow>
+    </md>
     where,
-    <men xml:id="eqn-pisol6">
-      \bar{Q}(x)=e^{ax}\int f(x) e^{-ax}\,dx+C_{1}e^{ax}
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-pisol6">  \bar{Q}(x)=e^{ax}\int f(x) e^{-ax}\,dx+C_{1}e^{ax}
+     </mrow>
+    </md>
     </p>
 </subsubsection>
 
@@ -439,13 +446,13 @@
   <title>Linear Equations with Variable Coefficients</title>
   <p>
     The linear equation of the form
-    <me>
+    <md>
       f_{o}(x)\frac{\,d^{2}y}{\,dx^{2}}+f_{1}(x)\frac{\,dy}{\,dx}+f_{2}(x)y=F(x)
-    </me>
+    </md>
     or,
-    <me>
+    <md>
       \frac{\,d^{2}y}{\,dx^{2}}+P\frac{\,dy}{\,dx}+Qy=X
-    </me>
+    </md>
     is called a linear differential equation with variable coefficient if <m>P {,} Q</m> and <m>X</m> 
     are function of <m>x</m> only.
     </p>
@@ -456,100 +463,113 @@
     complementary function is known.
     </p>
     <p>Let the equation is
-    <men xml:id="eqn-varcoef1">
-      \frac{\,d^{2}y}{\,dx^{2}}+P(x)\frac{\,dy}{\,dx}+Q(x)y=X(x) 
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-varcoef1"> \frac{\,d^{2}y}{\,dx^{2}}+P(x)\frac{\,dy}{\,dx}+Q(x)y=X(x) 
+       </mrow> 
+    </md>
     The C.F. of which is given as
-   <men xml:id="eqn-varcoef2">
-    y=v_{1}y_{1}+v_{2}y_{2}
-   </men>
+   <md number="yes">
+  <mrow xml:id="eqn-varcoef2">   y=v_{1}y_{1}+v_{2}y_{2}
+    \ </mrow>
+   </md>
    where <m>y_{1}</m> and <m>y_{2}</m> are two linearly independent solution of the 
    correspnding homogenous eqn. i.e.,	
-    <men xml:id="eqn-varcoef3">
-      y''_{1}+Py'_{1}+Qy_{1} =0
-    </men>
-    <men xml:id="eqn-varcoef4">
-      y''_{2}+Py'_{2}+Qy_{2} =0
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-varcoef3">  y''_{1}+Py'_{1}+Qy_{1} =0 
+      </mrow>
+    </md>
+    <md number="yes">
+    <mrow xml:id="eqn-varcoef4">  y''_{2}+Py'_{2}+Qy_{2} =0
+       </mrow> 
+    </md>
     clearly equation <xref ref="eqn-varcoef2"/> will not satisfy the given equation 
     <xref ref="eqn-varcoef1"/>. As <m>X(x) \neq 0 </m>, so we should consider the 
     constants <m>v_{1}</m> and <m>v_{2}</m> as unknown parameters which are the functions of <m>x</m>, then  
-    <men xml:id="eqn-varcoef5">
-      y=v_{1}y_{1}+v_{2}y_{2}	 
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-varcoef5">  y=v_{1}y_{1}+v_{2}y_{2}	 
+       </mrow>
+    </md>
     be a complete solution of the given equation <xref ref="eqn-varcoef1"/>. Hence equation 
     <xref ref="eqn-varcoef5"/> must satisfy the equation <xref ref="eqn-varcoef1"/>.
       Now,
-      <men xml:id="eqn-varcoef6">
-         y' = v'_{1}y_{1}+v_{1}y'_{1}+v'_{2}y_{2}+v_{2}y'_{2}
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-varcoef6">  y' = v'_{1}y_{1}+v_{1}y'_{1}+v'_{2}y_{2}+v_{2}y'_{2}
+          </mrow>
+      </md>
       If we set,
-      <men xml:id="eqn-varcoef7">
-         v'_{1}y_{1}+v'_{2}y_{2} =0
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-varcoef7">  v'_{1}y_{1}+v'_{2}y_{2} =0
+           </mrow>
+      </md>
       by assuming <m> v_{1}</m> and <m>v_{2} </m> to be the arbitrary constants for complementary 
       part of the equation. Then,
-      <men xml:id="eqn-varcoef8">
-         y' = v_{1}y'_{1}+v_{2}y'_{2}
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-varcoef8">  y' = v_{1}y'_{1}+v_{2}y'_{2}
+           </mrow>
+      </md>
       and 
-      <men xml:id="eqn-varcoef9">
-         y''= v'_{1}y'_{1}+v_{1}y''_{1}+v'_{2}y'_{2}+v_{2}y''_{2}
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-varcoef9"> y''= v'_{1}y'_{1}+v_{1}y''_{1}+v'_{2}y'_{2}+v_{2}y''_{2}
+            </mrow> 
+      </md>
       Therefore, from given eqn. <xref ref="eqn-varcoef1"/>, we have -
-      <me>
+      <md>
         v'_{1}y'_{1}+v_{1}y''_{1}+v'_{2}y'_{2}+v_{2}y''_{2}+P(v_{1}y'_{1}+v_{2}y'_{2})+Q(v_{1}y_{1}+v_{2}y_{2})=X
-      </me>
+      </md>
       or, 
-      <me>
+      <md>
          v_{1}(y''_{1}+Py'_{1}+Qy_{1})+v_{2}(y''_{2}+Py'_{2}+Qy_{2})+(v'_{1}y'_{1}+v'_{2}y'_{2})=X
-      </me>
+      </md>
       from eqns. <xref ref="eqn-varcoef3"/> and <xref ref="eqn-varcoef4"/>, 
       we have the first two terms equal to zero.
-      <men xml:id="eqn-varcoef10">
-        \therefore \quad v'_{1}y'_{1}+v'_{2}y'_{2}=X
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-varcoef10"> \therefore \quad v'_{1}y'_{1}+v'_{2}y'_{2}=X 
+        </mrow> 
+      </md>
       Solving eqns. <xref ref="eqn-varcoef7"/> and <xref ref="eqn-varcoef10"/>, we get -
-      <me>
+      <md>
         \left.\begin{aligned}
         v'_{1}y'_{1}+v'_{2}y'_{2}=X \\
         v'_{1}y_{1}+v'_{2}y_{2}=0 
-        \end{aligned}\right\}
-      </me>
+        \end{aligned}\right\]
+      </md>
       multiplying top equation by <m>y_{2}</m> and bottom equation by <m>y'_{2}</m> we get-
-      <me>
+      <md>
         v'_{1}(y'_{1}y_{2}-y_{1}y'_{2} = Xy_{2}
-      </me>
-      <me>
+      </md>
+      <md>
         \therefore \quad v'_{1} = \frac{-Xy_{2}}{y_{1}y'_{2}-y'_{1}y_{2}}
-      </me>
+      </md>
       and 
-      <me>
+      <md>
         v'_{2} = \frac{Xy_{1}}{y_{1}y'_{2}-y'_{1}y_{2}}
-      </me>
-      <men xml:id="eqn-varcoef11">
-        \therefore v'_{1} = \frac{-Xy_{2}}{|W|} \quad \text{and}  \quad v'_{2} = \frac{Xy_{1}}{|W|}
-      </men>
+      </md>
+      <md number="yes">
+        <mrow xml:id="eqn-varcoef11"> \therefore v'_{1} = \frac{-Xy_{2}}{|W|} \quad \text{and}  \quad v'_{2} = \frac{Xy_{1}}{|W|}
+          </mrow>
+      </md>
       where 
-      <me>
+      <md>
         |W| = y_{1}y'_{2}-y'_{1}y_{2} =\begin{vmatrix}
         y_{1} &amp; y_{1}\\
         y'_{1} &amp; y'_{2}
         \end{vmatrix}
-      </me>
+      </md>
       is known as the Wronskian for solutions <m>y_{1}</m> and <m>y_{2}</m>. 
       Which does not equal to zero if <m>y_{1}</m> and <m>y_{2}</m> are two 
       linearly independent solution of eqn. <xref ref="eqn-varcoef1"/>.
     </p>
     <p>
        Integrating eqn. <xref ref="eqn-varcoef11"/>, we get - 
-       <men xml:id="eqn-varcoef12">
-        v_{1} = -\int\frac{Xy_{2}}{|W|}	\,dx+C_{1};  \qquad  v_{2} = \int\frac{Xy_{1}}{|W|}\,dx+C_{2}
-       </men>
+       <md number="yes">
+       <mrow xml:id="eqn-varcoef12">  v_{1} = -\int\frac{Xy_{2}}{|W|}	\,dx+C_{1};  \qquad  v_{2} = \int\frac{Xy_{1}}{|W|}\,dx+C_{2}
+        </mrow>
+       </md>
        Substituting <m>v_{1}</m> and <m>v_{2}</m> in equation <xref ref="eqn-varcoef5"/>, we get -
-       <men xml:id="eqn-varcoef13">
-        y(x) = y_{1}(x)\left[-\int\frac{Xy_{2}}{|W|}\,dx+C_{1}\right]+y_{2}(x)\left[\int\frac{Xy_{1}}{|W|}\,dx+C_{2}\right]
-       </men>
+       <md number="yes">
+       <mrow xml:id="eqn-varcoef13">  y(x) = y_{1}(x)\left[-\int\frac{Xy_{2}}{|W|}\,dx+C_{1}\right]+y_{2}(x)\left[\int\frac{Xy_{1}}{|W|}\,dx+C_{2}\right] 
+         </mrow>
+       </md>
        <term>Note:</term>
         There are no specific method to solve the differential equation with variable 
         coefficients but it can be solved by many method according to the type of eqution. 

@@ -9,33 +9,39 @@
        Solve the following differential equations.
        <ol marker ="A.">
         <li>
-          <me>
+          <md>
             \frac{d^{2}y}{dx^{2}}+y= \mathrm{cosec}x
-          </me>
+          </md>
           <answer>
-            <me>
+           <p>
+             <md>
               C_{1}\cos x+C_{2}\sin x -x\cos x+\sin x\cdot \log\sin x.
-            </me>
+            </md>
+           </p>
           </answer>
         </li>
         <li>
-          <me>
+          <md>
             \frac{d^{2}y}{dx^{2}}+4y=4\tan 2x, y(0)=0,y(\frac{\pi}{6})=0.
-          </me>
+          </md>
           <answer>
-            <me>
+           <p>
+             <md>
               \frac{1}{\sqrt{3}}\log(2+\sqrt{3})\sin 2x-\cos 2x\log(sec 2x+\tan 2x).
-            </me>
+            </md>
+           </p>
           </answer>
         </li>
         <li>
-          <me>
+          <md>
             \frac{d^{2}y}{dx^{2}}-2\frac{dy}{dx}+2y=e^{x}\tan x.
-          </me>
+          </md>
           <answer>
-           <me>
+         <p>
+            <md>
             e^{x}(C_{1}\cos x+C_{2}\sin x)-e^{x}\cos x\sin x(\sec x+\tan x).
-           </me>
+           </md>
+         </p>
           </answer>
           </li>
        </ol>
@@ -45,13 +51,15 @@
  <exercise>
  <p>
  Solve 
-  <me>
+  <md>
     x^{2}y''-2x(1+x)y' +2(1+x)y =x^{3}.
-  </me>
+  </md>
   <answer>
-    <me>
+   <p>
+     <md>
        y=(C_{1}x+C_{2}xe^{x})-(\frac{1}{2}x^{2}+\frac{1}{4}x).
-    </me>
+    </md>
+   </p>
   </answer>
   </p>
  </exercise>
@@ -59,13 +67,15 @@
 <exercise>
   <p>
    Solve 
-   <me>
+   <md>
     (1-x)y''+xy' -y =(1-x^{2}).
-   </me>
+   </md>
    <answer>
-     <me>
+    <p>
+       <md>
         y=(C_{1}x+C_{2}e^{x})+(1+x+x^{2}).
-      </me>
+      </md>
+    </p>
    </answer>
     </p>
 </exercise>
@@ -73,90 +83,99 @@
 <exercise>
   <p>
     Solve 
-    <me>
+    <md>
       y''+(1-\cot x)y' -y\cot x =\sin^{2}x.
-    </me>
+    </md>
    <answer>
-    <me>
+   <p>
+     <md>
        y=\{C_{1}(\sin x-\cos x)+C_{2}e^{-x}\}-\frac{1}{10}(\sin 2x)-2\cos 2x).	
-    </me>
+    </md>
+   </p>
    </answer>
     </p>
 </exercise>
 
 <exercise>
-  <p>     Apply power series method to find the solution of the following linear equations.</p>
+  <p>     
+    Apply power series method to find the solution of the following linear equations.
      <ol marker ="a.">
       <li>
         <p>
-       <me>
+       <md>
         y''-(x+1)y'+x^{2}y =x. 
-       </me>
+       </md>
         With the initial conditions <m>y(0) =1, y'(0)=1</m>. </p>
         <p>
          <answer>
-        <me>
+       <p>
+         <md>
           y=1+x+\frac{x^{2}}{2}+\frac{x^{3}}{2}+\frac{x^{4}}{8}+\cdots 
-        </me>
+        </md>
+       </p>
       </answer>
       </p>
       </li>
      <li>
       <p>
-      <me>
+      <md>
         y''+x^{2}y =0.
-      </me>
+      </md>
       <answer>
-        <me>
-          y=a_{o}\left[1-\frac{x^{4}}{12}+\frac{x^{8}}{12\cdot 7\cdot 8}-\frac{x^{12}}{12\cdot 8\cdot 7 \cdot 11 \cdot 12} +\cdots\right]
-        </me>
-        <me>
-          +a_{1}\left[x-\frac{x^{2}}{20}+\frac{x^{9}}{20\cdot 8\cdot 9}-\cdots\right].
-        </me>
+       <p>
+         <md>
+          y=a_{o}\left[1-\frac{x^{4}}{12}+\frac{x^{8}}{12\cdot 7\cdot 8}-\frac{x^{12}}{12\cdot 8\cdot 7 \cdot 11 \cdot 12} +\cdots\right] \\ 
+           +a_{1}\left[x-\frac{x^{2}}{20}+\frac{x^{9}}{20\cdot 8\cdot 9}-\cdots\right].
+        </md>
+       </p>
       </answer>
       </p>
       </li>
       <li>
         <p>
-        <me>
+        <md>
           xy''+2y'+xy =0.
-        </me>
+        </md>
         <answer>
-          <me>
+         <p>
+           <md>
             y=c_{1}\left[1-\frac{x^{2}}{3!}+\frac{x^{4}}{5!}-\cdots\right]+c_{2}x^{-1}\left[1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}+\cdots\right]
-          </me>
+          </md>
+         </p>
         </answer>
         </p>
         </li>
         <li>
           <p>
-          <me>
+          <md>
             xy''+(x-1)y'-y=0.
-          </me>
+          </md>
           <answer>
-            <me>
-              y=A\left[1-\frac{x}{1!}+\frac{x^{2}}{2!}-\frac{x^{3}}{3!}+\cdots\right]
-            </me>
-            <me>
-              +Bx^{2}\left[1-\frac{2x}{3!}+\frac{2x^{2}}{4!}-\frac{2x^{3}}{5!}+\cdots\right].
-            </me>
-            
+           <p>
+             <md>
+              y=A\left[1-\frac{x}{1!}+\frac{x^{2}}{2!}-\frac{x^{3}}{3!}+\cdots\right] \\
+               +Bx^{2}\left[1-\frac{2x}{3!}+\frac{2x^{2}}{4!}-\frac{2x^{3}}{5!}+\cdots\right].
+            </md>
+           </p>     
           </answer>
           </p>
           </li>
           <li>
             <p>
-            <me>
+            <md>
               2x(1-x)y''+(1-x)y'+3y=0.
-            </me>
+            </md>
             <answer>
-              <me>
+             <p>
+               <md>
                 y=a_{o}\sqrt{x}(1-x)+a_{1}\left[1-3x+\frac{3x^{2}}{1\cdot 3}+\frac{3x^{3}}{3\cdot 5}+\cdots\right].
-              </me>
+              </md>
+             </p>
             </answer>
             </p>
             </li>
-     </ol>
+     </ol>     
+     </p>
 </exercise>
 
 <exercise>
@@ -164,23 +183,27 @@
     Express in terms of Legendre's Polynomials.
     <ol marker ="a.">
       <li>
-        <me>
+        <md>
           x^{4}+x^{3}+x^{2}+x+1 
-        </me>
+        </md>
         <answer>
-         <me>
+        <p>
+           <md>
           \frac{8}{35}P_{4}(x)+ \frac{2}{5}P_{3}(x)+\frac{26}{21}P_{2}(x)+\frac{3}{5}P_{1}(x)+\frac{23}{15}P_{0}(x)  
-         </me>
+         </md>
+        </p>
         </answer>
       </li>
       <li>
-        <me>
+        <md>
           1+2x-3x^{2}+4x^{3}.
-        </me>
+        </md>
         <answer>
-        <me>
+      <p>
+          <md>
           \frac{8}{5}P_{3}(x)-2P_{2}(x)+\frac{22}{5}P_{1}(x)+\frac{3}{5}P_{1}(x). 
-        </me>
+        </md>
+      </p>
         </answer>
         </li>
     </ol>
@@ -192,14 +215,14 @@
     From the values of Legendre's Polynomials, prove that 
     <ol marker ="a.">
       <li>
-       <me>
+       <md>
         x^{2}=\frac{1}{3}[2 P_{2}(x)+P_{0}(x)]
-       </me>
+       </md>
       </li>
       <li>
-        <me>
+        <md>
           x^{5}=\frac{1}{63}[8 P_{5}(x)+28 P_{3}(x)+27P_{1}(x)].
-        </me>
+        </md>
         </li>
     </ol>
     </p>
@@ -208,36 +231,36 @@
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
      \int\limits_{-1}^{+1}P_{n}(x)\,dx =0,	\quad  n \neq 0. 
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
       \int\limits_{-1}^{+1} x P_{n}(x)P_{n-1}(x)\,dx =\frac{2n}{4n^{2}-1}.
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Show that 
-    <me>
+    <md>
       x^{2r}=\sum \limits_{n=0}^{r}\frac{2^{2n}(4n+1)2r!(n-r)!}{(2r+2n+1)!(r-n)!}P_{2n}(x).
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
      Prove that 
-     <me>
+     <md>
       P_{n}(0) =0
-     </me>
+     </md>
      for <m>n</m> odd.
     </p>
 </exercise>
@@ -248,13 +271,15 @@
       </p>
       <p>
     <answer>
-      <me>
+     <p>
+       <md>
         J_{+\frac{5}{2}}(x)=\sqrt{\frac{2}{\pi x}}\left[\frac{3-x^{2}}{x^{2}}\sin x-\frac{3}{x}\cos x\right]	
-      </me>
+      </md>
       and 
-      <me>
+      <md>
         J_{-\frac{5}{2}}(x)=\sqrt{\frac{2}{\pi x}}\left[\frac{3}{x}\sin x-\frac{3-x^{2}}{x^{2}}\cos x\right]
-      </me>
+      </md>
+     </p>
     </answer>
       </p>
 </exercise>
@@ -262,106 +287,106 @@
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
       J_{4}(x)=\left(\frac{48}{x^{3}}-\frac{8}{x}\right)J_{1}(x)+\left(1-\frac{24}{x^{2}}\right)J_{o}(x)
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Prove that  
-    <me>
+    <md>
       J_{1}(x)=\frac{x}{2}-\frac{x^{3}}{2^{3}1!2!}+\frac{x^{5}}{2^{5}2!3!}-\frac{x^{7}}{2^{7}3!4!}+\cdots
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Show that  
-    <me>
+    <md>
       J''_{o}(x)=\frac{1}{2}\left[J_{2}(x)-J_{o}(x)\right]
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     	Prove that  
-      <me>
+      <md>
         \frac{\,d}{\,dx}\left[xJ_{1}(x)\right]=xJ_{o}(x)
-      </me>
+      </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     	Prove that 
-      <me>
+      <md>
         4J''_{o}(x)+3J_{o}(x)+J_{3}(x)=0
-      </me>
+      </md>
   </p>
 </exercise>
 
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
       J^{2}_{o}+2J^{2}_{1}+2J^{2}_{2}+\cdots=1
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Prove that	
-    <me>
+    <md>
       \int\limits_{-\infty}^{\infty}x^{2}e^{-x^{2}}H_{m}(x)H_{n}(x)\,dx =\sqrt{\pi}2^{n}n!(n+1)/2\cdot\delta_{m,n}.
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Show that 
-    <me>
+    <md>
       \int\limits_{-\infty}^{\infty}xH_{n}(x)e^{-x^{2}}\,dx 
       =\begin{cases} 
       0, \\ 
       2\pi. 
       \end{cases}
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Show that 
-    <me>
+    <md>
       x^{2r}=\frac{(2r)!}{2^{2r}}\sum\limits_{n=0}^{r}\frac{H_{2n}(x)}{(2r)!(r-n)!}.
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Show that 
-    <me>
+    <md>
       H_{1}(x)=\begin{cases} 
       2xH_{o}(x)\quad \text{for n even }\\ 
       \frac{(n+1)!}{(n+1)/2!} \quad \text{for n odd }.
       \end{cases}
-    </me>
+    </md>
     </p>
 </exercise>
 
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
       L_{n}(x)= \sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!}\binom{n}{r}x^{r}.
-    </me>
+    </md>
     </p>
 </exercise>
 
@@ -371,26 +396,28 @@
       <ol>
         <li>
        <p>
-         <me>
+         <md>
           \int\limits_{0}^{\infty}e^{-x}L_{2}(x)L_{5}(x)\,dx
-        </me>
+        </md>
         <answer>
-          <me>
+         <p>
+           <m>
             0.
-          </me>
+          </m>
+         </p>
         </answer>
        </p>
         </li>
         <li>
         <p>
-            <me>
+            <m>
             \int\limits_{0}^{\infty}e^{-x}L^{2}_{4}(x)\,dx
-          </me>
+          </m>
           <answer>
           <p>
-              <me>
+              <m>
               1.
-            </me>
+            </m>
           </p>
           </answer>
         </p>
@@ -402,9 +429,9 @@
 <exercise>
   <p>
     Prove that 
-    <me>
+    <md>
        L'_{n}(x)=xL'_{n-1}+nL_{n-1}(x) =0.
-    </me>
+    </md>
     </p>
 </exercise>
  </exercises>

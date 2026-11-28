@@ -5,17 +5,17 @@
     <introduction>
     <p>
       Integration is the reverse process of differentiation. Thus, if <m>\frac{d}{dt}\vec{F}(t) =\vec{v}(t)</m> then,
-      <me>
+      <md>
         \int\vec{v}(t)dt=\int \frac{d}{dt}\vec{F}(t) dt=\vec{F}(t)+c 
-      </me>
+      </md>
       where the constant <m>c</m> is known as the constant of integration. The value of <m>c</m>is determined  
       by  the initial or the geometrical conditions. The above integral is called an indefinite integral of 
       <m>\vec{v}(t)</m> with respect to <m>t</m>. 
       The integral  <idx><h>line integral</h></idx>  between the limits 
       <m>t = t_{1}</m> to <m>t_{2}</m>, can be written as
-         <me>
+         <md>
           \int^{t_{2}}_{t_{1}}\left(\vec{v}(t) dt\right)= \left[\vec{F}(t)+c\right]^{t_{2}}_{t_{1}}= \vec{F}(t_{2})-\vec{F}(t_{1})
-         </me>
+         </md>
          and is called the definite integral of <m>\vec{v}(t)</m>. It is also defined as the limit of the sum. 
     </p>
   </introduction>
@@ -33,18 +33,18 @@
        is  defined  as  integral of  the component of  <m>\vec{F}</m> along the tangent to the curve <m>AB</m>. 
        Therefore, the component of <m>\vec{F}</m> along a tangent <m>PT</m> at  P = dot product of <m>\vec{F}</m>  
        with a unit vector along <m>PT</m>. 
-       <me>
+       <md>
         \text{or,}\quad \vec{F}\cdot \hat{T}=\vec{F}\cdot \frac{\,d\vec{r}}{\,ds} 
-       </me>
+       </md>
        [<m>\because \frac{\,d\vec{r}}{\,ds}</m>  is a unit vector along <m>PT</m> and <m>\,d\vec{r}</m> 
        is a small element and <m>\,ds</m> is a  small arc of curve at P.] 
-       <me>
+       <md>
         \therefore  \text{Line integral}\quad = \sum\vec{F}\cdot \frac{\,d\vec{r}}{\,ds}, 
-       </me>
+       </md>
       from A to B along the curve 
-      <me>
+      <md>
         =\int_{c}\left(\vec{F}\cdot \frac{\,d\vec{r}}{\,ds}\right) \,ds = \int_{c}\vec{F}\cdot \,d\vec{r}. 
-      </me>
+      </md>
       If a force  <m>\vec{F}</m> is acting on a particle along arc AB, then the line integral gives the 
       total work done by the force as work done = <m>\int^{B}_{A} \vec{F}\cdot \,d\vec{r}</m>. 
       If <m>\vec{F}</m> be the velocity of a liquid, then the line integral <m>\int_{c}\vec{F}\cdot \,d\vec{r}</m> 
@@ -68,29 +68,29 @@
     over the surface S  is  defined as the integral of  the components of <m>\vec{F}</m> along 
     the normal to the surface. Therefore, component of <m>\vec{F}</m> along the normal 
     <m>=\vec{F}\cdot \hat{n}</m> where <m>\hat{n}</m> is the unit normal vector to an element <m>\,ds</m> and 
-    <me>
+    <md>
       \hat{n} = \frac{\text{ grad } f}{\mid \text{ grad } f \mid}
-    </me>
+    </md>
     here, <m>f</m> is a scalar function and 
-    <me>
+    <md>
       \vec{\nabla} f = \frac{\partial f}{\partial n}\hat{n} = \mid \vec{\nabla f}\mid \hat{n},
-    </me>
+    </md>
     also 
-    <me>
+    <md>
       \,ds= \frac{\,dx\,dy}{\mid \hat{n} \cdot \hat{k}\mid}.
-    </me>
+    </md>
     [The projection of <m>\,ds</m> on the <m>x~y</m> plane is <m>\mid \hat{n}\,ds\cdot \hat{k}\mid \quad </m>
       or, <m>\mid \hat{n}\cdot \hat{k}\mid \,ds = \,dx\,dy</m>]. 
   </p>
   <p>
      <m>\therefore</m> Surface integral of <m>\vec{F}</m> over S
-   <me>
+   <md>
      =\sum  \vec{F}\cdot \hat{n}=\iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right) ds.
-   </me>
+   </md>
   <term> Note:</term> 
-  <me>
+  <md>
     Flux  = \iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right) \,ds
-  </me>
+  </md>
   where <m>\vec{F}</m> is the velocity of fluid and <m>(\vec{F}\cdot \hat{n})\,ds</m> 
   denotes the amount of fluid passing normally through the surface element  <m>\,ds</m> per unit time. 
   [If <m>\iint\limits_{s}\left(\vec{F}\cdot \hat{n}\right)\,ds = 0</m>, then <m>\vec{F}</m> 
@@ -107,9 +107,9 @@
   <p>
     Let us consider the volume <m>V</m> is enclosed by a closed the surface <m>S</m>, 
     as shown in <xref ref="fig-fig17"/> which is lying in the vector field of function <m>\vec{F}</m>, then the 
-    <me>
+    <md>
       \text{Volume Integral} = \iiint\limits_{V}\vec{F}\,dV. 
-    </me>
+    </md>
      If  <m>\phi</m> is scalar point function in volume <m>V</m>, then  <m>\iiint\phi \,dV</m> is a volume integral.
   </p>
 </subsection>
@@ -121,17 +121,18 @@
     <m>\vec{F}</m> over the boundary of a closed surface <m>S</m> of any shape is equal 
     to the volume integral of the divergence of <m>\vec{F}</m> taken throughout the enclosed 
     volume V, i.e.,
-    <me>
+    <md>
       \mathop{\vcenter{\huge\unicode{x222F}\,}}_{S} \vec{F} \cdot \hat{n} \,dS =\iiint_{V}(\vec{\nabla}\cdot \vec{F})\,dV
-     </me>
+     </md>
   </p>
   <proof>
     <p>
       From right - hand side of the above equation, we have -
-      <men xml:id="eqn-gauss1">
-        \iiint\limits_{V}(\vec{\nabla}\cdot \vec{F})\,dV=\iiint\limits_{V}\left[\frac{\partial F_{x}}{\partial x}+\frac{\partial F_{y}}{\partial y} 
-        +\frac{\partial F_{z}}{\partial z}\right] \,dV
-      </men>
+      <md number="yes">
+      <mrow xml:id="eqn-gauss1">   \iiint\limits_{V}(\vec{\nabla}\cdot \vec{F})\,dV=\iiint\limits_{V}\left[\frac{\partial F_{x}}{\partial x}+\frac{\partial F_{y}}{\partial y} 
+        +\frac{\partial F_{z}}{\partial z}\right] \,dV 
+        </mrow>
+      </md>
       Since the theorem is valid for any shape. We chose parallelopiped of volume V enclosed 
       by the surface S, as showh in the figure <xref ref="fig-fig22"/>. 
     </p>
@@ -141,47 +142,51 @@
     </figure>
     <p>
       From eqn. <xref ref="eqn-gauss1"/> let us first evaluate -
-      <me>
+      <md>
         \iiint\limits_{V}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz \quad \text{from z' to z''.} 
-      </me>
+      </md>
       That is,
-      <me>
+      <md>
         \iiint\limits_{z'}^{z"}\frac{\delta F_{z}}{\delta z}\,dx\,dy\,dz 
-      </me>
+      </md>
       [value of <m>\vec{F}</m> along z axis is <m>F_{z}(x,y,z)</m>]
-      <me>
+      <md>
         \therefore \hspace{2pt} \iint\limits_{S}[F_{z}(x,y,z")-F_{z}(x,y,z')\,dx\,dy]  
-      </me>
-      <men xml:id="eqn-gauss2">
-         =\iint\limits_{S_{2}}F_{z}(x,y,z")\,dx\,dy-\iint\limits_{S_{1}}F_{z}(x,y,z')\,dx\,dy
-      </men>
+      </md>
+      <md number="yes">
+      <mrow xml:id="eqn-gauss2">    =\iint\limits_{S_{2}}F_{z}(x,y,z")\,dx\,dy-\iint\limits_{S_{1}}F_{z}(x,y,z')\,dx\,dy 
+         </mrow>
+      </md>
       But, <m>\hat{n_{1}}\cdot\hat{k}\,dS_{1}=-\,dx\,dy</m> (bottom surface ) 
       and <m>\hat{n_{2}}\cdot\hat{k}dS_{2}=\,dx\,dy</m> (top). 
        </p>
        <p>
         Hence from eqn. <xref ref="eqn-gauss2"/>, we get-
-      <me>
+      <md>
         \iiint\limits_{z'}^{z"}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz 
         =\iint\limits_{S_{2}}F_{z}(x,y,z")\hat{n_{2}}\cdot\hat{k}\,dS_{2}+\iint\limits_{S_{1}}F_{z}(x,y,z')\hat{n_{1}}\cdot\hat{k}dS_{1}
-      </me>
-      <men xml:id="eqn-gauss3">
-        \therefore\quad \iiint\limits_{z'}^{z"}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz  = \mathop{\vcenter{\huge\unicode{x222F}\,}}_{S} F_{z}\hat{k} \cdot \hat{n} \,dS 
-      </men>
+      </md>
+      <md number="yes">
+        <mrow xml:id="eqn-gauss3"> \therefore\quad \iiint\limits_{z'}^{z"}\frac{\partial F_{z}}{\partial z}\,dx\,dy\,dz  = \mathop{\vcenter{\huge\unicode{x222F}\,}}_{S} F_{z}\hat{k} \cdot \hat{n} \,dS 
+         </mrow>
+      </md>
       where surface integrals of the other sides are zero because <m>\hat{k}</m> is perpendicular to the surfaces 
       <m>\,dS_{3},\,dS_{4},\,dS_{5},\,dS_{6}</m>.  Similarly, we can show that 
-      <men xml:id="eqn-gauss4">
-        \iiint\limits_{V}\frac{\partial F_{x}}{\partial x}dxdydz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{x}\hat{i} \cdot \hat{n} \,dS 
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-gauss4">  \iiint\limits_{V}\frac{\partial F_{x}}{\partial x}dxdydz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{x}\hat{i} \cdot \hat{n} \,dS 
+        </mrow>
+      </md>
       and
-      <men xml:id="eqn-gauss5">
-       \iiint\limits_{V}\frac{\partial F_{y}}{\partial y}\,dx\,dy\,dz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{y}\hat{j} \cdot \hat{n} \,dS 
-      </men>
+      <md number="yes">
+      <mrow xml:id="eqn-gauss5"> \iiint\limits_{V}\frac{\partial F_{y}}{\partial y}\,dx\,dy\,dz = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} F_{y}\hat{j} \cdot \hat{n} \,dS 
+         </mrow> 
+      </md>
       Adding eqns. <xref first="eqn-gauss3" last="eqn-gauss5"/>, we get-  
-      <me>
+      <md>
         \iiint\limits_{V}(\vec{\nabla}\cdot \vec{F})\,dV  
         = \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} (F_{x}\hat{i}+F_{y}\hat{j}+F_{z}\hat{k}) \cdot \hat{n} \,dS 
         =  \mathop{\vcenter{\huge\unicode{x222F}\,}}\limits_{S} \vec{F}\cdot\vec{\,dS} 
-      </me>
+      </md>
        </p>
   </proof>
 </subsection>
@@ -192,9 +197,9 @@
   <idx><h>Stoke's theorem</h></idx>The line integral of the tangential component of a vector <m>\vec{F}</m> 
   taken around a simple closed curve C is equal to the surface integral of normal 
   component of the curl of <m>\vec{F}</m> taken over any surface S having C as its boundary, i.e.
-  <me>
+  <md>
     \oint\limits_{C}\vec{F}\cdot\vec{\,dr}=\iint\limits_{S} \left(\vec{\nabla} \times \vec{F}\right)\cdot\hat{n}\,dS
-  </me>
+  </md>
   where <m>\hat{n}</m> is a unit normal vector over the surface ds, as shown in <xref ref="fig-fig23"/>.
 </p>
 <figure xml:id="fig-fig23">
@@ -203,62 +208,64 @@
 </figure>
 <proof>
   <p>
-    <me>
+    <md>
       \oint\limits_{C}\vec{F}\cdot\vec{\,dr}=\iint\limits_{S} \left(\vec{\nabla} \times \hat{i}F_{x}+\vec{\nabla} \times \hat{j}F_{y}+\vec{\nabla} \times \hat{k}F_{z}\right)\cdot\hat{n}\,dS
-    </me> 
+    </md> 
     Let us first prove,
-    <men xml:id="eqn-stoke1">
-    \iint_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\hat{n}\cdot\hat{j}-\frac{\partial F_{x}}{\partial y}\hat{n}\cdot\hat{k}\right]\,dS
-    </men>
-    <me>
+    <md number="yes">
+   <mrow xml:id="eqn-stoke1">  \iint_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\hat{n}\cdot\hat{j}-\frac{\partial F_{x}}{\partial y}\hat{n}\cdot\hat{k}\right]\,dS 
+     </mrow>
+    </md>
+    <md>
     \left[\because \vec{\nabla} \times \hat{i}F_{x} = \left(\hat{i}\frac{\partial}{\partial x}+\hat{j}\frac{\partial}{\partial y}+\hat{k}\frac{\partial}{\partial z}\right)\times \hat{i} F_{x}=-\hat{k}\frac{\partial F_{x}}{\partial y}+\hat{j}\frac{\partial F_{x}}{\partial z}\right] 
-    </me>
+    </md>
     Let <m>f(x,y,z)</m> be the equation of surface S and its projection on x-y plane is 
-    <men xml:id="eqn-stoke2">
-      \hat{n}\cdot\hat{k}\,dS = \,dx\,dy
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-stoke2">\hat{n}\cdot\hat{k}\,dS = \,dx\,dy 
+        </mrow> 
+    </md>
     but on the surface S, we have <m>F_{x}(x,y,z)=F_{x}[f(x,y),y,z]</m>. 
-    <men xml:id="eqn-stoke3">
-      \therefore \,dF_{x}= \frac{\partial F_{x}}{\partial y}\,dy+\frac{\partial F_{x}}{\partial z}\,dz
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-stoke3">  \therefore \,dF_{x}= \frac{\partial F_{x}}{\partial y}\,dy+\frac{\partial F_{x}}{\partial z}\,dz 
+      </mrow>
+    </md>
     and <m>\vec{\,dr}= \,dy\hat{j}+\,dz\hat{k}</m>; where  <m>\vec{\,dr}</m> is tangent to the 
     surface ds at point A and is perpendicular to <m>\hat{n}</m>.
-    <me>
+    <md>
       \therefore    \vec{\,dr}\cdot\hat{n} = 0 =\,dy\hat{n}\cdot\hat{j}	+\,dz\hat{n}\cdot\hat{k}
-    </me>
+    </md>
     or, 
-    <me>
+    <md>
       \hat{n}\cdot\hat{j}= \frac{\,dz}{\,dy}\hat{n}\cdot\hat{k} = -\frac{\,dz}{\,dy}\left(\frac{\,dx\,dy}{\,dS}\right)
-    </me>
-    <men xml:id="eqn-stoke4">
-      \therefore \hat{n}\cdot\hat{j}\,dS=-\,dx\,dz  
-    </men>
+    </md>
+    <md number="yes">
+     <mrow xml:id="eqn-stoke4">  \therefore \hat{n}\cdot\hat{j}\,dS=-\,dx\,dz  
+       </mrow>
+    </md>
     putting the values of eqns. <xref first="eqn-stoke2" last="eqn-stoke4"/>  in eqn. <xref ref="eqn-stoke1"/>, we get-
-    <me>
-      \iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = -\iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\,dz +\frac{\partial F_{x}}{\partial y}\,dy\right]\,dx 
-    </me>
-    <me>
-      =\int \,dx\int\limits_{y_{1},z_{1}}^{y_{2},z_{2}}\,dF_{x} =-\int\left[F_{x}(x,y_{2},z_{2})-F_{x}(x,y_{1},z_{1}) \right]\,dx
-    </me>
+    <md>
+      \iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = -\iint\limits_{S} \left[\frac{\partial F_{x}}{\partial z}\,dz +\frac{\partial F_{x}}{\partial y}\,dy\right]\,dx  \\
+       =\int \,dx\int\limits_{y_{1},z_{1}}^{y_{2},z_{2}}\,dF_{x} =-\int\left[F_{x}(x,y_{2},z_{2})-F_{x}(x,y_{1},z_{1}) \right]\,dx
+    </md>
+   
     At point <m>P_{1}</m>, <m>\,dx</m> is +ve (front part) and at <m>P_{2}</m>, <m>\,dx</m> is -ve (back part).
-    <me>
-      \therefore \iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \int F_{x}(x,y_{2},z_{2})\,dx+F_{x}(x,y_{1},z_{1})\,dx  
-    </me>
-    <me>
-      = \int\limits_{C} F_{x}\,dx
-    </me>
+    <md>
+      \therefore \iint\limits_{S} \left[\vec{\nabla} \times \hat{i}F_{x}\right]\cdot\hat{n}\,dS = \int F_{x}(x,y_{2},z_{2})\,dx+F_{x}(x,y_{1},z_{1})\,dx   \\
+       = \int\limits_{C} F_{x}\,dx
+    </md>
+
     Similarly, we can find,
-    <me>
+    <md>
       \iint\limits_{S} \left[\vec{\nabla} \times \hat{j}F_{y}\right]\cdot\hat{n}\,dS = \int\limits_{C} F_{y}\,dy
-    </me>
+    </md>
     and 
-    <me>
+    <md>
       \iint\limits_{S} \left[\vec{\nabla} \times \hat{k}F_{z}\right]\cdot\hat{n}\,dS = \int\limits_{C} F_{z}\,dz 
-    </me>
+    </md>
     Combining these we get,
-    <me>
+    <md>
       \iint\limits_{S} \left[\vec{\nabla} \times \vec{F}\right]\cdot\hat{n}\,dS = \oint_{C} \vec{F}\cdot \vec{\,dr} 
-    </me>  
+    </md>  
   </p>
 </proof>
 </subsection>

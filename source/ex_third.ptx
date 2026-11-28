@@ -80,9 +80,9 @@
     <hint>
       <p>
         Any tensor <m>A^{ij}</m> of rank 2, may be expressed as 
-        <me>
+        <md>
           A^{ij} = \frac{1}{2}\left(A^{ij}+A^{ji}\right)+\frac{1}{2}\left(A^{ij}-A^{ji}\right)
-        </me>
+        </md>
       </p>
     </hint>
 </exercise>

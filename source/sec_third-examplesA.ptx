@@ -12,13 +12,13 @@
   <solution>
     <p>
       We have the transformation equations for contravariant and covariant tensor as
-      <me>
+      <md>
         \bar{A}^{i}=\frac{\partial \bar{x}^{i}}{\partial x^{j}}A^{j}
-      </me>
+      </md>
       and 
-      <me>
+      <md>
        \bar{A}_{i}=\frac{\partial x^{j}}{\partial \bar{x}^{i}}A_{j}
-      </me>
+      </md>
       now scalar is a tensor of rank zero, so set <m>i=j=0</m>, we get from above equations, 
       <m>A = \bar{A}</m> i.e., scalar is invarient under any coordinate transformation.
     </p>
@@ -35,9 +35,9 @@
         <p>
           Let <m>A^{i}</m> and <m>A_{i}</m> are the contravarient and covarient components of a vector respectively 
           in a cartesian coordinates, then they are related by <m>A_{i}=g_{ij}A^{j}=g_{ji}A^{j}</m>. Here,
-          <me>
-            \left\{g_{ij} = 	\frac{\partial \bar{x}^{j}}{\partial x^{i}}\cdot \frac{\partial \bar{x}^{i}}{\partial x^{j}}\right.
-          </me>
+          <md>
+            \left\{g_{ij}} = 	\frac{\partial \bar{x}^{j}}{\partial x^{i}}\cdot \frac{\partial \bar{x}^{i}}{\partial x^{j}}\right.
+          </md>
           and in cartesian coordinate <m>h_{1}= h_{2} = h_{3} =1</m>. Therefore, <m>g_{11} =g_{22} =g_{33}=1 </m> 
           in orthogonal system. For a cartesian system	<m>g_{ii}=1</m>	[if <m>i=j</m>] and  <m>g_{ij} =0</m>	
           [if <m>i \neq j</m>]. Hence, <m>A_{i}=g_{ii}A^{i}</m> and <m>A_{i}=A^{i}</m>, i. e., covarient 
@@ -54,37 +54,42 @@
         </p>
       </statement>
       <solution>
-        <ol>
+        <p>
+                <ol>
           <li>
              <p>
           Let the transformation eqn. as 
-          <men xml:id="eqn-trans_eqn1">
-            \,d\bar{x}^{i}=\frac{\partial \bar{x}^{i}}{\partial x^{j}}\,dx^{j}  
-          </men>
+          <md number="yes">
+          <mrow xml:id="eqn-trans_eqn1">  \,d\bar{x}^{i}=\frac{\partial \bar{x}^{i}}{\partial x^{j}}\,dx^{j}  
+             </mrow>
+          </md>
           Dividing by <m>\,dt</m>, we get -
-          <men xml:id="eqn-trans_eqn2">
-            \frac{\,d\bar{x}^{i}}{\,dt}=\frac{\partial \bar{x}^{i}}{\partial x^{j}}\frac{dx^{j}}{\,dt} 
-          </men>
+          <md number="yes">
+         <mrow xml:id="eqn-trans_eqn2">    \frac{\,d\bar{x}^{i}}{\,dt}=\frac{\partial \bar{x}^{i}}{\partial x^{j}}\frac{dx^{j}}{\,dt} 
+         </mrow>
+          </md>
           But,
-          <me>
+          <md>
             \frac{\,d\bar{x}^{i}}{\,dt} = \bar{v}^{i} 
-          </me>
+          </md>
           and 
-          <me>
+          <md>
           \frac{\,dx^{j}}{\,dt} = \bar{v}^{j}
-          </me>
-          <men xml:id="eqn-trans_eqn3">
-            \therefore  \bar{v}^{i} = \frac{\,d\bar{x}^{i}}{\partial x^{j}}v^{j}   
-          </men>
+          </md>
+          <md number="yes">
+           <mrow xml:id="eqn-trans_eqn3">  \therefore  \bar{v}^{i} = \frac{\,d\bar{x}^{i}}{\partial x^{j}}v^{j}   
+             </mrow>
+          </md>
           Velocity <m>v^{j}</m> is  a contravarient vector <idx><h>contravarient vector</h></idx> 
           because <xref ref="eqn-trans_eqn3"/> is a transformation rule for contravarient tensor. 
           Again, differentiating <xref ref="eqn-trans_eqn3"/>, w. r. t. <m>'t'</m>, we get -
-          <me>
+          <md>
             \frac{\,d\bar{v}^{i}}{\,dt} = \frac{\,d\bar{x}^{i}}{\partial x^{j}}\frac{\,dv^{j}}{\,dt}
-          </me>
-          <men xml:id="eqn-trans_eqn4">
-            \therefore  \bar{a}^{i} = \frac{\,d\bar{x}^{i}}{\partial x^{j}}a^{j}  
-          </men>
+          </md>
+          <md number="yes">
+           <mrow xml:id="eqn-trans_eqn4">  \therefore  \bar{a}^{i} = \frac{\,d\bar{x}^{i}}{\partial x^{j}}a^{j}  
+             </mrow>
+          </md>
           hence acceleration is also a contravarient vector.
         </p>
         <p>
@@ -97,20 +102,21 @@
             <p>
               Let <m>\phi = \phi(x^{j})</m> be a scalar field. The functional form of scalar field is 
               same under coordinate transformations, hence 
-              <me>
+              <md>
                 \phi(x^{j}) =  \bar{\phi}(\bar{x}^{i}) = \phi(\bar{x}^{i})
-              </me>
+              </md>
               now under frame rotation
-              <me>
+              <md>
                 \frac{\partial\phi}{\partial x^{j}} =  \frac{\partial\phi}{\partial \bar{x}^{i}}\frac{\partial\bar{x}^{i}}{\partial x^{j}}	
-              </me>
-              <me>
+              </md>
+              <md>
                 \frac{\partial\phi}{\partial x^{j}} =  \frac{\partial\phi}{\partial \bar{x}^{i}}\frac{\partial\bar{x}^{i}}{\partial x^{j}}
-              </me>
+              </md>
               or,
-              <men xml:id="eqn-trans_eqn5">
-                \quad A_{j} =  \frac{\partial\bar{x}^{i}}{\partial x^{j}}\bar{A_{i}}  
-              </men>
+              <md number="yes">
+                <mrow xml:id="eqn-trans_eqn5"> \quad A_{j} =  \frac{\partial\bar{x}^{i}}{\partial x^{j}}\bar{A_{i}}  
+                  </mrow>
+              </md>
                i.e., the <xref ref="eqn-trans_eqn5"/> shows the transformation rule for covarient tensor. 
                If we suppose, <m>A^{j} = \frac{\partial\phi}{\partial x^{j}}</m>	and 
                <m>\bar{A^{i}} =  \frac{\partial\phi}{\partial \bar{x}^{i}}</m> then 
@@ -119,6 +125,7 @@
               </p>
             </li>
         </ol>
+         </p>
       </solution>
     </example>
 
@@ -131,22 +138,22 @@
       <solution>
         <p>
           Since <m>A^{p}</m> and <m>B_{q}</m> are tensors, we have,
-          <me>
+          <md>
             \bar{A}^{j} =  \frac{\partial\bar{x}^{j}}{\partial x^{p}}A^{p}
-          </me>
+          </md>
           and 
-          <me>
+          <md>
             \bar{B}_{k} =  \frac{\partial x^{q}}{\partial \bar{x}^{k}}B_{q}
-          </me>
+          </md>
           therefore, the outer product is
-          <me>
+          <md>
             \bar{A}^{j}\bar{B}_{k} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial x^{q}}{\partial \bar{x}^{k}}A^{p}B_{q}
-          </me>
+          </md>
           by contraction, put <m>j=k</m>, we have 
-          <me>
-            \bar{A}^{j}\bar{B}_{j} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial x^{q}}{\partial \bar{x}^{j}}A^{p}B_{q} 
+          <md>
+            \bar{A}^{j}\bar{B}_{j} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial x^{q}}{\partial \bar{x}^{j}}A^{p}B_{q} \\
             = \frac{\partial x^{q}}{\partial x^{p}}A^{p}B_{q} = \delta^{q}_{p}A^{p}B_{q} = A^{p}B_{q} = \text{invarient}.
-          </me> 
+          </md> 
         </p>
       </solution>
     </example>
@@ -162,16 +169,15 @@
         <p>
           Let <m>A^{ij}</m> is a components of symmetric tensor then <m>A^{ij} = A^{ji}</m>. If 
           <m>\bar{A}^{pq}</m> be the components in barred system, then  
-          <me>
+          <md>
             \bar{A}^{pq}= \frac{\partial\bar{x}^{p}}{\partial x^{i}}\frac{\partial \bar{x}^{q}}{\partial \bar{x}^{j}}A^{ij}
-          </me>
+          </md>
           on interchanging the indices <m>p</m>, <m>q</m>  and <m>i</m>, <m>j</m>, we have 
-          <me>
-            \bar{A}^{qp}= \frac{\partial\bar{x}^{q}}{\partial x^{i}}\frac{\partial \bar{x}^{p}}{\partial x^{j}}A^{ji}
-          </me>
-          <me>
-            \therefore   \bar{A}^{qp} = \bar{A}^{pq} \quad \text{proved}.
-          </me>   
+          <md>
+            \bar{A}^{qp}= \frac{\partial\bar{x}^{q}}{\partial x^{i}}\frac{\partial \bar{x}^{p}}{\partial x^{j}}A^{ji} \\
+             \therefore   \bar{A}^{qp} = \bar{A}^{pq} \quad \text{proved}.
+          </md>
+          
         </p>
       </solution>
     </example>
@@ -188,24 +194,26 @@
           If <m>A^{i} _{j}=  A^{j} _{i}</m>, then it is not necessary that <m>\bar{A}^{q} _{p}	= \bar{A}^{p} _{q}</m>. 
           Suppose <m>A^{i} _{j}</m> is a component of a mixed tensor in unbarred system such that 
           <m>A^{i} _{j}=  A^{j} _{i}</m>. Then in barred system, we have -
-          <men xml:id="eqn-sym_eqn1">
-            \bar{A}^{p} _{q} = \frac{\partial\bar{x}^{p}}{\partial x^{i}} \frac{\partial x^{j}}{\partial \bar{x}^{q}}A^{i} _{j} 
-          </men>
+          <md number="yes">
+           <mrow xml:id="eqn-sym_eqn1"> \bar{A}^{p} _{q} = \frac{\partial\bar{x}^{p}}{\partial x^{i}} \frac{\partial x^{j}}{\partial \bar{x}^{q}}A^{i} _{j} 
+            </mrow> 
+          </md>
           Interchange <m>p{,}q</m>  and <m>i{,}j</m>, we get -
-          <men xml:id="eqn-sym_eqn2">
-            \bar{A}^{q} _{p} = \frac{\partial\bar{x}^{q}}{\partial x^{j}} \frac{\partial x^{i}}{\partial \bar{x}^{p}}A^{j} _{i} = \frac{\partial\bar{x}^{q}}{\partial x^{j}}\frac{\partial x^{i}}{\partial \bar{x}^{p}}A^{i} _{j} 
-          </men>
+          <md number="yes">
+           <mrow xml:id="eqn-sym_eqn2">  \bar{A}^{q} _{p} = \frac{\partial\bar{x}^{q}}{\partial x^{j}} \frac{\partial x^{i}}{\partial \bar{x}^{p}}A^{j} _{i} = \frac{\partial\bar{x}^{q}}{\partial x^{j}}\frac{\partial x^{i}}{\partial \bar{x}^{p}}A^{i} _{j} 
+          </mrow>
+          </md>
           from eqns. <xref ref="eqn-sym_eqn1"/> and <xref ref="eqn-sym_eqn2"/>,
-          <me>
+          <md>
             \because \quad \frac{\partial\bar{x}^{q}}{\partial x^{j}} \neq \frac{\partial x^{j}}{\partial \bar{x}^{q}}
-          </me>
-          <me>
+          </md>
+          <md>
            \frac{\partial x^{i}}{\partial \bar{x}^{p}} \neq \frac{\partial\bar{x}^{p}}{\partial x^{i}}
-          </me>
+          </md>
           Hence,
-          <me>
+          <md>
            \bar{A}^{p} _{q}  \neq \bar{A}^{q} _{p}.
-          </me>
+          </md>
           Thus the symmetric propeties are not preserved in contravariant and covariant of different systems.
         </p>
       </solution>
@@ -221,20 +229,16 @@
       <solution>
         <p>
         we have -
-        <me>
+        <md>
           \bar{A_{j}} = \frac{\partial x^{p}}{\partial \bar{x}^{j}}A_{p}
-        </me>
+        </md>
           Differentiating w. r. t. <m>\bar{x}^{k}</m> we get -
-          <me>
-            	\frac{\partial \bar{A_{j}}}{\bar{x}^{k}} = \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial A_{p}}{\partial \bar{x}^{k}} + \frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p} 
-          </me>
-          <me>
-            	= \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial A_{p}}{\partial x^{q}} \frac{\partial x_{q}}{\partial \bar{x}^{k}}+\frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p}
-          </me>
-          
-          <me>
-            = \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial x_{q}}{\partial \bar{x}^{k}} \frac{\partial A_{p}}{\partial x^{q}}+\frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p}
-          </me>
+          <md>
+            	\frac{\partial \bar{A_{j}}}{\bar{x}^{k}} = \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial A_{p}}{\partial \bar{x}^{k}} + \frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p}  \\
+              	= \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial A_{p}}{\partial x^{q}} \frac{\partial x_{q}}{\partial \bar{x}^{k}}+\frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p} \\
+                 = \frac{\partial x^{p}}{\partial \bar{x}^{j}}.\frac{\partial x_{q}}{\partial \bar{x}^{k}} \frac{\partial A_{p}}{\partial x^{q}}+\frac{\partial^{2} x^{p}}{\partial \bar{x}^{k} \partial \bar{x}^{j}}A_{p}
+          </md>
+         
           because of the presence of second term on the right <m>\frac{\partial A_{p}}{\partial x^{q}}</m> does not transform like a tensor.
         </p>
       </solution>
@@ -249,13 +253,13 @@
       <solution>
         <p>
         We have
-        <me>
+        <md>
           \bar{A}^{j} _{k} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{q}}{\partial \bar{x}^{k}} A^{p} _{q}
-        </me>
+        </md>
            put <m>j=k</m>, then
-           <me>
+           <md>
             \bar{A}^{j} _{j} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{q}}{\partial \bar{x}^{j}} A^{p} _{q} = \delta_{p}^{q}A^{p} _{q} = A^{p} _{p}.
-           </me>
+           </md>
            Thus <m>\bar{A}^{j} _{j} =  A^{p} _{p}</m> which means <m>A^{p} _{p}</m> must be an invarient.
         </p>
       </solution>
@@ -270,31 +274,25 @@
       <solution>
         <p>
            Let us consider <m>A^{p}_{r}</m> and <m>B^{qs}</m> are any tensors of rank two, then -
-           <me>
+           <md>
             \bar{A}^{j} _{k} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}} A^{p} _{r} 
-           </me>
+           </md>
            and 
-           <me>
+           <md>
              \bar{B}^{lm}= \frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}} B^{qs}
-           </me>
+           </md>
            multiplying them, we get -
-           <me>
+           <md>
            \bar{A}^{j} _{k}\bar{B}^{lm} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs}
-           </me>
+           </md>
             set <m>k=l,</m>	we get - 
-            <me>
-              \bar{A}^{j} _{k}\bar{B}^{km} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{k}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs}
-            </me>
-            <me>
-               = \frac{\partial\bar{x}^{j}}{\partial x^{p}} \delta_{q}^{r} \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs} 
-            </me>
-            <me>
-               = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{q}B^{qs} 
-            </me>
-            <me>
-              = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial\bar{x}^{m}}{\partial x^{s}} C^{ps}
-            </me>
-             which is a second rank tensor.
+            <md>
+              \bar{A}^{j} _{k}\bar{B}^{km} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{k}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs} \\
+                = \frac{\partial\bar{x}^{j}}{\partial x^{p}} \delta_{q}^{r} \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs} \\
+                  = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{q}B^{qs}  \\
+                    = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial\bar{x}^{m}}{\partial x^{s}} C^{ps}
+            </md>
+                        which is a second rank tensor.
         </p>
       </solution>
     </example>
@@ -310,27 +308,23 @@
         <p>
          Let us consider <m>A^{p}_{r}</m> and <m>B^{qs}_{t}</m> are any tensors of rank two and three, 
          respectively  then - 
-         <me>
+         <md>
           \bar{A}^{j} _{k} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}} A^{p} _{r}
-         </me>
+         </md>
           and 
-          <me>
+          <md>
             \bar{B}^{lm} _{n}= \frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}. \frac{\partial x^{t}}{\partial \bar{x}^{n}}B^{qs} _{t}
-          </me>
+          </md>
           multiplying, we get -
-          <me>
+          <md>
             \bar{A}^{j} _{k}\bar{B}^{lm} _{n} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}. \frac{\partial x^{t}}{\partial \bar{x}^{n}}A^{p} _{r}B^{qs} _{t}
-          </me>
+          </md>
           put <m>j=n</m>,
-          <me>
-             \bar{A}^{j} _{k}\bar{B}^{lm} _{j} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}. \frac{\partial x^{t}}{\partial \bar{x}^{j}}A^{p} _{r}B^{qs} _{t}
-          </me>
-          <me>
-            = \delta_{p}^{t} \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}} \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs} _{t} 
-          </me>
-          <me>
-             =\frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}A^{p} _{r}B^{qs} _{p}  = \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}} \frac{\partial\bar{x}^{m}}{\partial x^{s}}C^{qs} _{r}
-          </me>
+                  <md>
+             \bar{A}^{j} _{k}\bar{B}^{lm} _{j} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}  \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}. \frac{\partial x^{t}}{\partial \bar{x}^{j}}A^{p} _{r}B^{qs} _{t} \\
+              = \delta_{p}^{t} \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}} \frac{\partial\bar{x}^{m}}{\partial x^{s}} A^{p} _{r}B^{qs} _{t} \\
+               =\frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}}. \frac{\partial\bar{x}^{m}}{\partial x^{s}}A^{p} _{r}B^{qs} _{p}  = \frac{\partial x^{r}}{\partial \bar{x}^{k}}\frac{\partial\bar{x}^{l}}{\partial x^{q}} \frac{\partial\bar{x}^{m}}{\partial x^{s}}C^{qs} _{r}
+          </md>
            i.e., <m>A^{p} _{r}B^{qs} _{t}</m> is a tensor of rank three.
         </p>
       </solution>
@@ -348,15 +342,15 @@
           Since only indices <m>p</m> and <m>q</m> are involved, we shall prove that the results for <m>B^{pq}</m>. 
           If <m>B^{pq}</m> is symmetric then <m>B^{pq}=  B^{qp}</m>
           and 
-          <me>
+          <md>
              \bar{B}^{jk} =\frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial\bar{x}^{k}}{\partial x^{q}}B^{pq} = \frac{\partial\bar{x}^{k}}{\partial x^{q}}\frac{\partial\bar{x}^{j}}{\partial x^{p}}B^{qp} = \bar{B}^{kj}
-          </me>
+          </md>
           hence <m>B_{qp}</m> remains symmetric in the <m>\bar{x}^{i}</m> coordinate system. 
            If <m>B^{pq}</m> is skew - symmetric, then <m>B^{pq} = - B^{qp}</m>  
            and 
-           <me>
+           <md>
              \bar{B}^{jk} =\frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial\bar{x}^{k}}{\partial x^{q}}B^{pq} =- \frac{\partial\bar{x}^{k}}{\partial x^{q}}\frac{\partial\bar{x}^{j}}{\partial x^{p}}B^{qp} = -\bar{B}^{kj}
-           </me>
+           </md>
                 hence <m>B_{pq}</m> remains skew - symmetric in <m>\bar{x}^{i}</m> system.    
         </p>
       </solution>
@@ -371,17 +365,17 @@
     <solution>
       <p>
          If <m>\delta^{p}_{q}</m> is a mixed tensor it must transform as
-         <me>
+         <md>
            \bar{\delta}^{j}_{k} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial x^{q}}{\partial \bar{x}^{k}}\delta^{p}_{q} = \frac{\partial\bar{x}^{j}}{\partial x^{p}}\frac{\partial x^{p}}{\partial \bar{x}^{k}} = \frac{\partial\bar{x}^{j}}{\partial \bar{x}^{k}} = \delta^{j}_{k}.
-         </me>
+         </md>
         
-         <me>
+         <md>
           \because \quad \bar{\delta}^{j}_{k} = 
           \delta^{j}_{k} = 
           \begin{cases} 
            1,&amp; \text{if } j = k \\  0, &amp; \text{if } j \neq k 
            \end{cases}
-         </me>
+         </md>
          Therefore, <m>\delta^{p}_{q}</m> is a mixed tensor of rank two.
       </p>
     </solution>
@@ -395,9 +389,9 @@
     </statement>
     <solution>
       <p>
-        <me>
+        <md>
           \delta_{ii} = \delta_{11} +\delta_{22}+\delta_{33}= 3$.
-        </me>
+        </md>
       </p>
     </solution>
    </example>
@@ -413,9 +407,9 @@
         In <m>\delta_{ik}\omega_{ik}</m> both <m>i</m>  and <m>k</m> are dummy and they are to be 
         summed over from 1 to 3. As <m>\delta_{ik} = 1</m> only if <m>i = k</m> and <m>\delta_{ik} = 0</m> 
         for <m>i \neq k</m>. So only terms for <m>i=k = 1,2,3</m> will contribute and thus 
-      <me>
+      <md>
         \delta_{ik}\omega_{ik} = \omega_{kk}= \omega_{11}+\omega_{22}+\omega_{33}=\omega_{ii}.
-      </me>
+      </md>
       </p>
     </solution>
    </example>

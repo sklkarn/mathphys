@@ -18,25 +18,25 @@
 <meta name="robots" content="noindex, nofollow">
 </head>
 <body class="ignore-math">
-<h5 class="heading"><span class="type">Paragraph</span></h5>
+<h2 class="heading"><span class="type">Paragraph</span></h2>
 <div class="para logical">
 <div class="para"> We have,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
+\begin{gather}
 \frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0\tag{7.3.95}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">Let</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
+\begin{gather}
 u(r,\theta,z) =R(r)\Theta(\theta)Z(z) \tag{7.3.96}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">be the solution of eqn.<a href="sec_seventh-heateq.html#eqn-3D_laplcyl1" class="xref" data-knowl="./knowl/xref/eqn-3D_laplcyl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 7.3.95">(7.3.95)</a>. Hence,</div>
+<div class="para">be the solution of eqn.<a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl-2-2" class="xref" data-knowl="./knowl/xref/eqn-3D_laplcyl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 7.3.95">(7.3.95)</a>. Hence,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
+\begin{gather}
 \frac{1}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{1}{rR}\frac{\partial R}{\partial r}+\frac{1}{r^{2}\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =0\tag{7.3.97}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">As variables are separated, we may take -</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
@@ -46,27 +46,27 @@ u(r,\theta,z) =R(r)\Theta(\theta)Z(z) \tag{7.3.96}
 </div>
 <div class="para">or,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
-\frac{\partial^{2}Z}{\partial z^{2}}-\lambda^{2}Z =0 \quad \Rightarrow Z=Ae^{\lambda z}+Be^{-\lambda z}\tag{7.3.98}
-\end{equation}
+\begin{gather}
+\frac{\partial^{2}Z}{\partial z^{2}}-\lambda^{2}Z =0 \quad \Rightarrow Z=Ae^{\lambda z}+Be^{-\lambda z} \tag{7.3.98}
+\end{gather}
 </div>
 <div class="para">and</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
-\frac{r^{2}}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{r}{R}\frac{\partial R}{\partial r}+\lambda^{2}r^{2}=-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=\mu^{2}\tag{7.3.99}
-\end{equation}
+\begin{gather}
+\frac{r^{2}}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{r}{R}\frac{\partial R}{\partial r}+\lambda^{2}r^{2}=-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=\mu^{2} \tag{7.3.99}
+\end{gather}
 </div>
 <div class="para">also,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\mu^{2}\Theta =0 \quad \Rightarrow \Theta = C\cos \mu \theta +D\sin \mu\theta\tag{7.3.100}
-\end{equation}
+\begin{gather}
+\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\mu^{2}\Theta =0 \quad \Rightarrow \Theta = C\cos \mu \theta +D\sin \mu\theta \tag{7.3.100}
+\end{gather}
 </div>
 <div class="para">and</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
-r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}+(\lambda^{2}r^{2}-\mu^{2})R=0\tag{7.3.101}
-\end{equation}
+\begin{gather}
+r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}+(\lambda^{2}r^{2}-\mu^{2})R=0 \tag{7.3.101}
+\end{gather}
 </div>
 <div class="para">Now put <span class="process-math">\(\lambda  r=s \)</span> so that</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
@@ -80,7 +80,7 @@ r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}+(\lambd
 \frac{\partial^{2} }{\partial r^{2}} =\lambda^{2} \frac{\partial^{2} }{\partial s^{2}}
 \end{equation*}
 </div>
-<div class="para">therefore equation <a href="sec_seventh-heateq.html#eqn-3D_laplcyl7" class="xref" data-knowl="./knowl/xref/eqn-3D_laplcyl7.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 7.3.101">(7.3.101)</a> reduces to</div>
+<div class="para">therefore equation <a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl-2-10" class="xref" data-knowl="./knowl/xref/eqn-3D_laplcyl7.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 7.3.101">(7.3.101)</a> reduces to</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
 \begin{equation*}
 \frac{s^{2}}{\lambda^{2}}\lambda^{2}\frac{\partial^{2} R}{\partial s^{2}}+\frac{s}{\lambda}\lambda \frac{\partial R}{\partial s}+(s^{2}-\mu^{2})R =0
@@ -100,9 +100,9 @@ R=EJ_{\mu}(s)+FJ_{-\mu}(s)
 </div>
 <div class="para">or,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
+\begin{gather}
 R=EJ_{\mu}(\lambda r)+FJ_{-\mu}(\lambda r)\tag{7.3.102}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">since <span class="process-math">\(u(r,\theta,z)\)</span> be finite at <span class="process-math">\(r \to 0 \text{,}\)</span> we have</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
@@ -112,9 +112,9 @@ s=\lambda r =0 \Rightarrow  J_{-\mu} \to \infty
 </div>
 <div class="para">or,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
-\begin{equation}
+\begin{gather}
 \therefore  R= EJ_{\mu}(\lambda r)\tag{7.3.103}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">Hence,</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-3D_laplcyl1.html ./knowl/xref/eqn-3D_laplcyl7.html">
@@ -122,8 +122,8 @@ s=\lambda r =0 \Rightarrow  J_{-\mu} \to \infty
 u(r,\theta,z)  = (Ae^{\lambda z}+Be^{-\lambda z})(C\cos \mu \theta +D\sin \mu\theta)[EJ_{\mu}(\lambda r)]
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-3D_laplcyl-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-3D_laplcyl-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<span class="incontext"><a class="internal" href="sec_seventh-heateq.html#subsubsec-3D_laplcyl-2">in-context</a></span>
+<span class="incontext"><a class="internal" href="sec_seventh-heateq.html#subsubsec-3D_laplcyl-2">In Context</a></span>
 </body>
 </html>

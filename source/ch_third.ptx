@@ -51,9 +51,9 @@
   i.e., <m>\text{stress} = \frac{\vec{F}}{\vec{A}}</m>. Since division by a vector is undefined, 
   we express this relationship using a new mathematical entity called a <em>tensor</em> <m>\mathbf{T}</m>:
    
-<me>
+<md>
 \vec{F} = \mathbf{T} \cdot \vec{A}
-</me>
+</md>
   </p>
 <p>Here, the tensor <m>\mathbf{T}</m> (specifically a rank-2 tensor, or stress tensor) 
   relates two vectors and possesses at least two directions.</p>
@@ -69,15 +69,15 @@
   In an anisotropic medium, the acceleration, is not necessarily parallel to the applied force, 
   and the current flows in a direction different from that of electric field. 
   In such a sutuation the above equation can be generalized as -
-     <me>
+     <md>
        j_{x} = \sigma_{xx} E_{x} + \sigma_{xy} E_{y} + \sigma_{xz} E_{z},
-     </me>
-     <me>
+     </md>
+     <md>
        j_{y} = \sigma_{yx} E_{x} + \sigma_{yy} E_{y} + \sigma_{yz} E_{z},
-     </me>
-     <me>
+     </md>
+     <md>
       j_{z} = \sigma_{zx} E_{x} + \sigma_{zy} E_{y} + \sigma_{zz} E_{z} 
-     </me>
+     </md>
      where <m>\sigma_{ij} = (i,j = x,y,z)</m> are said to be the components of conductivity tensors 
      of the medium. Similar expression can be obtained for mass (or reciprocal mass) tensors of the 
      particle in the medium. The laws of physics which express the nature are independent upon the 
@@ -132,37 +132,40 @@
               <m>(\bar{x}^{1}{,} \bar{x}^{2}{,} \bar{x}^{3}{,} \cdots{,} \bar{x}^{n})</m> be coordinates of a 
               point in two different frames of  reference. Suppose there exists <m>n</m> independent relations 
               between the coordinates of the two systems as 
-              <me>
+              <md>
                 \bar{x}^{1} = \bar{x}^{1}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}),
-              </me>
-              <me>
+              </md>
+              <md>
                 \bar{x}^{2} = \bar{x}^{2}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}),
-              </me>
-              <me>
+              </md>
+              <md>
                 \vdots \hspace{2cm}  \vdots 
-              </me>
-              <me>
+              </md>
+              <md>
                 \bar{x}^{n} = \bar{x}^{n}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}) 
-              </me>
-              <mdn>
-                <mrow xml:id="eqn-tens1"> \therefore \quad 		\bar{x}^{i} \amp = \bar{x}^{i}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}) </mrow>
-                <mrow xml:id="eqn-tens2"> \text{also,}\quad {x}^{i} \amp = {x}^{i}(\bar{x}^{1}, \bar{x}^{2}, \bar{x}^{3}, \cdots, \bar{x}^{n}), </mrow>
-              </mdn>
+              </md>
+              <md number="yes">
+                <mrow xml:id="eqn-tens1"> \therefore \quad 		\bar{x}^{i}  = \bar{x}^{i}(x^{1}, x^{2}, x^{3}, \cdots, x^{n}) 
+                </mrow>
+                <mrow xml:id="eqn-tens2"> \text{also,}\quad {x}^{i}  = {x}^{i}(\bar{x}^{1}, \bar{x}^{2}, \bar{x}^{3}, \cdots, \bar{x}^{n}), 
+                </mrow>
+              </md>
               where <m>i = 1,2,3, \cdots n</m>.
               </p>
               <p>
                 The eqns. <xref ref="eqn-tens1"/>  and <xref ref="eqn-tens2"/> define a transformation of 
                 coordinates from one frame to another. Differentiating eqn. <xref ref="eqn-tens1"/>, we get -
-                <me>
+                <md>
                   \,d\bar{x}^{i} = \frac{\partial \bar{x}^{i} }{\partial x^{1}}\,dx^{1} 
                   + \frac{\partial \bar{x}^{i} }{\partial x^{2}}\,dx^{2} 
                   +\cdots +\frac{\partial \bar{x}^{i} }{\partial x^{n}}\,dx^{n} 
                   = \sum\limits_{j=1}^{n}\frac{\partial \bar{x}^{i} }{\partial x^{j}}\,dx^{j}
-                </me>
+                </md>
                 or, simply,
-                <men xml:id="eqn-tens3">
-                  \,d\bar{x}^{i} = \frac{\partial \bar{x}^{i} }{\partial x^{j}}\,dx^{j}
-                </men>
+                <md number="yes">
+                 <mrow xml:id="eqn-tens3">  \,d\bar{x}^{i} = \frac{\partial \bar{x}^{i} }{\partial x^{j}}\,dx^{j} 
+                  </mrow>
+                </md>
                Eqn. <xref ref="eqn-tens3"/> is a coordinate transformation equation. 
                 </p>
                 <p>

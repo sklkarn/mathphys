@@ -27,52 +27,57 @@
     The solution of differential equations with boundary value can easily be determined with 
     the help of integral transforms. The integral transform <m>F(s)</m> of a function 
     <m>f(x)</m> is defined as 
-    <me>
+    <md>
       \mathscr{F}\{f(x)\}=F(s) = \int\limits_{a}^{b}f(x)k(s,x)\,dx
-    </me>
+    </md>
    where <m>k(s,x)</m> is called a kernal of the function. For example, 
    </p>
-   <ol>
+
+   <p>
+     <ol>
     <li>
       <p>
         Fourier transform 
         </p>
-        <ol marker ="a.">
+        <p>
+           <ol marker ="a.">
           <li>
             <p>
               Fourier complex transform <m>k(s,x) = e^{-isx}</m>.
-              <me>
+              <md>
                 \mathscr{F}\{f(x)\}=F(s) = \int\limits_{-\infty}^{\infty}f(x) e^{-isx}\,dx
-              </me>
+              </md>
             </p>
           </li>
           <li>
             <p>
               Fourier sine transform <m>k(s,x) = \sin sx</m>. 
-              <me>
+              <md>
                 \mathscr{F}_{s}\{f(x)\}=F(s) = \int\limits_{0}^{\infty}f(x) \sin sx\,dx
-              </me>
+              </md>
             </p>
           </li>
           <li>
             <p>
                Fourier cosine transform <m>k(s,x) = \cos sx</m>.
-               <me>
+               <md>
                  \mathscr{F}_{c}\{f(x)\}=F(s) = \int\limits_{0}^{\infty}f(x) \cos sx\,dx
-               </me>
+               </md>
             </p>
           </li>
         </ol>
+            </p>
     </li>
     <li>
         <p>
            Laplace transform  <m>k(s,x) = e^{-sx}</m>.
-           <me>
+           <md>
             \mathscr{L}\{f(x)\}=F(s) = \int\limits_{0}^{\infty}f(x) e^{-sx}\,dx  
-           </me>
+           </md>
         </p>
       </li>
    </ol>
+      </p>
       <p>
         For python code visit <url href="https://docs.sympy.org/latest/modules/integrals/integrals.html"></url>
         </p>

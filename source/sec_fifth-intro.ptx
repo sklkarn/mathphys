@@ -35,9 +35,9 @@
            <p>
             and 
           <m>f(x)</m> is absolutely integrable. i.e., 
-          <me>
+          <md>
             \int\limits_{-T/2}^{T/2} |f(x)|\, dx \lt \infty, 
-          </me>
+          </md>
           or, a series must be convergent.
         </p>
       </li>
@@ -59,107 +59,107 @@ convergence in those cases.
   <p>
     <ol marker="i.">
       <li>
-         <me>
+         <md>
           \int\limits_{0}^{2\pi} \sin nx \, dx = 0.
-         </me>
+         </md>
       </li>
       <li>
-        <me>
+        <md>
           \int\limits_{0}^{2\pi} \cos nx \, dx = 0.
-        </me> 
+        </md> 
         </li>
         <li>
-          <me>
+          <md>
             \int\limits_{0}^{2\pi} \sin^{2} nx\, dx = \pi.
-          </me>
+          </md>
           </li>
           <li>
-            <me>
+            <md>
               \int\limits_{0}^{2\pi} \cos nx \,dx = \pi.
-            </me>
+            </md>
             </li>
             <li>
-              <me>
+              <md>
                 \int\limits_{0}^{2\pi} \sin nx .\sin mx\, dx = 0.
-              </me>
+              </md>
               </li>
               <li>
-                <me>
+                <md>
                   \int\limits_{0}^{2\pi} \cos nx .\cos mx\, dx = 0.
-                </me>
+                </md>
                 </li>
                 <li>
-                  <me>
+                  <md>
                     \int\limits_{0}^{2\pi} \sin nx .\cos mx\, dx = 0.
-                  </me>
+                  </md>
                   </li>
                   <li>
-                    <me>
+                    <md>
                       \int\limits_{0}^{2\pi} \sin nx .\cos nx\, dx = 0
-                    </me>
+                    </md>
                     </li>
                     <li>
-                      <me>
+                      <md>
                         \sin n\pi = 0.
-                      </me>
+                      </md>
                       </li>
                       <li>
-                       <me>
+                       <md>
                         \cos n\pi = (-1)^{n}, \quad \text{where n is any integer}.
-                       </me>   
+                       </md>   
                         </li>
                         <li>
-                          <me>
+                          <md>
                             u v\, dx = u v_{1}-u' v_{2}+u''v_{3}-\cdots
-                          </me>
+                          </md>
                           where <m>u' = \frac{\,du}{\,dx}, u'' = \frac{\,d^{2}u}{\,dx^{2}}, \cdots;</m> 
                           <m>v_{1}=\int v\, dx, v_{2}= \int v_{1}\,dx, \cdots</m>.
                           </li>    
                           <li>
-                           <me>
+                           <md>
                             \int e^{ax} \cos bx\, dx = \frac{e^{ax}}{a^{2}+b^{2}}(a\cos bx+b\sin bx)
-                           </me>
+                           </md>
                             </li> 
                             <li>
-                              <me>
+                              <md>
                                 \int e^{ax} \sin bx\, dx = \frac{e^{ax}}{a^{2}+b^{2}}(a\sin bx-b\cos bx)
-                              </me>
+                              </md>
                               </li>  
                               <li>
-                                <me>
+                                <md>
                                   \int\limits_{-\pi}^{\pi} \sin nx .\sin mx\, dx 
-                                </me>
-                                <me>
+                                </md>
+                                <md>
                                   = \begin{cases} =0, \quad m=0 =\pi \delta_{mn}, \quad m\neq 0 \end{cases}
-                                </me>
+                                </md>
                                 </li> 
                                 <li>
-                                  <me>
+                                  <md>
                                     \int\limits_{-\pi}^{\pi} \sin nx .\cos mx\, dx = 0.
-                                  </me>
+                                  </md>
                                   </li>   
                                   <li>
-                                    <me>
+                                    <md>
                                       \int\limits_{-\pi}^{\pi} \cos nx .\cos mx\, dx 
-                                      = \begin{cases} =2\pi, \quad m==n=0\\ 
+                                      = \begin{cases} =2\pi, \quad m=n=0\\ 
                                       =\pi \delta_{mn}, \quad m\neq 0 
                                       \end{cases}
-                                    </me>
+                                    </md>
                                     </li>      
                                     <li>
-                                      <me>
+                                      <md>
                                         \sin A\sin B = \frac{1}{2}\left[\cos (A-B) - \cos(A+B)\right];
-                                      </me>
+                                      </md>
                                       </li>    
                                       <li>
-                                        <me>
+                                        <md>
                                           \cos A\cos B = \frac{1}{2}\left[\cos (A-B) + \cos(A+B)\right]; 
-                                        </me>
+                                        </md>
                                         </li>
                                         <li>
-                                          <me>
+                                          <md>
                                             \sin A\cos B = \frac{1}{2}\left[\sin (A-B) + \sin (A+B)\right].
-                                          </me>
+                                          </md>
                                           </li>
     </ol>
      </p>
@@ -171,60 +171,57 @@ convergence in those cases.
       <title>Determination of Fourier Coefficients</title>
       <p>
         The Fourier series representation is given by
-        <men xml:id="eqn-fourier1">
-          	f(x) = \frac{a_{o}}{2} + \sum\limits_{n=1}^{\infty}\left[a_{n}\cos nx + b_{n}\sin nx\right]
-        </men>
+        <md number="yes">
+          <mrow xml:id="eqn-fourier1"> 	f(x) = \frac{a_{o}}{2} + \sum\limits_{n=1}^{\infty}\left[a_{n}\cos nx + b_{n}\sin nx\right] 
+             </mrow>
+        </md>
 
         <ol>
           <li>
             <p>
               To find <m>a_{o}</m>: Integrate equation <xref ref="eqn-fourier1"/> 
               from <m>x=0</m> to <m>2\pi</m>, we get - 
-              <me>
-                \int\limits_{0}^{2\pi}f(x)\,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi}\,dx + a_{1}\int\limits_{0}^{2\pi} \cos x\,dx + \cdots + a_{n}\int\limits_{0}^{2\pi} \cos nx\,dx 
-              </me>
-              <me>
-                + \cdots+b_{1}\int\limits_{0}^{2\pi} \sin x\,dx  + \cdots + b_{n}\int\limits_{0}^{2\pi} \sin nx\,dx + \cdots
-              </me>
-              <me>
-                	=\frac{a_{o}}{2}\left[x\right]^{2\pi}_{0}+0+0 +\cdots.+ 0+0+ \cdots =\frac{a_{o}}{2}.2\pi =  a_{o}\pi
-              </me>
-              <men xml:id="eqn-fourier2">
-                \therefore  a_{o} = \frac{1}{\pi}\int\limits_{0}^{2\pi}f(x)\,dx.
-              </men>			
+              <md>
+                \int\limits_{0}^{2\pi}f(x)\,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi}\,dx + a_{1}\int\limits_{0}^{2\pi} \cos x\,dx + \cdots + a_{n}\int\limits_{0}^{2\pi} \cos nx\,dx  \\
+                 + \cdots+b_{1}\int\limits_{0}^{2\pi} \sin x\,dx  + \cdots + b_{n}\int\limits_{0}^{2\pi} \sin nx\,dx + \cdots \\
+                 =\frac{a_{o}}{2}\left[x\right]^{2\pi}_{0}+0+0 +\cdots.+ 0+0+ \cdots =\frac{a_{o}}{2}.2\pi =  a_{o}\pi
+              </md>
+             
+              <md number="yes">
+                <mrow xml:id="eqn-fourier2"> \therefore  a_{o} = \frac{1}{\pi}\int\limits_{0}^{2\pi}f(x)\,dx. 
+                   </mrow>
+              </md>			
             </p>
           </li>
           <li>
             <p>
               To find <m>a_{n}</m>:	Multiply equation, <xref ref="eqn-fourier1"/> by 
               <m>\cos nx</m> and integrate from <m>x=0</m> to <m>2\pi</m>, we get -
-              <me>
-                \int\limits_{0}^{2\pi} f(x)\cos nx \,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi} \cos nx \,dx + \cdots 
-              </me>
-              <me>
-                + a_{n}\int\limits_{0}^{2\pi} \cos^{2} nx \,dx + \cdots + b_{n}\int\limits_{0}^{2\pi} \sin nx .\cos nx \,dx + \cdots
-              </me>
-              <me>
-                =0+\cdots + a_{n}\int\limits_{0}^{2\pi} \cos^{2} nx \,dx + 0+ \cdots = a_{n}\pi
-              </me>
-              <men xml:id="eqn-fourier3">
-                 \therefore \quad a_{n}= \frac{1}{\pi}\int\limits_{0}^{2\pi} f(x)\cos nx \,dx.
-              </men>
+              <md>
+                \int\limits_{0}^{2\pi} f(x)\cos nx \,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi} \cos nx \,dx + \cdots \\
+                  + a_{n}\int\limits_{0}^{2\pi} \cos^{2} nx \,dx + \cdots + b_{n}\int\limits_{0}^{2\pi} \sin nx .\cos nx \,dx + \cdots  \\
+                   =0+\cdots + a_{n}\int\limits_{0}^{2\pi} \cos^{2} nx \,dx + 0+ \cdots = a_{n}\pi
+              </md>
+             
+              <md number="yes">
+                <mrow xml:id="eqn-fourier3"> \therefore \quad a_{n}= \frac{1}{\pi}\int\limits_{0}^{2\pi} f(x)\cos nx \,dx. 
+                   </mrow>
+              </md>
             </p>
           </li>
           <li>
             <p>
               To find <m>b_{n}</m>: Multiply equation <xref ref="eqn-fourier1"/> 
               by <m>\sin nx</m> and integrate it from <m>x=0</m> to <m>2\pi</m>, we get - 
-              <me>
-              \int\limits_{0}^{2\pi} f(x)\sin nx \,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi} \sin nx \,dx + \cdots + a_{n}\int\limits_{0}^{2\pi} \cos nx.\sin nx \,dx + \cdots  
-              </me>
-              <me>
+              <md>
+              \int\limits_{0}^{2\pi} f(x)\sin nx \,dx = \frac{a_{o}}{2}\int\limits_{0}^{2\pi} \sin nx \,dx + \cdots + a_{n}\int\limits_{0}^{2\pi} \cos nx.\sin nx \,dx + \cdots   \\
                 + b_{n}\int\limits_{0}^{2\pi} \sin^{2} nx \,dx + \cdots =b_{n}\int\limits_{0}^{2\pi} \sin^{2} nx \,dx  = b_{n}\pi
-              </me>
-              <men xml:id="eqn-fourier4">
-                \therefore \quad b_{n}= \frac{1}{\pi}\int\limits_{0}^{2\pi} f(x)\sin nx \,dx
-              </men>
+              </md>
+           
+              <md number="yes">
+               <mrow xml:id="eqn-fourier4">  \therefore \quad b_{n}= \frac{1}{\pi}\int\limits_{0}^{2\pi} f(x)\sin nx \,dx 
+                </mrow>
+              </md>
             </p>
           </li>
         </ol>

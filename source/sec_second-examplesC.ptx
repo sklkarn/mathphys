@@ -16,21 +16,21 @@
       Let us assume that there exist two distinct eigen values <m>\lambda_{1}</m> 
       and <m>\lambda_{2}</m> corresponding to a given eigen vector <m>X</m> of a 
       square matrix <m>A</m>. Then, we have 
-      <me>
+      <md>
         AX=\lambda_{1}X,   \quad    AX=\lambda_{2}X
-      </me>
+      </md>
       on subtracting, we get -
-      <me>
+      <md>
         (\lambda_{1}-\lambda_{2})X=0
-      </me>
+      </md>
       as,
-      <me>
+      <md>
         (\lambda_{1}-\lambda_{2}) \neq 0
-      </me>
+      </md>
       hence,
-      <me>
+      <md>
          X=0 
-      </me>
+      </md>
       This is a contradiction that <m>X</m> is a non - zero vector. Hence corresponding to 
       an eigen vector <m>X</m> there is only one eigen value of the square matrix <m>A</m>. 
       Again, if <m>\lambda</m> be the eigen value of <m>A</m>, then the corresponding 
@@ -54,30 +54,32 @@
     <p>
       Let <m>A</m> be an orthogonal matrix. Hence  <m>A^{'}A=AA^{'}=I</m>.  
       Now, from a characteristic equation, we have 
-      <men xml:id="eqn-eigen2">
-        AX=\lambda X 
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-eigen2">  AX=\lambda X 
+         </mrow>
+      </md>
       on taking the transpose on both sides of eqn. <xref ref="eqn-eigen2"/>, we get -
-      <men xml:id="eqn-eigen3">
-        (AX)' =(\lambda X)'
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-eigen3">  (AX)' =(\lambda X)'
+        </mrow>
+      </md>
       on multiplying eqns. <xref ref="eqn-eigen2"/> and <xref ref="eqn-eigen3"/>, we get -
       <md>
-        <mrow> (AX)' (AX) \amp =(\lambda X)' (\lambda X)</mrow>
-        <mrow> \text{or,} \quad (X' A')(AX) \amp =\lambda^{2} X' X  </mrow>
-        <mrow> \text{or,} \quad X'(A' A)X \amp =\lambda^{2} X' X </mrow>
-        <mrow>  \text{or,} \quad X' X \amp =\lambda^{2} X' X </mrow>
-        <mrow> \text{or,} \quad (1-\lambda^{2})X' X \amp = 0 </mrow>
+         (AX)' (AX)  =(\lambda X)' (\lambda X)\\
+         \text{or,} \quad (X' A')(AX)  =\lambda^{2} X' X  \\
+         \text{or,} \quad X'(A' A)X  =\lambda^{2} X' X \\
+         \text{or,} \quad X' X =\lambda^{2} X' X \\
+        \text{or,} \quad (1-\lambda^{2})X' X  = 0 
       </md>
       Since <m>X</m> is an eigen vector, <m>X \neq 0</m> and consequently <m>X' X \neq 0</m>. 
       Hence, we get -
-      <me>
+      <md>
         (1-\lambda^{2}) = 0	
-      </me>
+      </md>
       or,
-      <me>
+      <md>
         \lambda = \pm 1. \hspace{5pt}     proved.
-      </me>
+      </md>
     </p>
   </solution>
 </example>
@@ -91,53 +93,57 @@
       <solution>
         <p>
           Let <m>A</m> be a unitary matrix. Hence	
-          <men xml:id="eqn-eigen4">
-            A^{\dagger}A = AA^{\dagger} =I  
-          </men>
+          <md number="yes">
+           <mrow xml:id="eqn-eigen4"> A^{\dagger}A = AA^{\dagger} =I  
+             </mrow>
+          </md>
           If <m>\lambda</m> be an eigen value of the matrix <m>A</m> and <m>X</m> is its 
           eigen vector then from characteristic equation 
-          <men xml:id="eqn-eigen5">
-            AX=\lambda X 
-          </men>
+          <md number="yes">
+          <mrow xml:id="eqn-eigen5">   AX=\lambda X 
+            </mrow>
+          </md>
           on taking the transpose conjugate of eqn. <xref ref="eqn-eigen5"/>, we get -
-          <me>
+          <md>
             (AX)^{\dagger}=(\lambda X)^{\dagger}
-          </me>
+          </md>
           or, 
-          <men xml:id="eqn-eigen6">
-            X^{\dagger}A^{\dagger}= \bar{\lambda}X^{\dagger}  
-          </men>
+          <md number="yes">
+          <mrow xml:id="eqn-eigen6">   X^{\dagger}A^{\dagger}= \bar{\lambda}X^{\dagger}  
+             </mrow>
+          </md>
           on multiplying eqns. <xref ref="eqn-eigen5"/> and <xref ref="eqn-eigen6"/>, we get -
-          <me>
+          <md>
             (X^{\dagger}A^{\dagger})(AX)= (\bar{\lambda}X^{\dagger})(\lambda X)
-          </me>
+          </md>
           or,
-          <me>
+          <md>
              X^{\dagger}(A^{\dagger}A)X= (\lambda\bar{\lambda})(X^{\dagger} X)
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             X^{\dagger}X = (\lambda\bar{\lambda})(X^{\dagger} X)
-          </me>
-          <men xml:id="eqn-eigen7">
-           (1-\lambda\bar{\lambda})X^{\dagger} X =0    
-          </men>
+          </md>
+          <md number="yes">
+          <mrow xml:id="eqn-eigen7">  (1-\lambda\bar{\lambda})X^{\dagger} X =0    
+           </mrow>
+          </md>
           Since <m>X</m> is an eigen vector, it is a non - zero vector. 
           Hence, <m>X^{\dagger} X \neq 0</m>. 
           Therefore, frome eqn. <xref ref="eqn-eigen7"/>, we get - 
-          <me>
+          <md>
             1-\lambda\bar{\lambda} = 0
-          </me>
-          <me>
+          </md>
+          <md>
             \Rightarrow \lambda\bar{\lambda} = 1
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             |\lambda|^{2} = 1
-          </me>
-          <me>
+          </md>
+          <md>
             \therefore  \vert\lambda \vert = 1 \hspace{3pt} proved.
-          </me>
+          </md>
         </p>
       </solution>
     </example>
@@ -146,21 +152,21 @@
       <statement>
         <p>
            Find the eigen values and eigen vector for the matrix,
-           <me>
+           <md>
             A=\begin{pmatrix} 
             3 &amp; 1\\2 &amp; 2 
             \end{pmatrix}
-           </me>
+           </md>
         </p>
       </statement>
       <solution>
         <p>
           To find the eigen value, the secular equation is given by 
-          <me>
+          <md>
             \vert A-\lambda I\vert=0
-          </me>
+          </md>
           That is,
-          <me>
+          <md>
             \begin{vmatrix}
             \begin{pmatrix} 
             3 &amp; 1\\2 &amp; 2 
@@ -168,56 +174,56 @@
              1 &amp; 0\\0 &amp; 1 
              \end{pmatrix}
              \end{vmatrix}  = 0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \begin{vmatrix} 
             3-\lambda &amp; 1\\ 2 &amp; 2-\lambda 
             \end{vmatrix} =0
-          </me>
+          </md>
           <md>
-            <mrow>  or, (3-\lambda)(2-\lambda)-2 \amp  = 0</mrow>
-            <mrow> or, \quad 6-2\lambda -3 \lambda + \lambda^{2} \amp =0</mrow>
-            <mrow>or,  \lambda^{2} -5\lambda +4  \amp =0</mrow>
-            <mrow> or, (\lambda -1)(\lambda -4)  \amp =0 </mrow>
-            <mrow> \Rightarrow  \lambda \amp = 1, 4 </mrow>
+              or, (3-\lambda)(2-\lambda)-2   = 0\\
+             or, \quad 6-2\lambda -3 \lambda + \lambda^{2} =0\\
+           or,  \lambda^{2} -5\lambda +4   =0\\
+            or, (\lambda -1)(\lambda -4)   =0 \\
+            \Rightarrow  \lambda  = 1, 4 
           </md>
           Hence the eigen values are <m>\lambda_{1} = 1</m>, and <m>\lambda_{2} = 4</m>. 
         </p>
         <p>
           The eigen vector associated with <m>\lambda_{1}</m> is given by 
-          <me>(A-\lambda I)X =0</me>.
+          <md>(A-\lambda I)X =0</md>.
           i.e.,
-          <me>
+          <md>
             \begin{bmatrix} 
             3-1 &amp; 1\\2 &amp; 2-1 
             \end{bmatrix} \begin{bmatrix} 
             x_{1}\\x_{2} 
             \end{bmatrix} = \begin{bmatrix} 
             0\\0 \end{bmatrix} \quad  \text{for}\quad  \lambda = 1
-          </me>
-          <me>
+          </md>
+          <md>
             \text{or,}  \quad \begin{bmatrix} 
             2 &amp; 1\\2 &amp; 1 
             \end{bmatrix} \begin{bmatrix} 
             x_{1}\\x_{2} 
             \end{bmatrix} = \begin{bmatrix} 
             0\\0  \end{bmatrix} 
-          </me>
+          </md>
           This gives 
-          <me>
+          <md>
             2x_{1} + x_{2} = 0 \Rightarrow x_{1} = -x_{2}/2
-          </me>
+          </md>
           and 
-          <me>
+          <md>
             2x_{1} + x_{2} = 0 \Rightarrow x_{1} = -x_{2}/2
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \frac{x_{1}}{1} = -\frac{x_{2}}{2} = k_{1} \quad \text{(say)}
-          </me>
+          </md>
           Hence the required eigen vector corresponding to the eigen value <m>\lambda_{1} = 1</m>, is 
-          <me>
+          <md>
             X= \begin{bmatrix} 
             x_{1}\\x_{2} 
             \end{bmatrix} = \begin{bmatrix} 
@@ -225,7 +231,7 @@
             \end{bmatrix}  = \begin{bmatrix} 
             1\\-2 
             \end{bmatrix}
-          </me>
+          </md>
           by choosing <m>k_{1}=1</m>. 
           </p>
           <p>Similarly, eigen vector for eigen value <m>\lambda_{2} =4</m> can also be found.</p>
@@ -236,63 +242,63 @@
       <statement>
         <p>
           Find the eigen values and associated eigen vector for the matrix 
-          <me>
+          <md>
            A = \begin{bmatrix} 
            2 &amp; -1 &amp; 1\\-1 &amp; 2 &amp; -1\\1 &amp; -1 &amp; 2 
            \end{bmatrix} 
-          </me>
+          </md>
         </p>
       </statement>
       <solution>
         <p>
           We know that the secular equation is <m>|A-\lambda I|=0,</m> i.e.,
-          <me>
+          <md>
            \begin{vmatrix} 
             2-\lambda &amp; -1 &amp; 1 \\ 
             -1 &amp; 2-\lambda &amp; -1 \\ 
             1 &amp; -1 &amp; 2-\lambda 
             \end{vmatrix} =0 
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             (2-\lambda)[(2-\lambda)(2-\lambda)-1]-1[-1+1(2-\lambda)] +1[1-(2-\lambda)]=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             (2-\lambda)[(4-4\lambda + \lambda^{2}-1]-1[-1+2-\lambda] +1[1-2+\lambda]=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             (2-\lambda)[ \lambda^{2}-4\lambda +3]-(1-\lambda) +(\lambda -1)=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             2 \lambda^{2}- \lambda^{3}-8\lambda +4 \lambda^{2}+6 - 3 \lambda-1+\lambda +\lambda -1=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             6 \lambda^{2}- \lambda^{3}-9\lambda +4=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \lambda^{3}- 6 \lambda^{2}+ 9\lambda - 4=0
-          </me>
+          </md>
           Now from zero method, <m>\lambda = 1</m> satisfies the above equation. 
           Hence we can write the above equation as 
-          <me>
+          <md>
             \lambda^{3}- \lambda^{2} -5\lambda^{2}+ 5\lambda +4\lambda - 4=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \lambda^{2}(\lambda-1)-5\lambda (\lambda-1) + 4(\lambda-1)=0
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             (\lambda-1)(\lambda^{2}-5\lambda + 4)=0\quad \Rightarrow \lambda = 1,1,4
-          </me>
+          </md>
           Hence the eigen values are <m>\lambda_{1} = 1</m>,  and <m>\lambda_{2} = 4</m>. 
           The eigen vector associated with <m>\lambda_{1} = 1</m> is given by <m>(A-\lambda I)X = 0</m>, i.e.,
-          <me>
+          <md>
             \begin{bmatrix} 
             1 &amp; -1 &amp; 1 \\ -1 &amp; 1 &amp; -1 \\ 1 &amp; -1 &amp; 1 
             \end{bmatrix}  \begin{bmatrix} 
@@ -300,41 +306,41 @@
             \end{bmatrix} = \begin{bmatrix} 
             0\\0\\0 
             \end{bmatrix}
-          </me>
+          </md>
            this gives 
-           <me>
+           <md>
             x_{1} - x_{2}+x_{3}=0
-           </me>
+           </md>
            or,
-           <me>
+           <md>
             -x_{1} + x_{2} - x_{3}=0  
-           </me>
+           </md>
            and 
-           <me>
+           <md>
             x_{1} - x_{2}+x_{3}=0
-           </me>
+           </md>
            on solving these, we get -
         </p>
         
         <p>
           On solving these we get -
-          <me>
+          <md>
             \frac{x_{1}}{1-1} = \frac{x_{2}}{-1+1} =\frac{x_{3}}{1-1} = k_{1}  \quad	 \text{(say)}
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \frac{x_{1}}{0} = \frac{x_{2}}{0} =\frac{x_{3}}{0} = k_{1}	
-          </me>
+          </md>
           Hence the required eigen vector corresponding to the eigen value <m>\lambda_{1}=1</m>, is 
-          <me>
+          <md>
             X_{1} = \begin{bmatrix} 
             x_{1}\\x_{2}\\x_{3} 
             \end{bmatrix}=\begin{bmatrix} 
             0\\0\\0 
             \end{bmatrix}.
-          </me>
+          </md>
           The eigen vector corresponding to the root, <m>\lambda_{2}=4</m> is given by
-          <me>
+          <md>
             \begin{bmatrix} 
             2-4 &amp; -1 &amp; 1 \\ -1 &amp; 2-4 &amp; -1 \\ 1 &amp; -1 &amp; 2-4 
             \end{bmatrix} 
@@ -343,9 +349,9 @@
             \end{bmatrix}=\begin{bmatrix} 
             0\\0\\0 
             \end{bmatrix}.
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \begin{bmatrix} 
             -2 &amp; -1 &amp; 1 \\ -1 &amp; -2 &amp; -1 \\ 1 &amp; -1 &amp; -2 
             \end{bmatrix} 
@@ -354,29 +360,28 @@
             \end{bmatrix}=\begin{bmatrix} 
             0\\0\\0 
             \end{bmatrix}
-          </me>
+          </md>
           This gives 
           <md>
-            <mrow> -2x_{1} - x_{2}+x_{3}\amp =0 </mrow>
-            <mrow>or, -x_{1} -2 x_{2} - x_{3} \amp =0</mrow>
-            <mrow>and x_{1} - x_{2}-2x_{3} \amp =0</mrow>
+           or, -x_{1} -2 x_{2} - x_{3}  =0\\
+           and x_{1} - x_{2}-2x_{3}  =0
           </md>
           On solving these equations, we get -
-          <me>
+          <md>
             \frac{x_{1}}{4-1} = \frac{x_{2}}{-1-2} =\frac{x_{3}}{+1+2} = k_{2} \quad \text{(say)}
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \frac{x_{1}}{3} = \frac{x_{2}}{-3} =\frac{x_{3}}{3} = k_{2}
-          </me>
+          </md>
           Hence an eigen vector corresponding to the eigen value, <m>\lambda_{2}=4</m>  will be 
-          <me>
+          <md>
             X_{2} = \begin{bmatrix} 
             x_{1}\\x_{2}\\x_{3} 
             \end{bmatrix}=3k_{2}\begin{bmatrix} 
             1\\-1\\1 
             \end{bmatrix}.
-          </me>
+          </md>
           </p>
       </solution>
     </example>
@@ -386,33 +391,33 @@
       <statement>
         <p>
           Find the eigen values and eigen vectors of the given Hermitian matrix 
-          <me>
+          <md>
             A = \begin{bmatrix} 
             		0 &amp; 1 &amp; 1 \\ 1 &amp; 0 &amp; 1 \\ 1 &amp; 1 &amp; 0 
                 		\end{bmatrix}.
-          </me>
+          </md>
         </p>
       </statement>
       <solution>
         <p>
           The characteristic equation is <m>|A-\lambda I| = 0</m>, i.e.,
-          <me>
+          <md>
             \begin{vmatrix} 
              -\lambda &amp; 1 &amp; 1 \\1 &amp; -\lambda &amp; 1 \\ 1 &amp; 1 &amp; -\lambda 
               \end{vmatrix} = 0
-          </me>
-          <md>
-            <mrow> or, -\lambda(\lambda^{2}-1) +1(+\lambda)+1(1+\lambda)\amp =0 </mrow>
-            <mrow> or, -\lambda(\lambda+1)(\lambda -1)+2(\lambda+1)\amp =0 </mrow>
-            <mrow>or, (\lambda+1)[-\lambda(\lambda -1)+2] \amp =0 </mrow>
-            <mrow>or, (\lambda+1)[-\lambda^{2}+\lambda +2] \amp =0 </mrow>
           </md>
-          <me>
+          <md>
+             or, -\lambda(\lambda^{2}-1) +1(+\lambda)+1(1+\lambda) =0 \\
+           or, -\lambda(\lambda+1)(\lambda -1)+2(\lambda+1) =0 \\
+           or, (\lambda+1)[-\lambda(\lambda -1)+2]  =0 \\
+            or, (\lambda+1)[-\lambda^{2}+\lambda +2]  =0 
+          </md>
+          <md>
             or, \lambda  =-1,-1,2 
-          </me>
+          </md>
           The eigen vector corresponding to eigen value <m>\lambda_{1}=-1</m> is given by <m>(A-\lambda I)X = 0</m>. 
          
-           <me>
+           <md>
             \begin{bmatrix} 
             	1 &amp; 1 &amp; 1 \\ 
               1 &amp; 1 &amp; 1 \\ 
@@ -422,25 +427,25 @@
                 \end{bmatrix} = \begin{bmatrix} 
                 	0 \\ 0 \\ 0 
                   \end{bmatrix}
-              </me>
+              </md>
           <md>
-            <mrow> or, x_{1} + x_{2}+ x_{3} \amp =0</mrow>
-            <mrow> or, x_{1} + x_{2} + x_{3}\amp =0</mrow>
-            <mrow>and, x_{1} + x_{2} + x_{3} \amp =0</mrow>
+            or, x_{1} + x_{2}+ x_{3}  =0\\
+            or, x_{1} + x_{2} + x_{3} =0\\
+            and, x_{1} + x_{2} + x_{3}  =0
           </md>
           on solving these we get -
-          <me>
+          <md>
             \frac{x_{1}}{0} = \frac{x_{2}}{0} = \frac{x_{3}}{0} = k_{1} \quad \text{(say)}
-          </me>
-          <me>
+          </md>
+          <md>
             \therefore  \quad  X_{1} = \begin{bmatrix} 
             	x_{1} \\ x_{2} \\ x_{3} 
               \end{bmatrix} = \begin{bmatrix} 
               	0 \\ 0 \\ 0 
                 \end{bmatrix}
-          </me>
+          </md>
           The eigen vector corresponding to eigen value <m>\lambda_{2}=2</m> is given by 
-          <me>
+          <md>
             \begin{bmatrix} 
             	-2 &amp; 1 &amp; 1 \\ 1 &amp; -2 &amp; 1 \\ 1 &amp; 1 &amp; -2 
               \end{bmatrix}	
@@ -449,23 +454,23 @@
                 \end{bmatrix} = \begin{bmatrix} 
                 	0 \\ 0 \\ 0 
                   \end{bmatrix}
-          </me>
+          </md>
          
           <md>
-            <mrow>or,  -2x_{1} + x_{2}+ x_{3}\amp =0</mrow>
-            <mrow>or, x_{1} -2x_{2} + x_{3} \amp =0 </mrow>
-            <mrow> or, x_{1} + x_{2}-2x_{3}\amp =0 </mrow>
+            or,  -2x_{1} + x_{2}+ x_{3} =0\\
+           or, x_{1} -2x_{2} + x_{3}  =0 \\
+            or, x_{1} + x_{2}-2x_{3} =0 
           </md>
           on solving these we get -
-          <me>
+          <md>
             \frac{x_{1}}{4-1} = \frac{x_{2}}{1+2} = \frac{x_{3}}{1+2} = k_{2} \quad   \text{(say)}
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             \frac{x_{1}}{3} = \frac{x_{2}}{3} = \frac{x_{3}}{3} = k_{2}
-          </me>
+          </md>
           or,
-          <me>
+          <md>
             X_{1}=\begin{bmatrix} 
             	x_{1} \\ x_{2} \\ x_{3} 
               \end{bmatrix} = \begin{bmatrix} 
@@ -473,22 +478,22 @@
                 \end{bmatrix}   = 3k_{2} \begin{bmatrix} 
                 	1 \\ 1 \\ 1 
                   \end{bmatrix}
-          </me>
+          </md>
            where <m>k_{2}</m> may have any value. For <m>3k_{2}=1</m>, We have <m>X_{2}=(1,1,1)</m>. 
            Since the matrix is Hermitian, we have -
-           <me>
+           <md>
             X \cdot X^{\dagger} = \begin{bmatrix} 
             1 &amp; 1 &amp; 1 
             \end{bmatrix}	 \begin{bmatrix} 
             	1\\1\\1 
               \end{bmatrix} = [1+1+1] = 3 
-              </me>
+              </md>
            <m>\therefore</m> Normalized eigen vector corresponding to <m>\lambda_{2}=2</m> is  
-           <me>
+           <md>
               \hat{X}= \frac{X}{\parallel X \parallel} = \frac{1}{\sqrt{3}} \begin{bmatrix} 
                   1\\1\\1 
                       \end{bmatrix}.
-           </me>
+           </md>
         </p>
       </solution>
     </example> 
@@ -499,41 +504,39 @@
       <statement>
         <p>
           Find the eigen values and eigen vectors of 
-          <me>
+          <md>
             A=\begin{bmatrix} 
             \cos\theta &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta 
             \end{bmatrix}
-          </me>
+          </md>
         </p>
       </statement>
       <solution>
         <p>
          The characteristic equation is <m>|A-\lambda I| = 0</m>
          or,
-         <me>
+         <md>
           \begin{bmatrix} 
           \cos\theta - \lambda &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta -\lambda 
           \end{bmatrix}=0
-         </me>
-         <md>
-          <mrow>or, (\cos\theta - \lambda)^{2}+\sin^{2}\theta  \amp =0 </mrow>
-          <mrow>or, \cos^{2}\theta - 2\lambda\cos\theta)+\lambda^{2}+\sin^{2}\theta \amp =0</mrow>
-          <mrow>or, 1-2\lambda \cos\theta+\lambda^{2} \amp =0</mrow>
-          <mrow>or, \lambda^{2}-2\lambda \cos\theta +1 \amp =0 </mrow>
          </md>
-         <me>
-           or, \lambda  = \frac{+2\cos\theta \pm \sqrt{4\cos^{2}\theta -4}}{2.1}  
-         </me>
-         <me>
-          = \cos\theta \pm i\sin\theta = e^{i\theta}\cdot e^{-i\theta} 
-         </me>
-         
-         <me>
+         <md>
+          or, (\cos\theta - \lambda)^{2}+\sin^{2}\theta   =0 \\
+          or, \cos^{2}\theta - 2\lambda\cos\theta)+\lambda^{2}+\sin^{2}\theta  =0\\
+         or, 1-2\lambda \cos\theta+\lambda^{2}  =0\\
+         or, \lambda^{2}-2\lambda \cos\theta +1  =0 
+         </md>
+         <md>
+           or, \lambda  = \frac{+2\cos\theta \pm \sqrt{4\cos^{2}\theta -4}}{2.1}  \\
+             = \cos\theta \pm i\sin\theta = e^{i\theta}\cdot e^{-i\theta} 
+         </md>
+                 
+         <md>
           \therefore  \quad   \lambda_{1}=e^{i\theta}\quad  \text{and}\quad  \lambda_{2}=e^{-i\theta}
-         </me>
+         </md>
          The eigen vector corresponding to eigen value <m>\lambda_{1}=e^{i\theta}</m> is given by 
          <m>(A-\lambda I)X=0</m>, i.e.,
-         <me>
+         <md>
           \begin{bmatrix} 
           \cos\theta - e^{i\theta} &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta -e^{i\theta} 
           \end{bmatrix} \begin{bmatrix} 
@@ -541,9 +544,9 @@
           \end{bmatrix} = \begin{bmatrix} 
           0\\0 
           \end{bmatrix}
-         </me>
+         </md>
          or,
-         <me>
+         <md>
           \begin{bmatrix} 
           \cos\theta - \cos\theta - i\sin\theta &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta - \cos\theta - i\sin\theta 
           \end{bmatrix} \begin{bmatrix} 
@@ -551,9 +554,9 @@
           \end{bmatrix} = \begin{bmatrix} 
           0\\0 
           \end{bmatrix}
-         </me>
+         </md>
          or,
-         <me>
+         <md>
           \begin{bmatrix} 
           - i\sin\theta &amp; -\sin\theta \\  \sin\theta  &amp; - i\sin\theta 
           \end{bmatrix} \begin{bmatrix} 
@@ -561,26 +564,28 @@
           \end{bmatrix} = \begin{bmatrix} 
           0\\0 
           \end{bmatrix}
-         </me>
-         <me>
+         </md>
+         <md>
           or, \hspace{3pt} -ix_{1}\sin\theta - x_{2}\sin\theta =0 \quad \Rightarrow x_{1}=ix_{2} 
-         </me>
-         <me>
+         </md>
+         <md>
           and \hspace{6pt} x_{1}\sin\theta -ix_{2}\sin\theta =0 \quad \Rightarrow x_{1}=ix_{2}.
-         </me>
+         </md>
          Putting <m>x_{2}=c_{1}</m> gives <m>x_{1}=ic_{1}</m>.
          Hence,
-         <men xml:id="eqn-eig_mat3">
-          X_{1}=c_{1}\begin{bmatrix} 
+         <md number="yes">
+          <mrow xml:id="eqn-eig_mat3"> X_{1}=c_{1}\begin{bmatrix} 
           i\\1 
           \end{bmatrix}, 
-         </men>
+           </mrow>
+         </md>
          similarly,
-         <men xml:id="eqn-eig_mat4">
-          X_{2}=c_{1}\begin{bmatrix} 
+         <md number="yes">
+         <mrow xml:id="eqn-eig_mat4">  X_{2}=c_{1}\begin{bmatrix} 
           -i\\1 
-          \end{bmatrix} \quad \text{for}\quad \lambda_{2}=e^{i\theta}
-         </men>
+          \end{bmatrix} \quad \text{for}\quad \lambda_{2}=e^{i\theta} 
+           </mrow>
+         </md>
         </p>
       </solution>
     </example>
@@ -589,56 +594,56 @@
       <statement>
         <p>
           Prove that
-          <me>
+          <md>
             \begin{bmatrix} 
             \cos\theta  &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta 
             \end{bmatrix}^{n}=\begin{bmatrix} 
             \cos n\theta  &amp; -\sin n\theta \\  \sin n\theta  &amp; \cos n\theta 
             \end{bmatrix}
-          </me>
+          </md>
           
         </p>
       </statement>
       <solution>
         <p>
           Let,
-          <me>
+          <md>
             A = \begin{bmatrix} 
             \cos\theta  &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta 
             \end{bmatrix}
-          </me>
+          </md>
           The characteristic equation is <m>|A-\lambda I|=0</m>, which gives the eigen values 
           <m>\lambda_{1} = e^{i\theta},</m>  <m>\lambda_{2} = e^{-i\theta}</m>. 
           The corresponding eigen vector associated with <m>\lambda_{1} = e^{i\theta}</m> 
            and <m>\lambda_{2} = e^{-i\theta}</m> are given by 
-           <me>
+           <md>
             X_{1}= \begin{bmatrix} 
             		i\\1 
                 \end{bmatrix}, 
-           </me>
+           </md>
            and 
-           <me>
+           <md>
             X_{2}= \begin{bmatrix} 
             		1\\i 
                 \end{bmatrix}
-           </me>
+           </md>
            by setting <m>c_{1}=1</m> in eqns. <xref ref="eqn-eig_mat3"/> and <xref ref="eqn-eig_mat4"/>.
            Now a matrix that diagonalize <m>A</m> is 
-           <me>
+           <md>
             P = \begin{bmatrix} 
             	      X_{1} &amp; X_{2}  
                     \end{bmatrix}	= \begin{bmatrix} 
                     i &amp; 1 \\ 1 &amp; i 
                     \end{bmatrix}
-           </me>
+           </md>
            and 
-           <me>
+           <md>
             P^{-1} =\frac{adj P}{|P|} =-\frac{1}{2}\begin{bmatrix} 
             	      i &amp; -1 \\ -1 &amp; i  
                     \end{bmatrix}
-           </me>
+           </md>
            Hence a diagonal matrix is <m>D =P^{-1}AP</m>
-           <me> or, \quad
+           <md> or, \quad
             D = -\frac{1}{2} \begin{bmatrix} 
             	      i &amp; -1 \\ -1 &amp; i  
                     \end{bmatrix} \begin{bmatrix} 
@@ -646,25 +651,24 @@
                     \end{bmatrix} \begin{bmatrix} 
                     	      i &amp; 1 \\ 1 &amp; i  
                             \end{bmatrix} 
-           </me>
-           <me>
+           </md>
+           <md>
             =\begin{bmatrix} 
             	      e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta}  
                     \end{bmatrix}
-           </me>
-           <me>
+           </md>
+           <md>
             \therefore    D^{n}=  \begin{bmatrix} 
             	      e^{in\theta} &amp; 0 \\ 0 &amp; e^{-in\theta}  
                     \end{bmatrix}
-           </me>
+           </md>
            But,
-           <me>
-            D^{n} =  (P^{-1}AP)^{n} = (P^{-1}AP)(P^{-1}AP)  \cdots (P^{-1}AP)
-           </me>
-           <me>
+           <md>
+            D^{n} =  (P^{-1}AP)^{n} = (P^{-1}AP)(P^{-1}AP)  \cdots (P^{-1}AP) \\
             = P^{-1}A^{n}P \Rightarrow  A^{n}=PD^{n}P^{-1}
-           </me>
-           <me>
+           </md>
+        
+           <md>
             \therefore A^{n} = -\frac{1}{2}\begin{bmatrix} 
             	      i &amp; 1 \\ 1 &amp; i  
                     \end{bmatrix} \begin{bmatrix} 
@@ -672,15 +676,15 @@
                      \end{bmatrix} \begin{bmatrix} 
                      	      i &amp; -1 \\ -1 &amp; i  
                             \end{bmatrix}
-           </me>
+           </md>
            or,
-           <me>
+           <md>
             \begin{bmatrix} 
             \cos\theta  &amp; -\sin\theta \\  \sin\theta  &amp; \cos\theta 
             \end{bmatrix}^{n} = \begin{bmatrix} 
             \cos n\theta  &amp; -\sin n \theta \\  \sin n\theta  &amp; \cos n\theta 
             \end{bmatrix}
-           </me>
+           </md>
             </p>
       </solution>
     </example>
@@ -690,20 +694,20 @@
         <p>
            Examine whether the transformation is orthogonal and find its inverse.
            <md>
-            <mrow>  y_{1}\amp  = \frac{1}{\sqrt{2}}x_{1} + \frac{1}{\sqrt{2}}x_{3}, </mrow>
-            <mrow> y_{2}  \amp = x_{2}, </mrow>
-            <mrow>and \quad y_{3}  \amp = -\frac{1}{\sqrt{2}}x_{1} + \frac{1}{\sqrt{2}}x_{3}</mrow>
+              y_{1}   = \frac{1}{\sqrt{2}}x_{1} + \frac{1}{\sqrt{2}}x_{3}, \\
+             y_{2}    = x_{2}, \\
+           and \quad y_{3}   = -\frac{1}{\sqrt{2}}x_{1} + \frac{1}{\sqrt{2}}x_{3}
            </md>           
         </p>
       </statement>
       <solution>
         <p>
           This set of equations is equivalent to the single matrix equation  
-          <me>
+          <md>
             Y=AX
-          </me>
+          </md>
           i.e.,
-          <me>
+          <md>
             \begin{bmatrix} 
 	       y_{1} \\  y_{2} \\  y_{3} 
 	       \end{bmatrix} = \begin{bmatrix}
@@ -713,10 +717,10 @@
 	       \end{bmatrix} \begin{bmatrix}
 	       x_{1} \\  x_{2} \\  x_{3} 
 	       \end{bmatrix} 
-          </me>
+          </md>
            For orthogonal matrix <m>A^{t}A = I</m>, 
            or, 
-           <me>
+           <md>
             \begin{bmatrix}
 	       \frac{1}{\sqrt{2}} &amp; 0 &amp; -\frac{1}{\sqrt{2}} \\ 
          0 &amp; 1 &amp; 0 \\ 
@@ -730,9 +734,9 @@
          0 &amp; 1 &amp; 0 \\ 
          0 &amp; 0 &amp; 1
 	       \end{bmatrix} I 
-           </me>
+           </md>
            Now, <m>X= A^{-1}Y</m> where <m>A^{-1} = \frac{A^{ct}}{|A|}.</m>. Hence,
-           <me>
+           <md>
             \begin{bmatrix}
 	       x_{1} \\  x_{2} \\ x_{3} 
 	       \end{bmatrix} = \begin{bmatrix}
@@ -742,18 +746,18 @@
 	       \end{bmatrix} \begin{bmatrix}
 	       y_{1} \\  y_{2} \\  y_{3} 
 	       \end{bmatrix}
-           </me>
+           </md>
            Thus the inverse transformation equation is
-           <me>
+           <md>
              x_{1} =  \frac{1}{\sqrt{2}}y_{1} -	\frac{1}{\sqrt{2}}y_{3},
-           </me>
-           <me>
+           </md>
+           <md>
             x_{2} =  y_{2},
-           </me>
+           </md>
            and 
-           <me>
+           <md>
             x_{3} =  \frac{1}{\sqrt{2}}y_{1} +	\frac{1}{\sqrt{2}}y_{3}
-           </me>
+           </md>
         </p>
       </solution>
     </example>
@@ -784,30 +788,28 @@
             <li>
               Since <m>C</m> is unitary, let <m>M = C^{-1}AC = C^{\dagger}AC</m> for Hermitian matrix, 
               we have <m>M^{\dagger} = M</m>, i.e., 
-              <me>
-                \left[C^{\dagger}AC\right]^{\dagger} = \left[(C^{\dagger}AC)^{*}\right]^{t} = \left[C^{\dagger *}A^{*}C^{*}\right]^{t}
-              </me>
-              <me>
+              <md>
+                \left[C^{\dagger}AC\right]^{\dagger} = \left[(C^{\dagger}AC)^{*}\right]^{t} = \left[C^{\dagger *}A^{*}C^{*}\right]^{t} \\
                  = \left[C^{'}A^{*}C^{*}\right]^{'} = C^{*'}A^{*^{'}}C^{''} = C^{\dagger} A^{\dagger} C = C^{-1}AC = M.
-              </me>
-              <m>\therefore  C^{-1}AC</m> is Hermitian matrix.
+              </md>
+                         <m>\therefore  C^{-1}AC</m> is Hermitian matrix.
             </li>
             <li>
-              Let <me>
+              Let <md>
                 M= C^{-1}DC = C^{\dagger}DC
-              </me>
+              </md>
               taking conjugate, we have 
-              <me>
+              <md>
                 M^{*}= \left[C^{\dagger}DC\right]^{*} = C^{\dagger *}D^{*}C^{*} = C^{t}D^{*}C^{*}
-              </me>
+              </md>
               taking transpose, we get -
-              <me>
+              <md>
                 \left(M^{*}\right)^{t} =  M^{\dagger}= \left[C^{t}D^{*}C^{*}\right]^{t} = C^{*t}D^{*t}C^{*t} = C^{\dagger}D^{\dagger}C
-              </me>
+              </md>
               Now,
-              <me>
+              <md>
                 M^{\dagger} M = (C^{\dagger}D^{\dagger}C)(C^{\dagger}DC) = C^{\dagger}D^{\dagger}C C^{\dagger}DC = C^{\dagger}D^{\dagger}DC = C^{\dagger}C = I 
-              </me> 
+              </md> 
               <m>\therefore  C^{-1}DC</m>	is unitary.
               </li>
               <li>

@@ -1,0 +1,40 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/book25/mathphys/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/book25/mathphys/assets
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /home/sk/Desktop/book25/mathphys/output/web.
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/book25/mathphys/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/book25/mathphys/assets
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 8.4.4
+INFO    : Downloading Runestone Services, version 8.4.4
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /home/sk/Desktop/book25/mathphys/source/main.ptx to HTML in /tmp/ptx-29cotpfz
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : * PTX:INFO:   checking all deprecated elements.
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-29cotpfz
+INFO    : Removing temporary directory /tmp/ptx-7zvloed5
+INFO    : 
+Finished build for target web. Run `pretext view web` to see the results.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 

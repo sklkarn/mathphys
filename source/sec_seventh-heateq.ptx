@@ -17,59 +17,65 @@
     Now, consider a volume <m>V</m> of the body enclosed by the boundary surface <m>S</m>, 
     as shown in figure <xref ref="fig-fig78"/>. Then the amount of heat leaving the body per unit time 
     is given by 
-    <men xml:id="eqn-heat_eqn1">
-      -\frac{\partial Q}{\partial t}=\iint\limits_{s}\vec{v}\cdot \hat{n}\,ds
-    </men>
+    <md number="yes" >
+     <mrow xml:id="eqn-heat_eqn1"> -\frac{\partial Q}{\partial t}=\iint\limits_{s}\vec{v}\cdot \hat{n}\,ds
+        </mrow>
+    </md>
     
   
     But from Gauss's Divergence Theorem,  we have 
-    <me>
+    <md>
       \iint\limits_{s}\vec{v}\cdot \hat{n}\,ds =\iiint\limits_{V}div\,\vec{v}\,dV
-    </me>
+    </md>
 
 where <m>V</m> is the volume enclosed by surface S. 
-<me>
+<md>
   =  \iiint\limits_{V}\vec{\nabla}\cdot\vec{v}\,dV =\iiint\limits_{V}\vec{\nabla}\cdot\left(-k \vec{\nabla} u\right)\,dV 
-</me>
-<men xml:id="eqn-heat_eqn2">
-   =-k\iiint\limits_{V}\vec{\nabla}\cdot\vec{\nabla} u\,dV = -k\iiint\limits_{V}\nabla^{2}u\,dV 
-</men>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-heat_eqn2">  =-k\iiint\limits_{V}\vec{\nabla}\cdot\vec{\nabla} u\,dV = -k\iiint\limits_{V}\nabla^{2}u\,dV 
+     </mrow>
+</md>
     </p>
    <p>
     Now if <m> \rho</m> be the density of the body, <m>c</m> be the specific heat 
     capacity, then the total heat <m>Q</m> contained in the body is given by 
-    <men xml:id="eqn-heat_eqn3">
-      	Q=\iiint\limits_{V}c\rho u\,dV  
-    </men>
+    <md number="yes">
+      <mrow xml:id="eqn-heat_eqn3"> 	Q=\iiint\limits_{V}c\rho u\,dV  
+         </mrow>
+    </md>
     <m>[\because\quad Q = mc\theta =V\rho c \theta ] </m> here <m>\theta</m> = temperature, <m>u</m>]
 
 so the rate of decrease of <m>Q</m> is given by
-<men xml:id="eqn-heat_eqn4">
-  -\frac{\partial Q}{\partial t}=-\iiint\limits_{V}c\rho \frac{\partial u}{\partial t}\,dV
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-heat_eqn4"> -\frac{\partial Q}{\partial t}=-\iiint\limits_{V}c\rho \frac{\partial u}{\partial t}\,dV
+    </mrow>
+</md>
 
 This must be equal to the amount of heat leaving the body in unit time, i.e., 
-<me>
+<md>
   -\iiint\limits_{V}c\rho \frac{\partial u}{\partial t}\,dV = -k \iiint\limits_{V}\nabla^{2}u\,dV
-</me>
+</md>
 or,
-<men xml:id="eqn-heat_eqn5">
-  \iiint\limits_{V}\left[c\rho \frac{\partial u}{\partial t}-k\nabla^{2}u\right]\,dV=0
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-heat_eqn5"> \iiint\limits_{V}\left[c\rho \frac{\partial u}{\partial t}-k\nabla^{2}u\right]\,dV=0 
+     </mrow>
+</md>
  	
 Since the surface <m>S</m> is arbitrary, the volume enclosed by surface <m>\,dS</m> is 
 <m>\,dV\neq 0</m>.Thus the integrands must be zero. i.e., 
-<me>
+<md>
   c\rho \frac{\partial u}{\partial t}= k\nabla^{2}u
-</me>
+</md>
 
 	or, 	
-  <me>
+  <md>
     \frac{\partial u}{\partial t}=\frac{k}{c\rho} \nabla^{2}u
-  </me>
-<men xml:id="eqn-heat_eqn6">
-  \therefore \quad \frac{\partial u}{\partial t} =h^{2}\nabla^{2}u
-</men>
+  </md>
+<md number="yes">
+<mrow xml:id="eqn-heat_eqn6">   \therefore \quad \frac{\partial u}{\partial t} =h^{2}\nabla^{2}u
+  </mrow>
+</md>
 	
 This equation is known as heat equation. The quantity <m>h^{2}</m> is known 
 as diffusivity of the solid, and is defined as the ratio of thermal conductivity 
@@ -81,13 +87,14 @@ and heat capacity of solid per unit volume.
           <p>
             If there is no heat flow in <m>z</m>- direction (or temperature of the body 
             is independent of <m>z</m>), then 
-            <me>
+            <md>
               \frac{\partial^{2}u}{\partial z^{2}}=0
-            </me>
+            </md>
             and heat equation 
-            <men xml:id="eqn-heat_eqn7">
-             \frac{1}{h^{2}} \frac{\partial u}{\partial t}= \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}} 
-            </men>
+            <md number="yes">
+            <mrow xml:id="eqn-heat_eqn7">  \frac{1}{h^{2}} \frac{\partial u}{\partial t}= \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}} 
+              </mrow>
+            </md>
             is known as heat equation for two - dimensional flow parallel to <m>xy</m> plane.
           </p>
         </li>
@@ -95,9 +102,10 @@ and heat capacity of solid per unit volume.
           <p>
             If the flow of heat is only along <m>x</m>- axis, the heat equation reduces 
             to 
-            <men xml:id="eqn-heat_eqn8">
-              \frac{1}{h^{2}} \frac{\partial u}{\partial t}= \frac{\partial^{2}u}{\partial x^{2}} 
-            </men>
+            <md number="yes">
+             <mrow xml:id="eqn-heat_eqn8">  \frac{1}{h^{2}} \frac{\partial u}{\partial t}= \frac{\partial^{2}u}{\partial x^{2}} 
+               </mrow>
+            </md>
            and is known as the heat equation for one - dimensional flow.
           </p>
         </li>
@@ -105,13 +113,14 @@ and heat capacity of solid per unit volume.
           <p>
             When the temperature does not change with time (or <m>u</m> is independent 
             of time) then 
-            <me>
+            <md>
               \frac{\partial u}{\partial t} =0
-            </me>
+            </md>
             and equation <xref ref="eqn-heat_eqn6"/> reduces to 	
-            <men xml:id="eqn-heat_eqn9">
-              \nabla^{2}u=0
-            </men>
+            <md number="yes">
+            <mrow xml:id="eqn-heat_eqn9">   \nabla^{2}u=0
+              </mrow>
+            </md>
             and is known as heat equation for steady - state <idx><h>steady-state 
             equation </h></idx> flow, which is a famous Laplace's Equation.
           </p>
@@ -157,9 +166,10 @@ respect to time.
       ends are maintained at temperature zero, and the initial temperature to be 
       given as <m>f(x)</m> as shown in figure <xref ref="fig-fig79"/>. If one end of the bar is fixed at the origin and distances 
       along the bar are denoted by <m>x</m>, then we have 
-      <men xml:id="eqn-1Dheat_0ed1">
-        \frac{\partial u}{\partial t} =h^{2}\frac{\partial^{2}u}{\partial x^{2}}	
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-1Dheat_0ed1"> \frac{\partial u}{\partial t} =h^{2}\frac{\partial^{2}u}{\partial x^{2}}	
+         </mrow>
+      </md>
       </p>
       <figure xml:id="fig-fig79">
     <caption></caption>
@@ -169,65 +179,71 @@ respect to time.
         The boundary conditions are <m>u(0,t)=0=u(\lambda,t) </m>	for 
         <m>t\geq 0 </m>  and the initial condition <m>u(x,0) =f(x)</m> for 
         <m>0 \lt x \lt \lambda</m>. Let us assume that 	
-        <men xml:id="eqn-1Dheat_0ed2">
-          u(x,t) = X(x)T(t)
-        </men>
+        <md number="yes">
+         <mrow xml:id="eqn-1Dheat_0ed2">  u(x,t) = X(x)T(t)
+           </mrow>
+        </md>
  
 be the solution of equation <xref ref="eqn-1Dheat_0ed1"/>.
 Hence equation <xref ref="eqn-1Dheat_0ed1"/> becomes -
-<men xml:id="eqn-1Dheat_0ed3">
-  \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\lambda^{2}  \quad \text{(say)}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_0ed3"> \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\lambda^{2}  \quad \text{(say)}
+    </mrow>
+</md>
 or,
-<me>
+<md>
   \frac{1}{h^{2}T}\frac{\partial T}{\partial t}= -\lambda^{2} \Rightarrow T =Ce^{-\lambda^{2}h^{2}t} 
-</me>
+</md>
 and 
-<me>
+<md>
   \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} = -\lambda^{2} \Rightarrow X=A\cos\lambda x+B\sin\lambda x 
-</me>
+</md>
 
 Therefore, solution <xref ref="eqn-1Dheat_0ed2"/> becomes
-<men xml:id="eqn-1Dheat_0ed4">
-  u(x,t) = (A\cos\lambda x+B\sin\lambda x)Ce^{-\lambda^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_0ed4"> u(x,t) = (A\cos\lambda x+B\sin\lambda x)Ce^{-\lambda^{2}h^{2}t}
+     </mrow>
+</md>
         </p>
         <p>
           But, 
-          <me>
+          <md>
             u(0,t)=0=A\cdot Ce^{-\lambda^{2}h^{2}t} \Rightarrow A=0 \quad \because C \neq 0 
-          </me>
+          </md>
       again, 
-      <me>
+      <md>
         u(\lambda,t) =0= B\sin\lambda \lambda)Ce^{-\lambda^{2}h^{2}t}
-      </me>
+      </md>
 			
 As <m>B</m> should not be zero, <m>\sin\lambda \lambda =0 =\sin n\pi</m>. Or,
-<me>
+<md>
   \lambda = \frac{n\pi}{\lambda}, \quad  n=1,2,3,\cdots 
-</me>
+</md>
 
 putting <m>A</m> and <m>\lambda </m> in equation,<xref ref="eqn-1Dheat_0ed4"/>, we get- 
-<me>
+<md>
   u(x,t)=B\sin\frac{n\pi x}{\lambda} Ce^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} = A_{n}\sin\frac{n\pi x}{\lambda}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}}
-</me>
+</md>
 put <m>[BC=A_{n}].</m>
           </p>
           <p>
             summing over for all values of <m>n</m>, this eqn. becomes 
-            <men xml:id="eqn-1Dheat_0ed5">
-              u(x,t) = \sum\limits_{n=1}^{\infty} A_{n}\sin\frac{n\pi x}{\lambda}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} 
-            </men>
+            <md number="yes">
+            <mrow xml:id="eqn-1Dheat_0ed5">   u(x,t) = \sum\limits_{n=1}^{\infty} A_{n}\sin\frac{n\pi x}{\lambda}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} 
+               </mrow>
+            </md>
             	
 also, <m>u(x,0) =f(x),</m>  we have 
-<men xml:id="eqn-1Dheat_0ed6">
-  	f(x) = \sum\limits_{n=1}^{\infty} A_{n}\sin\frac{n\pi x}{\lambda}
-</men>
+<md number="yes">
+  	<mrow xml:id="eqn-1Dheat_0ed6"> f(x) = \sum\limits_{n=1}^{\infty} A_{n}\sin\frac{n\pi x}{\lambda}
+       </mrow>
+</md>
 
 which is Fourier sine series with 
-<men xml:id="eqn-1Dheat_0ed7">
-  A_{n} = \frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\sin\frac{n\pi x}{l}\,dx	 
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_0ed7"> A_{n} = \frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\sin\frac{n\pi x}{l}\,dx	
+    </mrow> 
+</md>
             </p>
   </subsubsection>
 
@@ -238,72 +254,80 @@ which is Fourier sine series with
    <m>\frac{\partial u}{\partial x}=0	</m> at <m>x=0</m>  and <m>\lambda</m>	[for <m>t\geq 0 </m>].
 and <m>u=f(x)</m>	at <m>t=0</m>	[for <m>0 \lt x \lt \lambda</m>].
 Then solution of equation <xref ref="eqn-1Dheat_0ed1"/> becomes
-<men xml:id="eqn-1Dheat_inslbar2">
-  u=(A\cos\lambda x+B\sin\lambda x)Ce^{-\lambda^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar2"> u=(A\cos\lambda x+B\sin\lambda x)Ce^{-\lambda^{2}h^{2}t}
+     </mrow>
+</md>
 or,
-<men xml:id="eqn-1Dheat_inslbar3">
-  \frac{\partial u}{\partial x}=\left(-A\lambda\sin\lambda x+ B\lambda\cos\lambda x\right)Ce^{-\lambda^{2}h^{2}t}	
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar3"> \frac{\partial u}{\partial x}=\left(-A\lambda\sin\lambda x+ B\lambda\cos\lambda x\right)Ce^{-\lambda^{2}h^{2}t}	
+     </mrow>
+</md>
 
 Putting <m>\frac{\partial u}{\partial x}=0</m> at <m>x=0</m> in equation 
 <xref ref="eqn-1Dheat_inslbar3"/>, we get -
-<me>
+<md>
    0=B\lambda Ce^{-\lambda^{2}h^{2}t}
-</me>
+</md>
 
 		or, <m>B=0 </m>, since, <m>C\neq 0{,} \lambda \neq 0</m>. 
 Therefore, equation <xref ref="eqn-1Dheat_inslbar2"/> becomes 
-<men xml:id="eqn-1Dheat_inslbar4">
-  u=A\cos\lambda x\cdot Ce^{-\lambda^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar4"> u=A\cos\lambda x\cdot Ce^{-\lambda^{2}h^{2}t}
+     </mrow>
+</md>
 or,
-<men xml:id="eqn-1Dheat_inslbar5">
-  \frac{\partial u}{\partial x}=-A\lambda\sin\lambda x\cdot Ce^{-\lambda^{2}h^{2}t} 
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar5"> \frac{\partial u}{\partial x}=-A\lambda\sin\lambda x\cdot Ce^{-\lambda^{2}h^{2}t} 
+     </mrow>
+</md>
     </p>
     <p>
       Putting <m>\frac{\partial u}{\partial x}=0</m> at <m>x=\lambda </m>  
       in equation <xref ref="eqn-1Dheat_inslbar5"/>, we get - 
-      <me>
+      <md>
         0=-AC\lambda\sin\lambda\lambda e^{-\lambda^{2}h^{2}t}
-      </me>
+      </md>
       or,
-      <me>
+      <md>
       \sin\lambda\lambda =0 =\sin n\pi \quad	[\text{since,}\quad  A, C \neq 0 ]  
-      </me>
+      </md>
       or,
-      <me>
+      <md>
         \lambda = \frac{n\pi}{\lambda}, 
-      </me>
+      </md>
       where <m> n=1,2,3,\cdots</m>.
  
 Hence the general solution of equation <xref ref="eqn-1Dheat_0ed1"/> becomes - 
-<me>
+<md>
   u=AC\cos\frac{n\pi x}{\lambda}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} =B_{n}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} \cos\frac{n\pi x}{\lambda}   
-</me>
+</md>
 		put <m>AC= B_{n} </m>.] 
 		
 However, for the given boundary conditions the above solution satisfies all the 
 values of <m>n</m> including zero.  Hence the solution of equation <xref ref="eqn-1Dheat_0ed1"/> 
 is given by 
-<men xml:id="eqn-1Dheat_inslbar6">
-  u=B_{o}+\sum\limits_{n=1}^{\infty}B_{n}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} \cos\frac{n\pi x}{\lambda}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar6"> u=B_{o}+\sum\limits_{n=1}^{\infty}B_{n}e^{-n^{2}\pi^{2}h^{2}t/\lambda^{2}} \cos\frac{n\pi x}{\lambda}
+     </mrow>
+</md>
 Now,
-<men xml:id="eqn-1Dheat_inslbar7">
-  f(x) = u(x,0) = B_{o}+\sum\limits_{n=1}^{\infty} B_{n} \cos\frac{n\pi x}{\lambda}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_inslbar7">  f(x) = u(x,0) = B_{o}+\sum\limits_{n=1}^{\infty} B_{n} \cos\frac{n\pi x}{\lambda}
+    </mrow>
+</md>
 
 
 from which we can find, 	
-<men xml:id="eqn-1Dheat_inslbar8">
-  	B_{n}=\frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\cos\frac{n\pi x}{\lambda}\,dx
-</men>
+<md number="yes">
+  	<mrow xml:id="eqn-1Dheat_inslbar8"> B_{n}=\frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\cos\frac{n\pi x}{\lambda}\,dx 
+       </mrow>
+</md>
 and 
-<men xml:id="eqn-1Dheat_inslbar9">
-   B_{o}=\frac{1}{\lambda}\int\limits_{0}^{\lambda}f(x)\,dx
-</men>
+<md number="yes">
+   <mrow xml:id="eqn-1Dheat_inslbar9"> B_{o}=\frac{1}{\lambda}\int\limits_{0}^{\lambda}f(x)\,dx 
+    </mrow>
+</md>
       </p>
 </subsubsection>
 
@@ -314,56 +338,65 @@ and
     <m>x=0</m> is kept at temperature zero, while the face <m>x=\lambda</m> is kept at 
     constatn temperature <m>u_{o}</m> for <m>t \gt 0</m>, then the boundary conditions 
     of the problem becomes
-    <men xml:id="eqn-1Dheat_u01">
-      \left.\begin{aligned}	
+    <md number="yes">
+     <mrow xml:id="eqn-1Dheat_u01"> \left.\begin{aligned}	
 		u(0,t) = 0\\
 		u(\lambda,t) = u_{o}
-	\end{aligned}\right\} \text{ for all }\quad t
-    </men>
+	\end{aligned}\right\] \text{ for all }\quad t 
+   </mrow>
+    </md>
     and 
-  <men xml:id="eqn-1Dheat_u02">
-    	u(x,0)=f(x)  \quad (say)
-  </men>
+  <md number="yes">
+   <mrow xml:id="eqn-1Dheat_u02">  	u(x,0)=f(x)  \quad (say)
+     </mrow>
+  </md>
   
 			   
 The equation of heat flow is given by 
-<men xml:id="eqn-1Dheat_u03">
-  \frac{\partial u}{\partial t} =h^{2}\frac{\partial^{2}u}{\partial x^{2}}		
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u03"> \frac{\partial u}{\partial t} =h^{2}\frac{\partial^{2}u}{\partial x^{2}}		
+     </mrow>
+</md>
 
 Let the solution of equation <xref ref="eqn-1Dheat_u03"/> be
-<men xml:id="eqn-1Dheat_u04">
-  u(x,t) = X(x)T(t)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u04"> u(x,t) = X(x)T(t) 
+     </mrow>
+</md>
 or,
-<me>
+<md>
   \frac{\partial u}{\partial t} =X\frac{\partial T}{\partial t} 		
-</me>
+</md>
 and 
-<me>
+<md>
   \frac{\partial^{2}u}{\partial x^{2}}=T\frac{\partial^{2}X}{\partial x^{2}} 
-</me>
+</md>
 	
 Substituting these in equation <xref ref="eqn-1Dheat_u03"/>, we get -
-<men xml:id="eqn-1Dheat_u05">
-  \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\alpha^{2}  \quad  (say)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u05"> \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\alpha^{2}  \quad  (say) 
+     </mrow>
+</md>
 Hence,
-<men xml:id="eqn-1Dheat_u06">
- \frac{\partial T}{\partial t} =-\alpha^{2}h^{2}T  \quad \Rightarrow T =Ae^{-\alpha^{2}h^{2}t} 
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-1Dheat_u06"> \frac{\partial T}{\partial t} =-\alpha^{2}h^{2}T  \quad \Rightarrow T =Ae^{-\alpha^{2}h^{2}t} 
+   </mrow>
+</md>
 and 
-<men xml:id="eqn-1Dheat_u07">
-  \frac{\partial^{2}X}{\partial x^{2}}  = -\alpha^{2}X
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u07"> \frac{\partial^{2}X}{\partial x^{2}}  = -\alpha^{2}X
+     </mrow>
+</md>
 or,
-<men xml:id="eqn-1Dheat_u08">
-  \frac{\partial^{2}X}{\partial x^{2}} + \alpha^{2}X = 0 \quad \Rightarrow X=B\cos\alpha x+C\sin\alpha x
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u08"> \frac{\partial^{2}X}{\partial x^{2}} + \alpha^{2}X = 0 \quad \Rightarrow X=B\cos\alpha x+C\sin\alpha x 
+    </mrow>
+</md>
 Hence, 
-<men xml:id="eqn-1Dheat_u09">
-  u(x,t)=(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u09"> u(x,t)=(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
+     </mrow>
+</md>
 
 This solution shows <m>u(x,t) \to 0 </m> at <m>t \to \infty</m> for all <m>x</m> 
 but the boundary condition shows that <m>u(x,t) = u_{o} </m> at <m>x=\lambda</m>, 
@@ -374,25 +407,28 @@ Hence we should add one more solution to this solution so that <m>u(x,t) \to u_{
 <m>x=0</m>. Such solution may be obtained by choosing the constant <m>\alpha^{2}</m>  
 equal to zero. Then equation <xref ref="eqn-1Dheat_u07"/> becomes <m>T=A</m> 
 and equation <xref ref="eqn-1Dheat_u08"/> reduces to 	
-<me>
+<md>
   \frac{\partial^{2}X}{\partial x^{2}}=0 \Rightarrow X=Bx+C.
-</me>
+</md>
 
 Hence, solution of equation <xref ref="eqn-1Dheat_u03"/> in this case is given by
 
-<men xml:id="eqn-1Dheat_u010">
-  	u(x,t) =A(Bx+C)=a' x+b'
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u010"> 	u(x,t) =A(Bx+C)=a' x+b'
+    </mrow>
+</md>
 
 	    		
 The complete solution of equation <xref ref="eqn-1Dheat_u03"/> is thus -
-<men xml:id="eqn-1Dheat_u011">
-  u(x,t)=(a' x+b')+(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u011"> u(x,t)=(a' x+b')+(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
+    </mrow>
+</md>
 or,
-<men xml:id="eqn-1Dheat_u012">
-  u(x,t)=u_{s}(x)+u_{T}(x,t)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u012"> u(x,t)=u_{s}(x)+u_{T}(x,t) 
+     </mrow>
+</md>
 
 
 where <m>u_{s}(x)</m> is the temperature distribution after a long interval of time 
@@ -400,30 +436,33 @@ when there exists steady state of temperature and <m>u_{T}(x,t)</m> is the trans
 temperature which tends to zero as  <m>t</m> increases. Now, for <m>t \to \infty</m>,  
 <m>u(0,t)= 0</m>, and <m>u(\lambda,t)=u_{o}</m> and from equation <xref ref="eqn-1Dheat_u011"/>, 
 we have -
-<me>
+<md>
   0=b'+0 \quad  \therefore  b' =0 
-</me>
+</md>
 and 
-<me>
+<md>
   u_{o}=a' \lambda
-</me>
+</md>
 
-<men xml:id="eqn-1Dheat_u013">
-  \therefore a'=u_{o}/\lambda
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-1Dheat_u013">  \therefore a'=u_{o}/\lambda
+   </mrow>
+</md>
      
 
 so that	<m>u_{s}(x)=(u_{o}/\lambda)x </m>. Thus solution <xref ref="eqn-1Dheat_u011"/> (7.2.1.12) 
 reduces to 
-<men xml:id="eqn-1Dheat_u014">
-  u(x,t)=\frac{u_{o}x}{\lambda}+(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u014"> u(x,t)=\frac{u_{o}x}{\lambda}+(a\cos\alpha x+b\sin\alpha x)e^{-\alpha^{2}h^{2}t}
+    </mrow>
+</md>
 
 which must be zero at <m>x=0</m> for every value of <m>t</m>. Thus we have <m>a=0</m>.
 and 		
-<men xml:id="eqn-1Dheat_u015">
-  u(x,t)=\frac{u_{o}x}{\lambda}+b\sin\alpha x \,e^{-\alpha^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u015"> u(x,t)=\frac{u_{o}x}{\lambda}+b\sin\alpha x \,e^{-\alpha^{2}h^{2}t}
+    </mrow>
+</md>
 
 which must give <m>u(\lambda,t)=u_{o}</m> for every <m>t</m>  and hence 
 <m>\sin\alpha\lambda =0=\sin n\pi</m>.
@@ -431,19 +470,22 @@ which must give <m>u(\lambda,t)=u_{o}</m> for every <m>t</m>  and hence
     <p>
       Or, <m>\alpha =\frac{n\pi}{\lambda}</m>,	where <m>n=1,2,3,\cdots</m>.
       Or,
-      <men xml:id="eqn-1Dheat_u016">
-        u(x,t) = \frac{u_{o}x}{\lambda}+\sum\limits_{n=1}^{\infty} b_{n}\sin\frac{n\pi x}{\lambda} \,e^{-n^{2}\pi^{2}h^{2}t/\lambda}
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-1Dheat_u016">  u(x,t) = \frac{u_{o}x}{\lambda}+\sum\limits_{n=1}^{\infty} b_{n}\sin\frac{n\pi x}{\lambda} \,e^{-n^{2}\pi^{2}h^{2}t/\lambda}
+         </mrow>
+      </md>
       
 Constant <m>b_{n}</m> may be calculated by using the initial condition <m>u(x,0)=f(x)</m>.
 Hence,
-<men xml:id="eqn-1Dheat_u017">
-  f(x)-\frac{u_{o}x}{\lambda}=\sum\limits_{n=1}^{\infty} b_{n}\sin\frac{n\pi x}{\lambda}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u017"> f(x)-\frac{u_{o}x}{\lambda}=\sum\limits_{n=1}^{\infty} b_{n}\sin\frac{n\pi x}{\lambda}
+      </mrow>
+</md>
 and 
-<men xml:id="eqn-1Dheat_u018">
-  b_{n}=\frac{2}{\lambda}\int\limits_{0}^{\lambda}\left[f(x)-\frac{u_{o}x}{\lambda}\right]\sin\frac{n\pi x}{\lambda}\,dx
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_u018"> b_{n}=\frac{2}{\lambda}\int\limits_{0}^{\lambda}\left[f(x)-\frac{u_{o}x}{\lambda}\right]\sin\frac{n\pi x}{\lambda}\,dx
+    </mrow>
+</md>
       </p>
 </subsubsection>
 
@@ -452,52 +494,57 @@ and
   <p>
     Let us consider an infinite bar of insulated surfaces. The initial temperature 
     on the bar is given as 
-    <men xml:id="eqn-1Dheat_infbar1">
-      u(x,0)=f(x), \quad \text{for}  \quad -\infty \lt x \lt \infty
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-1Dheat_infbar1">   u(x,0)=f(x), \quad \text{for}  \quad -\infty \lt x \lt \infty
+      </mrow>
+    </md>
 
 The solution of one dimensional heat equaiton is given as
-<men xml:id="eqn-1Dheat_infbar2">
-  	u(x,t) =X(x)T(t)=(a\cos\alpha x+b\sin \alpha x)e^{-\alpha^{2}h^{2}t}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_infbar2"> 	u(x,t) =X(x)T(t)=(a\cos\alpha x+b\sin \alpha x)e^{-\alpha^{2}h^{2}t}
+    </mrow>
+</md>
 
 This solution is periodic in <m>x</m> at <m>t=0</m>. But <m>f(x)</m> is not taken 
 as periodic function, we shall therefore, use Fourier integral instead of Fourier 
 series for the determination of constants  <m>a</m> and <m>b</m>. Let us assume 
 the  arbitrary coefficients <m>a</m> and <m>b</m> to be the functions of  
 <m>\alpha</m> i.e., <m>a=a(\alpha)</m>  and  <m>b=b(\alpha)</m>. Then 
-<me>
+<md>
   u(x,t)=\int\limits_{0}^{\infty}u(x,t,\alpha)\,d\alpha 
-</me>
+</md>
 
-<men xml:id="eqn-1Dheat_infbar3">
-  =\int\limits_{0}^{\infty}\{a(\alpha)\cos\alpha x+b(\alpha)\sin\alpha x\}e^{-\alpha^{2}h^{2}t}\,d\alpha
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-1Dheat_infbar3">  =\int\limits_{0}^{\infty}\{a(\alpha)\cos\alpha x+b(\alpha)\sin\alpha x\}e^{-\alpha^{2}h^{2}t}\,d\alpha
+  </mrow>
+</md>
 using initial condition, we have -
-<men xml:id="eqn-1Dheat_infbar4">
-  u(x,0) =\int\limits_{0}^{\infty}\{a(\alpha)\cos\alpha x+b(\alpha)\sin\alpha x\}\,d\alpha =f(x)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_infbar4"> u(x,0) =\int\limits_{0}^{\infty}\{a(\alpha)\cos\alpha x+b(\alpha)\sin\alpha x\}\,d\alpha =f(x) 
+     </mrow>
+</md>
   
 from this equation, we get -
-<me>
+<md>
   a(\alpha) = \frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(x)\cos\alpha x\,dx=\frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(\mu)\cos\alpha \mu\,d\mu
-</me>
+</md>
 and 
-<me>
+<md>
   b(\alpha) = \frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(x)\sin\alpha x\,dx=\frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(\mu)\sin\alpha \mu\,d\mu 
-</me>
+</md>
 so that 
-<me>
+<md>
   u(x,0) = \frac{1}{\pi}\int\limits_{0}^{\infty}\left[\int\limits_{-\infty}^{\infty}f(\mu)\cos\alpha (x-\mu)\,d\mu\right]\,d\alpha
-</me>
+</md>
 
 as such the equation <xref ref="eqn-1Dheat_infbar3"/> takes the form,
-<me>
+<md>
   	u(x,t) = \frac{1}{\pi}\int\limits_{0}^{\infty}\left[\int\limits_{-\infty}^{\infty}f(\mu)\cos\alpha (x-\mu)e^{-\alpha^{2}h^{2}t}\,d\mu\right]\,d\alpha
-</me>
-<men xml:id="eqn-1Dheat_infbar5">
-  	=\frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(\mu)\left[\cos\alpha(x-\mu)e^{-\alpha^{2}h^{2}t}\,d\alpha\right]\,d\mu
-</men>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-1Dheat_infbar5"> =\frac{1}{\pi}\int\limits_{-\infty}^{\infty}f(\mu)\left[\cos\alpha(x-\mu)e^{-\alpha^{2}h^{2}t}\,d\alpha\right]\,d\mu 
+     </mrow>	
+</md>
 
 which gives the required temperature at any point at any time.
     </p>
@@ -517,63 +564,72 @@ which gives the required temperature at any point at any time.
     Let <m>u(x,y,t)</m> be the temperature at any point <m>(x,y)</m> of the plate at 
     any time <m>t</m> is given by 
 
-<men xml:id="eqn-2Dheat_sol1">
-  \frac{\partial u}{\partial t}= h^{2} \left( \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}\right)	
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-2Dheat_sol1">  \frac{\partial u}{\partial t}= h^{2} \left( \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}\right)	
+  </mrow>
+</md>
 
 If the edges are kept at zero temperature then the boundary conditions are 
-<me>
+<md>
    u(0,y,t) = u(a,y,t) =u(x,0,t) = u(x,b,t)= 0
-</me>
+</md>
 
 and the initial condition is given as <m> u(x,y,0) = f(x,y)</m>.
 	
 	Let us assume that
-  <men xml:id="eqn-2Dheat_sol2">
-    u(x,y,t) = X(x)Y(y)T(t)
-  </men>
+  <md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol2">   u(x,y,t) = X(x)Y(y)T(t) 
+    </mrow>
+  </md>
  
 	be  the solution of equation <xref ref="eqn-2Dheat_sol1"/>. 
 
  
  Then from equation <xref ref="eqn-2Dheat_sol1"/> we have -
- <me>
+ <md>
   YT\frac{\partial^{2}X}{\partial x^{2}}+XT\frac{\partial^{2}Y}{\partial y^{2}} =\frac{XY}{h^{2}}\frac{\partial T}{\partial t}
- </me>
+ </md>
  or,
- <men xml:id="eqn-2Dheat_sol3">
-  h^{2}\left[\frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}\right] = \frac{1}{T}\frac{\partial T}{\partial t} = -m \quad (\text{or,}  -\lambda^{2})
- </men>
+ <md number="yes">
+ <mrow xml:id="eqn-2Dheat_sol3">  h^{2}\left[\frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}\right] = \frac{1}{T}\frac{\partial T}{\partial t} = -m \quad (\text{or,}  -\lambda^{2}) 
+   </mrow>
+ </md>
  
 or,
-<men xml:id="eqn-2Dheat_sol4">
-  \frac{\partial T}{\partial t} =-mT \text{or,}  \frac{\partial T}{\partial t}+mT=0 \Rightarrow T=Ae^{-mt}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol4"> \frac{\partial T}{\partial t} =-mT \text{or,}  \frac{\partial T}{\partial t}+mT=0 \Rightarrow T=Ae^{-mt}
+    </mrow>
+</md>
 
 and 
-<me>
+<md>
   \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} +\frac{m}{h^{2}}=-\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}=k^{2}\quad \text{(say)}
-</me>
+</md>
 or,
-<men xml:id="eqn-2Dheat_sol5">
-  \frac{\partial^{2}Y}{\partial y^{2}}+k^{2}Y=0  \quad \Rightarrow Y=B\cos ky+C\sin ky
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol5"> \frac{\partial^{2}Y}{\partial y^{2}}+k^{2}Y=0  \quad \Rightarrow Y=B\cos ky+C\sin ky
+     </mrow>
+</md>
 also, 
-<me>
+<md>
   \frac{\partial^{2}X}{\partial x^{2}}+\left(\frac{m}{h^{2}}-k^{2}\right)X = 0
-</me>
+</md>
 
-<men xml:id="eqn-2Dheat_sol6">
-  \frac{\partial^{2}X}{\partial x^{2}}+p^{2}X = 0 \quad \Rightarrow  X=D\cos px+E\sin px
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-2Dheat_sol6"> \frac{\partial^{2}X}{\partial x^{2}}+p^{2}X = 0 \quad \Rightarrow  X=D\cos px+E\sin px
+  </mrow>
+</md>
 where, 
-<men xml:id="eqn-2Dheat_sol7">
-  p^{2}= \frac{m}{h^{2}}-k^{2}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol7"> p^{2}= \frac{m}{h^{2}}-k^{2}
+      </mrow>
+</md>
     </p>
     		 
-Imposing the boundary conditions, we have 
-<ol marker="i.">
+
+<p>
+  Imposing the boundary conditions, we have 
+  <ol marker="i.">
   <li>
     <p>
       <m> u(x,y,t) = 0</m> at <m>x=0</m> give <m>D=0</m>,
@@ -598,71 +654,76 @@ Imposing the boundary conditions, we have
     </p>
   </li>
 </ol>
+</p>
 		<p>    
 Putting these values in equation <xref ref="eqn-2Dheat_sol7"/>, we get - 
-<me>
+<md>
    \frac{r^{2}\pi^{2}}{a^{2}} =\frac{m}{h^{2}}- \frac{s^{2}\pi^{2}}{b^{2}}
-</me>
+</md>
 or,
-<me>
+<md>
   \frac{m}{h^{2}}=\left[\frac{r^{2}}{a^{2}}+ \frac{s^{2}}{b^{2}}\right]\pi^{2}
-</me>
-<men xml:id="eqn-2Dheat_sol8">
-   \therefore   m= h^{2}\pi^{2}\left[\frac{r^{2}}{a^{2}}+ \frac{s^{2}}{b^{2}}\right] = m_{rs}  	\quad (say)
-</men>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol8">  \therefore   m= h^{2}\pi^{2}\left[\frac{r^{2}}{a^{2}}+ \frac{s^{2}}{b^{2}}\right] = m_{rs}  	\quad (say)
+     </mrow>
+</md>
 
 		
 The solution <xref ref="eqn-2Dheat_sol2"/> now becomes -
-<me>
+<md>
   u=\sum\limits_{r=1}^{\infty}\sum\limits_{s=1}^{\infty}A_{rs}e^{-m_{rs}t}\left(E_{r}\sin\frac{r\pi x}{a}\right)\left(C_{s}\sin\frac{s\pi y}{b}\right)
-</me>
+</md>
 
-<men xml:id="eqn-2Dheat_sol9">
-  	=\sum\limits_{r,s=1}^{\infty}a_{rs}e^{-m_{rs}t}\sin\frac{r\pi x}{a}\sin\frac{s\pi y}{b}
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-2Dheat_sol9">  	=\sum\limits_{r,s=1}^{\infty}a_{rs}e^{-m_{rs}t}\sin\frac{r\pi x}{a}\sin\frac{s\pi y}{b}
+  </mrow>
+</md>
 
 To determine the value of constant <m>a_{rs}</m> imposing the initial condition, 
 <m>u(x,y,0)=f(x,y)</m>, we get - 
-<men xml:id="eqn-2Dheat_sol10">
-  f(x,y)=\sum\limits_{r,s=1}^{\infty}a_{rs}\sin\frac{r\pi x}{a}\sin\frac{s\pi y}{b}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol10"> f(x,y)=\sum\limits_{r,s=1}^{\infty}a_{rs}\sin\frac{r\pi x}{a}\sin\frac{s\pi y}{b} 
+     </mrow>
+</md>
 			
 multiplying both sides by <m>\sin\frac{r\pi x}{a}\cdot \sin\frac{s\pi y}{b} </m> and 
 integrating from 0 to <m>a</m> and <m>b</m>, we get -
-<men xml:id="eqn-2Dheat_sol11">
-  a_{rs} =\frac{4}{ab}\int\limits_{0}^{a}\int\limits_{0}^{b}	f(x,y)\sin\frac{r\pi x}{a}\cdot \sin\frac{s\pi y}{b}\,dx \,dy			
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2Dheat_sol11"> a_{rs} =\frac{4}{ab}\int\limits_{0}^{a}\int\limits_{0}^{b}	f(x,y)\sin\frac{r\pi x}{a}\cdot \sin\frac{s\pi y}{b}\,dx \,dy		
+    </mrow>	
+</md>
   </p>		
 </subsection>
 
 <subsection xml:id="subsec-Lapleqn">
   <title>Laplace's Equation</title>
-  <introduction>
+
     <p>
       The equation of heat flow in steady state is known as Laplace's equation. i.e., 
       <m>u</m> does not change with time. 
-      <me>
+      <md>
          \therefore   \frac{\partial u}{\partial t} =0
-      </me>
+      </md>
       and 
-      <me>
+      <md>
         \nabla^{2}u = \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0.
-      </me>
+      </md>
  
 which is a cartesian form of Laplace's equation in three dimensions.
     </p>
     <p>
       In cylindrical coordinates, 
-      <me>
+      <md>
         \nabla^{2}u = \frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0.
-      </me>
+      </md>
       
 In spherical polar coordinates, 
-<me>
+<md>
   \nabla^{2}u = \frac{\partial^{2}u}{\partial r^{2}}+\frac{2}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{1}{r^{2}\sin\theta}\frac{\partial^{2}u}{\partial \phi^{2}} =0.
-</me>
+</md>
       </p>
-  </introduction>
+ 
 </subsection>
 
 <subsection xml:id="subsec-2D_lapleqn">
@@ -672,24 +733,25 @@ In spherical polar coordinates,
       The two-dimensional Laplace equation is a partial differential equation that 
       describes the behavior of a scalar function in two dimensions. 
       The general form of the two-dimensional Laplace equation is:
-      <me>
+      <md>
         \nabla^{2}u =0
-      </me>
+      </md>
 where u is the scalar function and <m>\nabla^{2}</m>  is the Laplacian operator. 
 In two dimensions, the Laplacian operator can be expressed as the sum of the second 
 partial derivatives with respect to the spatial coordinates x and y:
-<me>
+<md>
   \nabla^{2}u = \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2} u}{\partial y^2}
-</me>
+</md>
 
 This equation states that the sum of the second partial derivatives of the function with 
 respect to both x and y is equal to zero. The Laplace equation is a special case of the 
 more general Poisson equation, where a non-zero source term is present on the right-hand side:
-<me>
+<md>
   \nabla^{2}u =f(x, y)
-</me>
+</md>
     </p>
    </introduction>
+
    <subsubsection xml:id="subsubsec-2DLapl_cartsn">
     <title>In Cartesian Coordinates</title>
      <figure xml:id="fig-fig711">
@@ -700,68 +762,76 @@ more general Poisson equation, where a non-zero source term is present on the ri
       Consider a thin plate with insulated surfaces bounded by the lines 
       <m>x=0</m>, <m>x=\lambda {,}y=0 </m>, and <m>y=\infty</m>.
 Let at steady state, the temp. <m>u(x,y)</m> at any point <m>p(x,y)</m> satisfies the equation 
-<men xml:id="eqn-2DLapl_cartsn1">
-  \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}} =0
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn1"> \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}} =0
+    </mrow>
+</md>
 	
 assuming the edges <m>x=0</m> and  <m>x=\lambda </m> is kept at temperature zero and also 
 the lower edge <m>y=0</m> is kept at tempemperature <m>f(x)</m> and the edge <m>y=\infty</m> at zero temperature.
       </p>
       <p>
         Then solution of equation <xref ref="eqn-2DLapl_cartsn1"/> is given by	
-        <men xml:id="eqn-2DLapl_cartsn2">
-          u(x,y) = X(x)Y(y)
-        </men>
+        <md number="yes">
+         <mrow xml:id="eqn-2DLapl_cartsn2"> u(x,y) = X(x)Y(y)
+          </mrow> 
+        </md>
 
 Now three possible solutions of equation <xref ref="eqn-2DLapl_cartsn1"/> are 
-<men xml:id="eqn-2DLapl_cartsn3">
-  u=\left(C_{1}e^{px}+C_{2}e^{-px}\right)\left(C_{3}\cos py+C_{4}\sin py\right)
-</men>
-<men xml:id="eqn-2DLapl_cartsn4">
-  u=\left(C_{5}\cos px+C_{6}\sin px\right)\left(C_{7}e^{py}+C_{8}e^{-py}\right)
-</men>
-<men xml:id="eqn-2DLapl_cartsn5">
-  u=\left(C_{9}x+C_{10}\right)\left(C_{11}y+C_{12}\right)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn3"> u=\left(C_{1}e^{px}+C_{2}e^{-px}\right)\left(C_{3}\cos py+C_{4}\sin py\right)
+   </mrow>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn4"> u=\left(C_{5}\cos px+C_{6}\sin px\right)\left(C_{7}e^{py}+C_{8}e^{-py}\right)
+     </mrow>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn5"> u=\left(C_{9}x+C_{10}\right)\left(C_{11}y+C_{12}\right)
+   </mrow>
+</md>
 
 Of these, we have to choose that solution which is consistant with the physical nature 
 of the problem. The solution <xref ref="eqn-2DLapl_cartsn3"/> and <xref ref="eqn-2DLapl_cartsn5"/> 
 can not satisfy the boundary conditions. Therefore,  possible solution is only 
 <xref ref="eqn-2DLapl_cartsn4"/>. From the boundary condition, <m>u(0,y) =0</m>, 
 we have from solution <xref ref="eqn-2DLapl_cartsn4"/>, 
-<me>
+<md>
   0= C_{5}\left(C_{7}e^{py}+C_{8}e^{-py}\right)\Rightarrow C_{5} =0.
-</me>
+</md>
 
 therefore, solution <xref ref="eqn-2DLapl_cartsn4"/> reduces to 
-<men xml:id="eqn-2DLapl_cartsn6">
-  u=C_{6}\sin px\left(C_{7}e^{py}+C_{8}e^{-py}\right)		
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn6"> u=C_{6}\sin px\left(C_{7}e^{py}+C_{8}e^{-py}\right)		
+     </mrow>
+</md>
 
 using  <m>u(\lambda,y) =0</m>, we have - 
-<me>
+<md>
    0= C_{6}\sin p\lambda\left(C_{7}e^{py}+C_{8}e^{-py}\right)\quad \because  C_{6} \neq 0,
-</me>
+</md>
 and 
-<me>
+<md>
   \sin p\lambda = 0=\sin n\pi   \quad  \therefore  p=\frac{n\pi}{\lambda},  \quad n=1,2,3,\cdots	
-</me>
+</md>
 	
 also to satisfy the condition <m>u(x,\infty)=0, \quad  C_{7} =0</m>. 
 Hence equation <xref ref="eqn-2DLapl_cartsn6"/> takes the form 
 <m>u(x,y) = C_{6}C_{8}\sin px \cdot e^{-py}</m>. Or,
-<men xml:id="eqn-2DLapl_cartsn7">
-  u(x,y) = \sum\limits_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{\lambda}\cdot e^{-\frac{n\pi y}{\lambda}}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn7"> u(x,y) = \sum\limits_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{\lambda}\cdot e^{-\frac{n\pi y}{\lambda}}
+    </mrow>
+</md>
 
 But the initial condition <m>u(x,0) =f(x)</m>, we have 
-<men xml:id="eqn-2DLapl_cartsn8">
-  f(x)=\sum\limits_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{\lambda}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn8"> f(x)=\sum\limits_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{\lambda} 
+     </mrow>
+</md>
 where 
-<me>
+<md>
   b_{n} = \frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\sin\frac{n\pi x}{\lambda}\,dx
-</me>
+</md>
 
 If the given plate is of finite length <m>a</m> and the temp. at this end is 
 <m>u=f(x) </m>, then the boundary conditions are  <m>u(0,y) =0=u(\lambda,y)=u(x,0)</m> 
@@ -769,64 +839,69 @@ and <m>u(x,a)=f(x) </m>.
         </p>
         <p>
           Let the solution of this problem is 
-          <men xml:id="eqn-2DLapl_cartsn9">
-            	u=\left(C_{1}\cos px+C_{2}\sin px\right)\left(C_{3}e^{py}+C_{4}e^{-py}\right)
-          </men>
+          <md number="yes">
+           <mrow xml:id="eqn-2DLapl_cartsn9">  	u=\left(C_{1}\cos px+C_{2}\sin px\right)\left(C_{3}e^{py}+C_{4}e^{-py}\right)
+           </mrow>
+          </md>
           putting <m>x=0</m> and <m>u=0</m> in eqn. <xref ref="eqn-2DLapl_cartsn9"/>, we have
-<me>
+<md>
   0=C_{1}\left(C_{3}e^{py}+C_{4}e^{-py}\right) \quad \Rightarrow  C_{1} =0 
-</me>
+</md>
 hence eqn. <xref ref="eqn-2DLapl_cartsn9"/> reduces to 
-<men xml:id="eqn-2DLapl_cartsn10">
-  u=C_{2}\sin px\left(C_{3}e^{py}+C_{4}e^{-py}\right)	
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn10"> u=C_{2}\sin px\left(C_{3}e^{py}+C_{4}e^{-py}\right)	
+     </mrow>
+</md>
 
 on putting <m>x=\lambda</m> and <m>u=0</m>, we have -
-<me>
+<md>
   0=C_{2}\sin p\lambda\left(C_{3}e^{py}+C_{4}e^{-py}\right)
-</me>
+</md>
 or,
-<me>
+<md>
   \sin p\lambda =0=\sin n\pi	\quad \text{as}\quad  C_{2} \neq 0 
-</me>
+</md>
 or,
-<me>
+<md>
   p=\frac{n\pi}{\lambda},	\quad n=1,2,3,\cdots 
-</me>
+</md>
 
 Now equation <xref ref="eqn-2DLapl_cartsn10"/> becomes -
-<men xml:id="eqn-2DLapl_cartsn11">
-  u=C_{2}\sin\frac{n\pi x}{\lambda}\left(C_{3}e^{\frac{n\pi y}{\lambda}}+C_{4}e^{-\frac{n\pi y}{\lambda}}\right)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn11"> u=C_{2}\sin\frac{n\pi x}{\lambda}\left(C_{3}e^{\frac{n\pi y}{\lambda}}+C_{4}e^{-\frac{n\pi y}{\lambda}}\right)
+    </mrow>
+</md>
 		
 on putting <m>u=0</m> and <m>y=0</m> in equation <xref ref="eqn-2DLapl_cartsn11"/>, we get - 
-<me>
+<md>
   0= C_{2}\sin\frac{n\pi x}{\lambda}(C_{3}+C_{4}) \quad  \Rightarrow  C_{3}+C_{4} =0 
-</me>
+</md>
 or, <m>C_{4} =-C_{3}</m>
 	
 therefore, equation <xref ref="eqn-2DLapl_cartsn11"/> becomes 
-<me>
+<md>
   u=C_{2}C_{3}\sin\frac{n\pi x}{\lambda}\left(e^{\frac{n\pi y}{\lambda}}-e^{-\frac{n\pi y}{\lambda}}\right)
-</me>
+</md>
 or,
-<me>
+<md>
   u=\sum\limits_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{\lambda}\left(e^{\frac{n\pi y}{\lambda}}-e^{-\frac{n\pi y}{\lambda}}\right)\times\frac{2}{2}
-</me>
+</md>
 or,
-<men xml:id="eqn-2DLapl_cartsn12">
-  u=\sum\limits_{n=1}^{\infty}c_{n}\sin\frac{n\pi x}{\lambda}\sin\frac{n\pi y}{\lambda}  
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-2DLapl_cartsn12">  u=\sum\limits_{n=1}^{\infty}c_{n}\sin\frac{n\pi x}{\lambda}\sin\frac{n\pi y}{\lambda} 
+ </mrow> 
+</md>
 <m>[\because  \quad 2b_{n} =c_{n}]</m>.
 
 on putting <m>y=a</m> and <m>u=f(x)</m> in equation <xref ref="eqn-2DLapl_cartsn12"/>, we get -
-<men xml:id="eqn-2DLapl_cartsn13">
-  f(x) =\sum\limits_{n=1}^{\infty}c_{n}\sin\frac{n\pi x}{\lambda}\sin\frac{n\pi y}{\lambda}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_cartsn13"> f(x) =\sum\limits_{n=1}^{\infty}c_{n}\sin\frac{n\pi x}{\lambda}\sin\frac{n\pi y}{\lambda}
+   </mrow>
+</md>
 where 
-<me>
+<md>
    c_{n}\sinh \frac{n\pi a}{\lambda} = \frac{2}{\lambda}\int\limits_{0}^{\lambda}f(x)\sin\frac{n\pi x}{\lambda}\,dx.
-</me>
+</md>
 
           </p>
    </subsubsection>
@@ -835,128 +910,140 @@ where
     <title>In Cylindrical Coordinates</title>
     <p>
       The Laplace equation in two dimensional case is 
-      <men xml:id="eqn-2DLapl_ccylnd1">
-        	\frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}=0	
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-2DLapl_ccylnd1"> 	\frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}=0	
+          </mrow>
+      </md>
       Let 
-      <men xml:id="eqn-2DLapl_ccylnd2">
-        u(r,\theta) = R(r)\Theta(\theta) 
-      </men>
+      <md number="yes">
+       <mrow xml:id="eqn-2DLapl_ccylnd2">  u(r,\theta) = R(r)\Theta(\theta) 
+        </mrow>
+      </md>
       	be the solution of equation <xref ref="eqn-2DLapl_ccylnd1"/>, so that	
-        <men xml:id="eqn-2DLapl_ccylnd3">
-          \Theta\frac{\partial^{2}R}{\partial r^{2}}+\frac{\Theta}{r}\frac{\partial R}{\partial r}+\frac{R}{r^{2}}\frac{\partial^{2}\Theta}{\partial \theta^{2}}
-        </men>
+        <md number="yes">
+         <mrow xml:id="eqn-2DLapl_ccylnd3">  \Theta\frac{\partial^{2}R}{\partial r^{2}}+\frac{\Theta}{r}\frac{\partial R}{\partial r}+\frac{R}{r^{2}}\frac{\partial^{2}\Theta}{\partial \theta^{2}}
+          </mrow>
+        </md>
         or,
-        <men xml:id="eqn-2DLapl_ccylnd4">
-           \frac{1}{R}\left(r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}\right) =-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=n^{2} \quad	\text{(say)}	
-        </men>
-        <men xml:id="eqn-2DLapl_ccylnd5">
-          r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}=-n^{2}R=0	
-        </men>
+        <md number="yes">
+         <mrow xml:id="eqn-2DLapl_ccylnd4">   \frac{1}{R}\left(r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}\right) =-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=n^{2} \quad	\text{(say)}	
+          </mrow>
+        </md>
+        <md number="yes">
+         <mrow xml:id="eqn-2DLapl_ccylnd5">  r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}=-n^{2}R=0	
+          </mrow>
+        </md>
       </p>
       <p>
         This is a homogenous linear differential equation. Its solution can be found by 
         putting <m>r=e^{z}</m> or, <m>\log r=z</m> or, 
         
-        <me>
+        <md>
           \frac{1}{r}\frac{\partial r}{\partial z} =1.
-        </me>
+        </md>
         or,
 
-      <men xml:id="eqn-2DLapl_ccylnd6">
-        \frac{\partial r}{\partial z} =r
-      </men>
+      <md number="yes">
+      <mrow xml:id="eqn-2DLapl_ccylnd6">  \frac{\partial r}{\partial z} =r 
+        </mrow>
+      </md>
       Also,
-      <me>
+      <md>
          \frac{\partial R}{\partial r} =\frac{\partial R}{\partial z}\cdot\frac{\partial z}{\partial r} = \frac{1}{r}\frac{\partial R}{\partial z}
-      </me>
+      </md>
     or,  
-<men xml:id="eqn-2DLapl_ccylnd7">
-   r\frac{\partial R}{\partial r}=\frac{\partial R}{\partial z}= DR   
-</men>
+<md number="yes">
+<mrow xml:id="eqn-2DLapl_ccylnd7">   r\frac{\partial R}{\partial r}=\frac{\partial R}{\partial z}= DR   
+   </mrow> 
+</md>
 assume 
-<me>
+<md>
   D\equiv \frac{\partial }{\partial z}.
-</me>
+</md>
  
 again, 
-<me>
-  \frac{\partial^{2}R}{\partial r^{2}} = \frac{\partial }{\partial r}\left(\frac{\partial R}{\partial r}\right)  = \frac{\partial }{\partial z}\left(\frac{1}{r}\frac{\partial R}{\partial z}\right)\frac{\partial z}{\partial z}	
-</me>
-
-<me>
+<md>
+  \frac{\partial^{2}R}{\partial r^{2}} = \frac{\partial }{\partial r}\left(\frac{\partial R}{\partial r}\right)  = \frac{\partial }{\partial z}\left(\frac{1}{r}\frac{\partial R}{\partial z}\right)\frac{\partial z}{\partial z}	\\
   	= \frac{1}{r}\left[\frac{1}{r}\frac{\partial^{2}R}{\partial z^{2}}- \frac{1}{r^{2}}\frac{\partial r}{\partial z}\frac{\partial R}{\partial z}\right]  = \frac{1}{r}\left[\frac{1}{r}D^{2}R- \frac{1}{r^{2}}\cdot r\cdot DR\right]
-</me>
+</md>
 
-  or,
-  <me>
+ or,
+  <md>
     r^{2}\frac{\partial^{2}R}{\partial r^{2}}=D^{2}R-DR=D(D-1)R 
-  </me>
+  </md>
   
 from eqn.<xref ref="eqn-2DLapl_ccylnd5"/>,
-<me>
+<md>
    D(D-1)R+DR-n^{2}R =0
-</me>
+</md>
 or,
-<me>
+<md>
   D^{2}R -DR+DR-n^{2}R =0
-</me>
+</md>
 or,
-<men xml:id="eqn-2DLapl_ccylnd8">
-  (D^{2}-n^{2})R=0
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_ccylnd8"> (D^{2}-n^{2})R=0
+     </mrow>
+</md>
 
 or,
-<me>
+<md>
   D=\pm n
-</me>
+</md>
 or,
-<me>
+<md>
   R=C_{1}e^{nz} +C_{2}e^{-nz}
-</me>
-<men xml:id="eqn-2DLapl_ccylnd9">
- \therefore  R=C_{1}r^{n}+C_{2}r^{-n} 
-</men>
+</md>
+<md number="yes">
+ <mrow xml:id="eqn-2DLapl_ccylnd9"> \therefore  R=C_{1}r^{n}+C_{2}r^{-n} 
+  </mrow>
+</md>
 
-<me>
+<md>
   [e^{nz}=e^{n\log r}=e^{\log r^{n}} = r^{n}].
-</me>
+</md>
 and 
-<men xml:id="eqn-2DLapl_ccylnd10">
-  \frac{\partial^{2}\Theta}{\partial \theta^{2}}+n^{2}\Theta =0 \quad  \Rightarrow  \Theta =C_{3}\cos n\theta + C_{4}\sin n\theta 
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_ccylnd10"> \frac{\partial^{2}\Theta}{\partial \theta^{2}}+n^{2}\Theta =0 \quad  \Rightarrow  \Theta =C_{3}\cos n\theta + C_{4}\sin n\theta 
+     </mrow>
+</md>
 
  Hence, 
- <men xml:id="eqn-2DLapl_ccylnd11">
-  u_{n}=\left(C_{1}r^{n}+C_{2}r^{-n}\right)\left(C_{3}\cos n\theta+C_{4}\sin n\theta\right)
- </men>
+ <md number="yes">
+ <mrow xml:id="eqn-2DLapl_ccylnd11"> u_{n}=\left(C_{1}r^{n}+C_{2}r^{-n}\right)\left(C_{3}\cos n\theta+C_{4}\sin n\theta\right)
+  </mrow> 
+ </md>
         </p>
         <p>
           If <m>n=0</m>, we have from equation <xref ref="eqn-2DLapl_ccylnd10"/>, 
-          <men xml:id="eqn-2DLapl_ccylnd12">
-            \frac{\partial^{2}\Theta}{\partial \theta^{2}} =0 \quad \Rightarrow  \Theta = A_{o}\theta+B_{o}
-          </men>
+          <md number="yes">
+         <mrow xml:id="eqn-2DLapl_ccylnd12">    \frac{\partial^{2}\Theta}{\partial \theta^{2}} =0 \quad \Rightarrow  \Theta = A_{o}\theta+B_{o}
+          </mrow>
+          </md>
           
 
 from equation <xref ref="eqn-2DLapl_ccylnd8"/>, we get -	
-<men xml:id="eqn-2DLapl_ccylnd13">
-  D^{2}R =0  \quad  \Rightarrow  R = C_{o}z+D_{o} =  C_{o}\log r + D_{o}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-2DLapl_ccylnd13"> D^{2}R =0  \quad  \Rightarrow  R = C_{o}z+D_{o} =  C_{o}\log r + D_{o}
+     </mrow>
+</md>
 	Hence, 
-  <men xml:id="eqn-2DLapl_ccylnd14">
-     u_{o}=(A_{o}\theta+B_{o})(C_{o}\log r + D_{o})
-  </men>
+  <md number="yes">
+   <mrow xml:id="eqn-2DLapl_ccylnd14">   u_{o}=(A_{o}\theta+B_{o})(C_{o}\log r + D_{o})
+   </mrow>
+  </md>
   		
 				
 But the general single - valued solution of equation <xref ref="eqn-2DLapl_ccylnd1"/> 
 for all possible value of <m>n</m> may be written as 
-<me>
+<md>
     u=a_{o}\log r+\sum\limits_{n=1}^{\infty}r^{n}(a_{n}\cos n\theta +b_{n}\cos n\theta)
-</me>
+</md>
 
-<men xml:id="eqn-2DLapl_ccylnd15">
-+\sum\limits_{n=1}^{\infty}r^{-n}(p_{n}\cos n\theta +q_{n}\cos n\theta)+c_{o}
-</men>
+<md number="yes">
+<mrow xml:id="eqn-2DLapl_ccylnd15"> +\sum\limits_{n=1}^{\infty}r^{-n}(p_{n}\cos n\theta +q_{n}\cos n\theta)+c_{o}
+  </mrow>
+</md>
           </p>
   </subsubsection>
   </subsection>
@@ -965,59 +1052,60 @@ for all possible value of <m>n</m> may be written as
   <title>Three Dimensional Equation of Heat Flow</title>
   <p>
     Three dimensional heat equation is given by 
-    <men xml:id="eqn-3D_heat1">
-      \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =\frac{1}{h^{2}}\frac{\partial u}{\partial t}
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-3D_heat1">  \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =\frac{1}{h^{2}}\frac{\partial u}{\partial t}
+       </mrow>
+    </md>
  
 the solution of which is assumed as      
-<men xml:id="eqn-3D_heat2">
-  u=u(x,y,z,t)=X(x)Y(y)Z(z)T(t)
-</men>
+<md number="yes">
+ <mrow  xml:id="eqn-3D_heat2"> u=u(x,y,z,t)=X(x)Y(y)Z(z)T(t)
+    </mrow>
+</md>
 
 By substitution of this in equation <xref ref="eqn-3D_heat1"/>, we get -
-<men xml:id="eqn-3D_heat3">
-  \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\lambda^{2}   \text{(say)}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_heat3"> \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =\frac{1}{h^{2}T}\frac{\partial T}{\partial t} =-\lambda^{2}   \text{(say)} 
+   </mrow>
+</md>
 Now
-<me>
+<md>
 \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =-\lambda_{1}^{2}; 
-</me>
+</md>
 or,
-<me>
+<md>
   \frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}} = -\lambda_{2}^{2}; 
-</me>
+</md>
 or,
-<me>
+<md>
   \frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =-\lambda_{3}^{2}, 
-</me>
+</md>
 so that 
-<me>
+<md>
   \lambda^{2} = \lambda_{1}^{2}+\lambda_{2}^{2}+\lambda_{3}^{2}
-</me>
+</md>
 Yielding 
-<me>
+<md>
   X=A\cos\lambda_{1}x+B\sin\lambda_{1}x = a\cos(\lambda_{1}x+\alpha\lambda_{1});
-</me>
+</md>
 or,
-<me>
+<md>
   Y=b\cos(\lambda_{2}y+\alpha\lambda_{2}),
-</me>
+</md>
 or,
-<me>
+<md>
    Z =c\cos(\lambda_{3}z+\alpha\lambda_{3}),
-</me>
+</md>
 and 
-<me>
+<md>
   T=de^{-\lambda^{2}h^{2}t}=de^{-(\lambda_{1}^{2}+\lambda_{2}^{2}+\lambda_{3}^{2})h^{2}t}
-</me>
+</md>
     	
 Hence for all values of <m>t</m>,  the general solution of equation <xref ref="eqn-3D_heat1"/> is
-   <me>
-   u=\sum\limits_{\lambda_{1}=0}^{\infty}\sum\limits_{\lambda_{2}=0}^{\infty}\sum\limits_{\lambda_{3}=0}^{\infty}A_{\lambda_{1}\lambda_{2}\lambda_{3}}\cos(\lambda_{1}x+\alpha\lambda_{1})\cos(\lambda_{2}y+\alpha\lambda_{2}) 
-   </me>
-   <me>
+   <md>
+   u=\sum\limits_{\lambda_{1}=0}^{\infty}\sum\limits_{\lambda_{2}=0}^{\infty}\sum\limits_{\lambda_{3}=0}^{\infty}A_{\lambda_{1}\lambda_{2}\lambda_{3}}\cos(\lambda_{1}x+\alpha\lambda_{1})\cos(\lambda_{2}y+\alpha\lambda_{2})  \\
     \cos(\lambda_{3}z+\alpha\lambda_{3})e^{-h^{2}(\lambda_{1}^{2}+\lambda_{2}^{2}+\lambda_{3}^{2})t} 
-   </me>   
+   </md>
     </p>
 </subsection>
 
@@ -1037,51 +1125,56 @@ Hence for all values of <m>t</m>,  the general solution of equation <xref ref="e
     <title>In Rectangular Coordinates</title>
     <p> <idx>rectangular coordinates</idx>
       The equation is 		
-      <men xml:id="eqn-3D_laplRect1">
-        \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0
-      </men>
+      <md number="yes">
+        <mrow xml:id="eqn-3D_laplRect1"> \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0
+          </mrow>
+      </md>
       Let 
-      <men xml:id="eqn-3D_laplRect2">
-        u=X(x)Y(y)Z(z) 
-      </men>
+      <md number="yes">
+      <mrow xml:id="eqn-3D_laplRect2">  u=X(x)Y(y)Z(z) 
+          </mrow>
+      </md>
       be the solution of equation <xref ref="eqn-3D_laplRect1"/>
 Then 
-<men xml:id="eqn-3D_laplRect3">
-  \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =0
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplRect3"> \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}}+\frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =0
+    </mrow>
+</md>
 
 In equation <xref ref="eqn-3D_laplRect3"/> all are independent to each other 
 hence each may be seperately equal to some constant, i.e., 
-<me>
+<md>
   \frac{1}{X}\frac{\partial^{2}X}{\partial x^{2}} =n^{2} \quad  \Rightarrow X=A\cos nx+B\sin nx,
-</me>
+</md>
 or,
-<me>
+<md>
   \frac{1}{Y}\frac{\partial^{2}Y}{\partial y^{2}} =-m^{2} \quad  \Rightarrow Y=C\cos my+D\sin my,
-</me>
+</md>
 and 
-<me>
+<md>
   \frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}}=p^{2} \quad  \Rightarrow Z=Ee^{pz}+Fe^{-pz}
-</me>
+</md>
 Thus, the general solution of equation <xref ref="eqn-3D_laplRect1"/> is 
-<me>
+<md>
   u=(A\cos nx+B\sin nx)
-</me>
+</md>
 
-<men xml:id="eqn-3D_laplRect4">
-  (C\cos my+D\sin my)(Ee^{pz}+Fe^{-pz})
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-3D_laplRect4">  (C\cos my+D\sin my)(Ee^{pz}+Fe^{-pz})
+  </mrow>
+</md>
 	where <m>p^{2}=m^{2}+n^{2}</m>.					
       </p>
       <p>
         Alternative solution of equation <xref ref="eqn-3D_laplRect1"/> is 
-        <me>
+        <md>
            u=(Ae^{nx}+Be^{-nx})
-        </me>
+        </md>
         
- <men xml:id="eqn-3D_laplRect5">
-  (Ce^{my}+De^{-my})(E\cos{pz}+F\sin{pz})
- </men>
+ <md number="yes">
+ <mrow xml:id="eqn-3D_laplRect5"> (Ce^{my}+De^{-my})(E\cos{pz}+F\sin{pz})
+    </mrow>
+ </md>
         </p>
   </subsubsection>
 
@@ -1090,243 +1183,268 @@ Thus, the general solution of equation <xref ref="eqn-3D_laplRect1"/> is
   <p>
     <idx>cylindrical coordinates</idx>
     We have,
-    <men xml:id="eqn-3D_laplcyl1">
-      \frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-3D_laplcyl1">  \frac{\partial^{2}u}{\partial r^{2}}+\frac{1}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\partial^{2}u}{\partial z^{2}} =0
+       </mrow>
+    </md>
     Let 
-    <men xml:id="eqn-3D_laplcyl2">
-      u(r,\theta,z) =R(r)\Theta(\theta)Z(z) 
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-3D_laplcyl2">  u(r,\theta,z) =R(r)\Theta(\theta)Z(z) 
+      </mrow> 
+    </md>
     be the solution of eqn.<xref ref="eqn-3D_laplcyl1"/>. Hence,
-    <men xml:id="eqn-3D_laplcyl3">
-      \frac{1}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{1}{rR}\frac{\partial R}{\partial r}+\frac{1}{r^{2}\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =0
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-3D_laplcyl3"> \frac{1}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{1}{rR}\frac{\partial R}{\partial r}+\frac{1}{r^{2}\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}} =0
+      </mrow> 
+    </md>
 
 As variables are separated, we may take - 
-<me>
+<md>
   \frac{1}{Z}\frac{\partial^{2}Z}{\partial z^{2}}=\lambda^{2}
-</me>
+</md>
 or,
-<men xml:id="eqn-3D_laplcyl4">
-  \frac{\partial^{2}Z}{\partial z^{2}}-\lambda^{2}Z =0 \quad \Rightarrow Z=Ae^{\lambda z}+Be^{-\lambda z}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl4"> \frac{\partial^{2}Z}{\partial z^{2}}-\lambda^{2}Z =0 \quad \Rightarrow Z=Ae^{\lambda z}+Be^{-\lambda z} 
+   </mrow>
+</md>
 and 
-<men xml:id="eqn-3D_laplcyl5">
-  \frac{r^{2}}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{r}{R}\frac{\partial R}{\partial r}+\lambda^{2}r^{2}=-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=\mu^{2}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl5"> \frac{r^{2}}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{r}{R}\frac{\partial R}{\partial r}+\lambda^{2}r^{2}=-\frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}=\mu^{2} 
+      </mrow>
+</md>
 
 also, 
-<men xml:id="eqn-3D_laplcyl6">
-  \frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\mu^{2}\Theta =0 \quad \Rightarrow \Theta = C\cos \mu \theta +D\sin \mu\theta
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl6"> \frac{1}{\Theta}\frac{\partial^{2}\Theta}{\partial \theta^{2}}+\mu^{2}\Theta =0 \quad \Rightarrow \Theta = C\cos \mu \theta +D\sin \mu\theta 
+     </mrow>
+</md>
 and 
-<men xml:id="eqn-3D_laplcyl7">
-  r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}+(\lambda^{2}r^{2}-\mu^{2})R=0
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl7"> r^{2}\frac{\partial^{2}R}{\partial r^{2}}+r\frac{\partial R}{\partial r}+(\lambda^{2}r^{2}-\mu^{2})R=0 
+    </mrow>
+</md>
 
 Now put <m>\lambda  r=s </m> so that 
-<me>
+<md>
   \frac{\partial }{\partial r} = \frac{\partial }{\partial s}\cdot \frac{\partial s}{\partial r}=+\lambda \frac{\partial }{\partial s}
-</me>
+</md>
 and 
-<me>
+<md>
   \frac{\partial^{2} }{\partial r^{2}} =\lambda^{2} \frac{\partial^{2} }{\partial s^{2}}
-</me>
+</md>
 
 therefore equation <xref ref="eqn-3D_laplcyl7"/> reduces to
-<me>
+<md>
   \frac{s^{2}}{\lambda^{2}}\lambda^{2}\frac{\partial^{2} R}{\partial s^{2}}+\frac{s}{\lambda}\lambda \frac{\partial R}{\partial s}+(s^{2}-\mu^{2})R =0
-</me>
+</md>
 or,
-<me>
+<md>
   s^{2}\frac{\partial^{2} R}{\partial s^{2}}+s\frac{\partial R}{\partial s}+(s^{2}-\mu^{2})R =0 
-</me>
+</md>
 
 which is Bessel's equation and it's general solution is given as  
-<me>
+<md>
   R=EJ_{\mu}(s)+FJ_{-\mu}(s)
-</me>
+</md>
 or,
-<men xml:id="eqn-3D_laplcyl8">
-  R=EJ_{\mu}(\lambda r)+FJ_{-\mu}(\lambda r)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl8"> R=EJ_{\mu}(\lambda r)+FJ_{-\mu}(\lambda r)
+     </mrow>
+</md>
 
 
 since <m>u(r,\theta,z)</m> be finite at <m>r \to 0 </m>, we have  
-<me>
+<md>
   s=\lambda r =0 \Rightarrow  J_{-\mu} \to \infty
-</me>
+</md>
 or,
-<men xml:id="eqn-3D_laplcyl9">
-  \therefore  R= EJ_{\mu}(\lambda r)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_laplcyl9"> \therefore  R= EJ_{\mu}(\lambda r)
+     </mrow>
+</md>
 Hence, 
-<me>
+<md>
   u(r,\theta,z)  = (Ae^{\lambda z}+Be^{-\lambda z})(C\cos \mu \theta +D\sin \mu\theta)[EJ_{\mu}(\lambda r)]
-</me>			
+</md>			
     </p>
 </subsubsection>
 
 <subsubsection xml:id="subsubsec-3D_lalpsph">
   <title>In Spherical Coordinates</title>
   <p>
-    <me>
+    <md>
        \frac{\partial^{2}u}{\partial r^{2}}
-    </me>
+    </md>
     
-    <men xml:id="eqn-3D_lalpsph1">
-     +\frac{2}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\cot\theta}{r^{2}}\frac{\partial u}{\partial \theta}+\frac{1}{r^{2}\sin ^{2}\theta}\frac{\partial^{2}u}{\partial \phi^{2}} =0
-    </men>
+    <md number="yes">
+     <mrow xml:id="eqn-3D_lalpsph1"> +\frac{2}{r}\frac{\partial u}{\partial r}+\frac{1}{r^{2}}\frac{\partial^{2}u}{\partial \theta^{2}}+\frac{\cot\theta}{r^{2}}\frac{\partial u}{\partial \theta}+\frac{1}{r^{2}\sin ^{2}\theta}\frac{\partial^{2}u}{\partial \phi^{2}} =0
+       </mrow>
+    </md>
     or,
-    <me>
+    <md>
        r^{2}\frac{\partial^{2}u}{\partial r^{2}}
-    </me>
+    </md>
     
-    <men xml:id="eqn-3D_lalpsph2">
-     +2r\frac{\partial u}{\partial r}+\frac{1}{\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial u}{\partial \theta}\right)+\frac{1}{\sin ^{2}\theta}\frac{\partial^{2}u}{\partial \phi^{2}} =0
-    </men>
+    <md number="yes">
+   <mrow xml:id="eqn-3D_lalpsph2">   +2r\frac{\partial u}{\partial r}+\frac{1}{\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial u}{\partial \theta}\right)+\frac{1}{\sin ^{2}\theta}\frac{\partial^{2}u}{\partial \phi^{2}} =0
+    </mrow>
+    </md>
     Suppose, 
-    <men xml:id="eqn-3D_lalpsph3">
-     u(r,\theta,\phi) = R(r)\Theta(\theta)\Phi(\phi)
-    </men>
+    <md number="yes">
+    <mrow xml:id="eqn-3D_lalpsph3">  u(r,\theta,\phi) = R(r)\Theta(\theta)\Phi(\phi)
+       </mrow>
+    </md>
     be its solution.
     Then, 
-    <me>
+    <md>
        \left[\frac{r^{2}}{R}\frac{\partial^{2}R}{\partial r^{2}}+\frac{2r}{R}\frac{\partial R}{\partial r}+\frac{1}{\Theta\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial \Theta}{\partial \theta}\right)\right]\sin ^{2}\theta 
-    </me>
- <men xml:id="eqn-3D_lalpsph4">
-  = -\frac{1}{\Phi}\frac{\partial^{2}\Phi}{\partial \phi^{2}} = \lambda^{2}  \quad  \text{(say)}
- </men>
+    </md>
+ <md number="yes">
+ <mrow xml:id="eqn-3D_lalpsph4">  = -\frac{1}{\Phi}\frac{\partial^{2}\Phi}{\partial \phi^{2}} = \lambda^{2}  \quad  \text{(say)}
+  </mrow>
+ </md>
 
  considering eqn.<xref ref="eqn-3D_lalpsph4"/>,
- <men xml:id="eqn-3D_lalpsph5">
-  \frac{1}{\Phi}\frac{\partial^{2}\Phi}{\partial \phi^{2}} = -\lambda^{2} \quad \Rightarrow \Phi=Ce^{\pm i\lambda \phi}
- </men>
+ <md number="yes">
+<mrow xml:id="eqn-3D_lalpsph5">  \frac{1}{\Phi}\frac{\partial^{2}\Phi}{\partial \phi^{2}} = -\lambda^{2} \quad \Rightarrow \Phi=Ce^{\pm i\lambda \phi} 
+  </mrow> 
+ </md>
  and 
- <me>
+ <md>
    \frac{1}{R}\frac{\partial }{\partial r}\left(r^{2}\frac{\partial R}{\partial r}\right) 
- </me>
+ </md>
  
- <men xml:id="eqn-3D_lalpsph6">
-  -\frac{1}{\Theta\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial \Theta}{\partial \theta}\right)+\frac{\lambda^{2}}{\sin^{2}\theta} =n(n+1) \quad \text{(say)}
- </men>
+ <md number="yes">
+<mrow xml:id="eqn-3D_lalpsph6">   -\frac{1}{\Theta\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial \Theta}{\partial \theta}\right)+\frac{\lambda^{2}}{\sin^{2}\theta} =n(n+1) \quad \text{(say)}
+ </mrow>
+ </md>
  or,
- <men xml:id="eqn-3D_lalpsph7">
-  \frac{\partial }{\partial r}\left(r^{2}\frac{\partial R}{\partial r}\right)-n(n+1)R =0
- </men>
+ <md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph7"> \frac{\partial }{\partial r}\left(r^{2}\frac{\partial R}{\partial r}\right)-n(n+1)R =0
+    </mrow>
+ </md>
  and 
- <men xml:id="eqn-3D_lalpsph8">
-  \frac{1}{\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial \Theta}{\partial \theta}\right)+\left[n(n+1)-\frac{\lambda^{2}}{\sin^{2}\theta}\right]\Theta =0
- </men>	
+ <md number="yes">
+ <mrow xml:id="eqn-3D_lalpsph8">  \frac{1}{\sin\theta}\frac{\partial }{\partial \theta}\left(\sin\theta\frac{\partial \Theta}{\partial \theta}\right)+\left[n(n+1)-\frac{\lambda^{2}}{\sin^{2}\theta}\right]\Theta =0
+   </mrow>
+ </md>	
 
 As equation <xref ref="eqn-3D_lalpsph7"/> being the homogenous, put <m>r=e^{z} </m>, 
 hence equation <xref ref="eqn-3D_lalpsph7"/> reduces to 
-<me>
+<md>
   [D(D-1)+2D-n(n+1)]R=0  
-</me>
+</md>
 where, <m>D\equiv \frac{\partial }{\partial z}</m>.
 or, 
-<me>
+<md>
   [D^{2}+D-n(n+1)]R =0
-</me>
+</md>
 or,
-<me>
+<md>
   (D-n)(D+n+1)R =0
-</me>
+</md>
 
 or,
-<me>
+<md>
    D=n,-(n+1),
-</me>
-<men xml:id="eqn-3D_lalpsph9">
-  \therefore R=Ae^{nz}+Be^{-(n+1)z} = Ar^{n}+Br^{-n-1}
-</men>
+</md>
+<md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph9"> \therefore R=Ae^{nz}+Be^{-(n+1)z} = Ar^{n}+Br^{-n-1}
+    </mrow>
+</md>
 
 			 	
 again, if we put <m>\cos\theta =\mu </m> in equation <xref ref="eqn-3D_lalpsph8"/>, then since 
-<me>
+<md>
    \frac{\partial \Theta}{\partial\theta} = \frac{\partial \Theta}{\partial\mu} \cdot \frac{\partial \mu}{\partial\theta} =-\sin\theta \frac{\partial \Theta}{\partial\mu}
-</me>
+</md>
 or, 
-<me>
+<md>
  \frac{1}{\sin\theta} \frac{\partial }{\partial\theta}=-\frac{\partial }{\partial\mu}  
-</me>
+</md>
 
 
  we have,
- <me>
+ <md>
    \frac{\partial }{\partial\mu} \left\{(1-\mu^{2})\frac{\partial \Theta}{\partial\mu} \right\}+\left\{n(n+1)-\frac{\lambda^{2}}{1-\mu^{2}}\right\}\Theta =0 
- </me>
+ </md>
  Now,
-<men xml:id="eqn-3D_lalpsph10">
-  (1-\mu^{2})\frac{\partial^{2} \Theta}{\partial\mu^{2}}-2\mu \frac{\partial \Theta}{\partial\mu}+\left\{n(n+1)--\frac{\lambda^{2}}{1-\mu^{2}}\right\}\Theta =0
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-3D_lalpsph10"> (1-\mu^{2})\frac{\partial^{2} \Theta}{\partial\mu^{2}}-2\mu \frac{\partial \Theta}{\partial\mu}+\left\{n(n+1)--\frac{\lambda^{2}}{1-\mu^{2}}\right\}\Theta =0
+   </mrow> 
+</md>
 
 
 which is Legendre's associated differential equational and hence has the solution,
-<men xml:id="eqn-3D_lalpsph11">
-  \Theta =AP^{\lambda}_{n}(\mu)+BQ^{\lambda}_{n}(\mu)=AP^{\lambda}_{n}(\cos\theta)+BQ^{\lambda}_{n}(\cos\theta)
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph11"> \Theta =AP^{\lambda}_{n}(\mu)+BQ^{\lambda}_{n}(\mu)=AP^{\lambda}_{n}(\cos\theta)+BQ^{\lambda}_{n}(\cos\theta)
+    </mrow>
+</md>
    		
 Now as <m>\Theta</m> is the function of <m>\cos\theta </m>, then solution of equation 
 <xref ref="eqn-3D_lalpsph1"/> is in the form 
-<me>
+<md>
   u=(Ar^{n}+Br^{-n-1})\Theta(\cos\theta)e^{\pm i\lambda\phi}
-</me>
+</md>
 
 The summing over all <m>n</m>, the general solution of equation 
 <xref ref="eqn-3D_lalpsph1"/> may be written as 
-<men xml:id="eqn-3D_lalpsph12">
-  u(r,\theta,\phi) = \sum\limits_{n=0}^{\infty}(Ar^{n}+Br^{-n-1})\Theta(\cos\theta)e^{\pm i\lambda\phi}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph12"> u(r,\theta,\phi) = \sum\limits_{n=0}^{\infty}(Ar^{n}+Br^{-n-1})\Theta(\cos\theta)e^{\pm i\lambda\phi}
+     </mrow>
+</md>
  </p>
 
 <p>
   <term>Note 1.</term>
 If <m>\lambda=0</m>, then equation <xref ref="eqn-3D_lalpsph10"/> reduces to Legendre's equation, 
-<me>
+<md>
   \Theta = P_{n}(\mu)=P_{n}(\cos\theta)
-</me>
+</md>
 also, 
-<me>
+<md>
   \Theta = Q_{n}(\mu)=Q_{n}(\cos\theta).
-</me>
+</md>
 Thus, 
-<me>
+<md>
   \Theta = C_{n}P_{n}(\mu)+D_{n}Q_{n}(\mu) 
-</me>
+</md>
 
 so that	
-<me>
+<md>
     u(r,\theta,\phi) = \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n}+\frac{B_{n}}{r^{n+1}}\right)\{C_{n}P_{n}(\cos\theta) 
-</me>
+</md>
  
-<men xml:id="eqn-3D_lalpsph13">
-+D_{n}Q_{n}(\cos\theta)\} e^{\pm i\lambda\phi}
-</men>
+<md number="yes">
+<mrow xml:id="eqn-3D_lalpsph13"> +D_{n}Q_{n}(\cos\theta)\} e^{\pm i\lambda\phi} 
+   </mrow>
+</md>
 
 
 In case <m>D_{n}=0</m> under specific boundary conditions, 
 then <m>\Theta =  C_{n}P_{n}(\cos\theta)</m> 
 
 
-<men xml:id="eqn-3D_lalpsph14">
-   \therefore u= \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n} +\frac{B_{n}}{r^{n+1}}\right)C_{n}P_{n}(\cos\theta) e^{\pm i\lambda\phi}
-</men>
+<md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph14">  \therefore u= \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n} +\frac{B_{n}}{r^{n+1}}\right)C_{n}P_{n}(\cos\theta) e^{\pm i\lambda\phi}
+    </mrow>
+</md>
 </p>
 
 		<p>
    <term>Note 2.</term>   If there is axial symmetry about z - axis, then <m>u</m> 
    depens only upon <m>r</m> and <m>\theta</m> so that <m>\phi =0 </m> in equation 
    <xref ref="eqn-3D_lalpsph14"/>, 
-<men xml:id="eqn-3D_lalpsph15">
-  u(r,\theta) = \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n}+\frac{B_{n}}{r^{n+1}}\right)\{C_{n}P_{n}(\cos\theta)+D_{n}Q_{n}(\cos\theta)\}
-</men>
+<md number="yes">
+ <mrow xml:id="eqn-3D_lalpsph15">  u(r,\theta) = \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n}+\frac{B_{n}}{r^{n+1}}\right)\{C_{n}P_{n}(\cos\theta)+D_{n}Q_{n}(\cos\theta)\} 
+  </mrow>
+</md>
 
  If <m> D_{n}=0</m>,	
- <men xml:id="eqn-3D_lalpsph16">
-   u(r,\theta) = \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n}+\frac{B_{n}}{r^{n+1}}\right)C_{n}P_{n}(\cos\theta)
- </men>
+ <md number="yes">
+  <mrow xml:id="eqn-3D_lalpsph16">  u(r,\theta) = \sum\limits_{n=0}^{\infty}\left(A_{n}r^{n}+\frac{B_{n}}{r^{n+1}}\right)C_{n}P_{n}(\cos\theta)
+    </mrow>
+ </md>
       </p> 
 </subsubsection>
 </subsection>

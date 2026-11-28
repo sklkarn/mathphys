@@ -35,9 +35,9 @@
 </statement>
 <answer>
   <p>
-    <me>
+    <md>
       9\hat{i}-\hat{j}+32\hat{k}.
-    </me>
+    </md>
   </p>
 </answer>
 </exercise>
@@ -53,9 +53,9 @@
 </statement>
 <answer>
   <p>
-    <me>
+    <md>
       \frac{2.5}{3}[3\hat{i}+8\hat{j}+10\hat{k}]
-    </me>
+    </md>
   </p>
 </answer>
 </exercise>
@@ -274,18 +274,18 @@
   </statement>
   <answer>
     <p>
-      <me>
+      <md>
         \vec{F} =  F_{r}\hat{e}_{r}+F_{\theta}\hat{e}_{\theta}+F_{\phi}\hat{e}_{\phi}
-      </me>
-      <me>
+      </md>
+      <md>
          F_{r} = 2y\sin\theta\cos\phi-z\sin\theta\sin\phi+3x\cos\theta
-      </me>
-      <me>
+      </md>
+      <md>
         F_{\theta} = 2y\cos\theta\cos\phi-z\cos\theta\sin\phi-3x
-      </me>
-      <me>
+      </md>
+      <md>
         F_{\phi} = -2y\sin\phi-z\cos\phi.
-      </me>
+      </md>
     </p>
   </answer>
 </exercise>
@@ -304,23 +304,23 @@
   </statement>
   <answer>
     <p>
-      <me>
+      <md>
         \vec{v} =  v_{r}\hat{e}_{r}+v_{\theta}\hat{e}_{\theta}+v_{\phi}\hat{e}_{\phi};
-      </me>
-      <me>
+      </md>
+      <md>
          \vec{a}= a_{r}\hat{e}_{r}+a_{\theta}\hat{e}_{\theta}+a_{\phi}\hat{e}_{\phi}.
-      </me>
+      </md>
       where, <m> v_{r} =	\dot{r}, \hspace{4pt} v_{\theta} =	r\dot{\theta},  \hspace{4pt} v_{\phi} =	r\sin\theta\dot{\phi}</m>
      
-      <me>
+      <md>
        \text{and} \quad a_{r}=\ddot{r}-r\theta^{2}-r\sin^{2}\theta\dot{\phi}^{2};
-      </me>
-      <me>
+      </md>
+      <md>
         a_{\theta}=\frac{1}{r}\frac{d}{dt}(r^{2}\dot{\theta})-r\sin\theta\cos\phi\dot{\phi}^{2},
-      </me>
-      <me>
+      </md>
+      <md>
         a_{\phi}=\frac{1}{r\sin\theta}\frac{d}{dt}(r^{2}\sin^{2}\theta\dot{\phi}).
-      </me>
+      </md>
       
     </p>
   </answer>

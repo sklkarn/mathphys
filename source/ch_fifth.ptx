@@ -22,16 +22,16 @@
 
     <p>
     This complicated function may be expressed as a series of sines and cosines in the form of
-    <me>
+    <md>
       f(x)= \frac{a_{o}}{2}+a_{1}\cos x + a_{2}\cos 2x + \cdots + a_{n}\cos nx + \cdots 
-    </me>
-    <me>
+    </md>
+    <md>
       + b_{1}\sin x +b_{2}\sin 2x + \cdots  + b_{n}\sin nx + \cdots.
-    </me>
+    </md>
     
-    <me>
+    <md>
 	\therefore \quad  f(x) = \frac{a_{o}}{2} + \sum\limits_{n=1}^{\infty}\left[a_{n}\cos nx + b_{n}\sin nx\right].	
-    </me>
+    </md>
     This infinite series is called Fourier series where <m>a_{o} {,}a_{1} {,} a_{2}  
     \cdots{,} a_{n} {,}\cdots {,} b_{1} {,} b_{2} {,} \cdots{,} b_{n}{,} \cdots, </m> etc. 
     are called Fourier coefficients.

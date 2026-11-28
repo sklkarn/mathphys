@@ -13,35 +13,32 @@
     <solution>
       <p>
        Let 
-       <men xml:id="eqn-legneq1">
-        4x^{3}+6x^{2}+7x+2\equiv aP_{3}(x)+bP_{2}(x)+cP_{1}(x)+dP_{0}(x) 
-       </men>
-        <me>
-          =a\left[\frac{5}{2}x^{3}-\frac{3x}{2}\right]+b\left[\frac{3}{2}x^{2}-\frac{1}{2}\right]+c(x)+d(1)
-        </me>
-        <me>
-          =\frac{5ax^{3}}{2}-\frac{3ax}{2}+\frac{3bx^{2}}{2}-\frac{b}{2}+cx+d
-        </me>
-        <me>
-          =\frac{5ax^{3}}{2}+\frac{3bx^{2}}{2}+\left(-\frac{3a}{2}+c\right)x-\frac{b}{2}+d
-        </me>
-        Equating the coefficients of like powers of <m>x</m>, we have 
-        <me>
+       <md number="yes">
+       <mrow xml:id="eqn-legneq1">  4x^{3}+6x^{2}+7x+2\equiv aP_{3}(x)+bP_{2}(x)+cP_{1}(x)+dP_{0}(x) 
+        </mrow>
+       </md>
+        <md>
+          =a\left[\frac{5}{2}x^{3}-\frac{3x}{2}\right]+b\left[\frac{3}{2}x^{2}-\frac{1}{2}\right]+c(x)+d(1) \\
+           =\frac{5ax^{3}}{2}-\frac{3ax}{2}+\frac{3bx^{2}}{2}-\frac{b}{2}+cx+d \\
+            =\frac{5ax^{3}}{2}+\frac{3bx^{2}}{2}+\left(-\frac{3a}{2}+c\right)x-\frac{b}{2}+d
+        </md>
+             Equating the coefficients of like powers of <m>x</m>, we have 
+        <md>
           \frac{5a}{2}=4 \quad \Rightarrow a =\frac{8}{5};
-        </me>
-        <me>
+        </md>
+        <md>
          \frac{3b}{2}=6 \quad \Rightarrow b =4
-        </me>
-        <me>
+        </md>
+        <md>
           \frac{-3a}{2}+c=7 \quad \Rightarrow -\frac{3}{2}\cdot\frac{8}{5}+c =7 \quad \Rightarrow c=\frac{47}{5}
-        </me>
-        <me>
+        </md>
+        <md>
           \frac{-b}{2}+d=2 \quad \Rightarrow -\frac{4}{2}+d=2 \quad \Rightarrow d=4.
-        </me>
+        </md>
         Putting these values in eqn. <xref ref="eqn-legneq1"/>, we get - 
-        <me>
+        <md>
           \frac{8}{5}P_{3}(x)+4P_{2}(x)+\frac{47}{5}P_{1}(x)+4P_{0}(x) 
-        </me>
+        </md>
       </p>
     </solution>
   </example>
@@ -52,14 +49,14 @@
         Show that <m>P_{n}(-x)=(-1)^{n}P_{n}(x)</m> and hence prove that 
         <ol>
           <li>
-            <me>
+            <md>
                P_{2m}(-x)=P_{2m}(x) 
-            </me>
+            </md>
           </li>
           <li>
-            <me>
+            <md>
               P_{2m+1}(-x)=-P_{2m+1}(x)
-            </me>
+            </md>
             </li>
         </ol>
       </p>
@@ -67,47 +64,43 @@
     <solution>
       <p>
         We know that 
-        <me>
+        <md>
            P_{n}(x)=\sum\limits_{r=0}^{N}(-1)^{r}\frac{(2n-2r)!}{2^{n}r!(n-r)!(n-2r)!}x^{n-2r};
-        </me>
+        </md>
         where,
-        <me>
+        <md>
           N= \begin{cases} 
           \frac{n}{2},\quad \text{for n even}\\ 
           =\frac{n-1}{2},\quad \text{for n odd.} 
           \end{cases}
-        </me>
+        </md>
         Thus 
-        <me>
-          P_{n}(-x)=\sum\limits_{r=0}^{N}(-1)^{r}\frac{(2n-2r)!}{2^{n}r!(n-r)!(n-2r)!}(-1)^{n-2r}x^{n-2r}	
-        </me>
-        <me>
-           =(-1)^{n}\sum\limits_{r=0}^{N}(-1)^{r}\frac{(2n-2r)!}{2^{n}r!(n-r)!(n-2r)!}x^{n-2r} =(-1)^{n}  P_{n}(x)
-        </me>
-        <me>
-          \therefore \quad P_{n}(-x)=(-1)^{n}P_{n}(x)
-        </me>
-        Now, 
+        <md>
+          P_{n}(-x)=\sum\limits_{r=0}^{N}(-1)^{r}\frac{(2n-2r)!}{2^{n}r!(n-r)!(n-2r)!}(-1)^{n-2r}x^{n-2r}	\\
+             =(-1)^{n}\sum\limits_{r=0}^{N}(-1)^{r}\frac{(2n-2r)!}{2^{n}r!(n-r)!(n-2r)!}x^{n-2r} =(-1)^{n}  P_{n}(x) \\
+                  \therefore \quad P_{n}(-x)=(-1)^{n}P_{n}(x)
+        </md>
+            Now, 
         <ol>
           <li>
             if <m>n=2m</m>, we have 
-            <me>
+            <md>
               P_{2m}(-x)=(-1)^{2m}P_{2m}(x)
-            </me>
+            </md>
             or,
-            <me>
+            <md>
               P_{2m}(-x)= P_{2m}(x) 
-            </me>
+            </md>
           </li>
           <li>
             if <m>n=2m+1</m>, we have
-            <me>
+            <md>
               P_{2m+1}(-x)=(-1)^{2m+1}P_{2m+1}(x)
-            </me>
+            </md>
             or,
-            <me>
+            <md>
               P_{2m+1}(-x)= - P_{2m+1}(x) 
-            </me>
+            </md>
             </li>
         </ol>
       </p>
@@ -118,46 +111,37 @@
     <statement>
       <p>
         Assuming that a polynomial <m>f(x) </m> of degree <m>n</m> can be written as 
-        <me>
+        <md>
           f(x)=\sum\limits_{n=0}^{\infty}a_{n}P_{n}(x),
-        </me>
+        </md>
         show that
-        <me>
+        <md>
           a_{n}\frac{2}{2n+1}= \int\limits_{-1}^{+1}f(x)P_{n}(x)\,dx.
-        </me>	
+        </md>	
       </p>
     </statement>
     <solution>
       <p>
-        <me>
+        <md>
           f(x) =\sum\limits_{n=0}^{\infty}a_{n}P_{n}(x)=a_{0}P_{0}(x)+a_{1}P_{1}(x)+a_{2}P_{2}(x)+\cdots+a_{n}P_{n}(x)+\cdots
-        </me>
+        </md>
         Multiplying both sides by <m>P_{n}(x)</m>, we get - 
-        <me>
-          f(x)P_{n}(x)= a_{0}P_{0}(x)P_{n}(x)+a_{1}P_{1}(x)P_{n}(x)
-        </me>
-        <me>
-          +a_{2}P_{2}(x)P_{n}(x)+\cdots+a_{n}P^{2}_{n}(x)+\cdots
-        </me>
+        <md>
+          f(x)P_{n}(x)= a_{0}P_{0}(x)P_{n}(x)+a_{1}P_{1}(x)P_{n}(x) \\
+            +a_{2}P_{2}(x)P_{n}(x)+\cdots+a_{n}P^{2}_{n}(x)+\cdots
+        </md>
+             or,
+        <md>
+          \int\limits_{-1}^{+1}f(x)P_{n}(x)\,dx \\
+            =\int\limits_{-1}^{+1}\left[a_{0}P_{0}(x)P_{n}(x)+a_{1}P_{1}(x)P_{n}(x)\right.
+        </md>
+            <md>
+          \left. +a_{2}P_{2}(x)P_{n}(x)+\cdots+a_{n}P^{2}_{n}(x)+\cdots\right]\,dx \\
+            =[0+0+\cdots+a_{n}\frac{2}{2n+1}+\cdots] \\
+              \therefore \quad a_{n}\frac{2}{2n+1} = \int\limits_{-1}^{+1}f(x)P_{n}(x)\,dx 
+        </md>
         
-        or,
-        <me>
-          \int\limits_{-1}^{+1}f(x)P_{n}(x)\,dx
-        </me>
-        <me>
-          =\int\limits_{-1}^{+1}\left[a_{0}P_{0}(x)P_{n}(x)+a_{1}P_{1}(x)P_{n}(x)\right.
-        </me>
-        <me>
-          \left. +a_{2}P_{2}(x)P_{n}(x)+\cdots+a_{n}P^{2}_{n}(x)+\cdots\right]\,dx
-        </me>
-        
-        <me>
-          =[0+0+\cdots+a_{n}\frac{2}{2n+1}+\cdots]
-        </me>
-        <me>
-          \therefore \quad a_{n}\frac{2}{2n+1} = \int\limits_{-1}^{+1}f(x)P_{n}(x)\,dx 
-        </me>
-      </p>
+            </p>
     </solution>
   </example>
 
@@ -165,46 +149,40 @@
     <statement>
       <p>
         From the values of Legendre's polynomials, prove that 
-        <me>
+        <md>
           x^{3}=\frac{1}{5}\left[2P_{3}(x) +3P_{1}(x)\right].
-        </me>
+        </md>
       </p>
     </statement>
     <solution>
       <p>
         Let 
-        <men xml:id="eqn-legneq2">
-          x^{3} = aP_{3}(x)+bP_{2}(x)+cP_{1}(x)+dP_{0}(x)
-        </men>
-        <me>
-          =a\frac{1}{2}(5x^{3}-3x)+b\frac{1}{2}(3x^{2}-1)+c(x)+d(1) 
-        </me>
-        <me>
-           =\frac{5ax^{3}}{2}-\frac{3ax}{2}+\frac{3bx^{2}}{2}-\frac{b}{2}+d 
-        </me>
-        
-        <me>
-          =\frac{5ax^{3}}{2}+\frac{3bx^{2}}{2}+\left(-\frac{3a}{2}+c\right)x-\frac{b}{2}+d
-        </me>
-        equating the coefficients of like powers of <m>x</m>, we get -
-        <me>
+        <md number="yes">
+         <mrow xml:id="eqn-legneq2"> x^{3} = aP_{3}(x)+bP_{2}(x)+cP_{1}(x)+dP_{0}(x)
+            </mrow>
+        </md>
+        <md>
+          =a\frac{1}{2}(5x^{3}-3x)+b\frac{1}{2}(3x^{2}-1)+c(x)+d(1)  \\
+           =\frac{5ax^{3}}{2}-\frac{3ax}{2}+\frac{3bx^{2}}{2}-\frac{b}{2}+d  \\
+             =\frac{5ax^{3}}{2}+\frac{3bx^{2}}{2}+\left(-\frac{3a}{2}+c\right)x-\frac{b}{2}+d
+        </md>
+                equating the coefficients of like powers of <m>x</m>, we get -
+        <md>
           \frac{5a}{2}=1 \quad \Rightarrow a = \frac{2}{5};
-        </me>
-        <me>
-          \frac{3b}{2}=0 \quad \Rightarrow b = 0;
-        </me>
-        <me>
+        </md>
+        <md>
+          \frac{3b}{2}=0 \quad \Rightarrow b = 0; \\
           -\frac{3a}{2}+c=0 \quad \Rightarrow c = \frac{3}{2}\cdot\frac{2}{5}=\frac{3}{5};
-        </me>
-        and 
-        <me>
+        </md>
+            and 
+        <md>
           -\frac{b}{2}+d=0 \quad \Rightarrow d =0.
-        </me>
+        </md>
         Putting these values in eqn. <xref ref="eqn-legneq2"/>, we get - 
-        <me>
+        <md>
           x^{3} = \frac{2}{5}P_{3}(x)+\frac{3}{5}P_{1}(x) 
           =\frac{1}{5}\left[2P_{3}(x)+3P_{1}(x)\right]. 
-        </me>
+        </md>
       </p>
     </solution>
   </example>
@@ -218,31 +196,25 @@
     </statement>
     <solution>
       <p>
-        <me>
-          \int\limits_{-1}^{+1}x^{m}P_{n}(x)\,dx =\int\limits_{-1}^{+1}x^{m}\frac{1}{2^{n}n!}\frac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\,dx 
-        </me>
-        <me>
-          = \frac{1}{2^{n}n!}\int\limits_{-1}^{+1}x^{m}\frac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\,dx
-        </me>
-        On integrating by parts we get - 
-        <me>
-          =\frac{1}{2^{n}n!}\left[\left\{x^{m}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\right\}_{-1}^{+1}-\int\limits_{-1}^{+1}mx^{m-1}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\,dx\right]
-        </me>
-        <me>
-          =0-\frac{m}{2^{n}n!}\int\limits_{-1}^{+1}x^{m-1}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\,dx
-        </me>
-        Integrating we have
-        <me>
+        <md>
+          \int\limits_{-1}^{+1}x^{m}P_{n}(x)\,dx =\int\limits_{-1}^{+1}x^{m}\frac{1}{2^{n}n!}\frac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\,dx  \\
+           = \frac{1}{2^{n}n!}\int\limits_{-1}^{+1}x^{m}\frac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\,dx
+        </md>
+               On integrating by parts we get - 
+        <md>
+          =\frac{1}{2^{n}n!}\left[\left\{x^{m}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\right\}_{-1}^{+1}-\int\limits_{-1}^{+1}mx^{m-1}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\,dx\right] \\
+           =0-\frac{m}{2^{n}n!}\int\limits_{-1}^{+1}x^{m-1}\frac{d^{n-1}}{dx^{n-1}}(x^{2}-1)^{n}\,dx
+        </md>
+                Integrating we have
+        <md>
           =(-1)^{2}\frac{m(m-1)}{2^{n}n!}\int\limits_{-1}^{+1}x^{m-2}\frac{d^{n-2}}{dx^{n-2}}(x^{2}-1)^{n}\,dx
-        </me>
+        </md>
         Integrating <m>m-2 </m> times, we get -
-        <me>
-          =(-1)^{m}\frac{m(m-1)\cdots 2\cdot 1}{2^{n}n!}\int\limits_{-1}^{+1}\frac{d^{n-m}}{dx^{n-m}}(x^{2}-1)^{n}\,dx 
-        </me>
-        <me>
-          =\frac{(-1)^{m}m!}{2^{n}n!}\left[\frac{d^{n-m-1}}{dx^{n-m-1}}(x^{2}-1)^{n}\right]_{-1}^{+1}=0.
-        </me>
-      </p>
+        <md>
+          =(-1)^{m}\frac{m(m-1)\cdots 2\cdot 1}{2^{n}n!}\int\limits_{-1}^{+1}\frac{d^{n-m}}{dx^{n-m}}(x^{2}-1)^{n}\,dx \\
+           =\frac{(-1)^{m}m!}{2^{n}n!}\left[\frac{d^{n-m-1}}{dx^{n-m-1}}(x^{2}-1)^{n}\right]_{-1}^{+1}=0.
+        </md>
+            </p>
     </solution>
   </example>
  </paragraphs>

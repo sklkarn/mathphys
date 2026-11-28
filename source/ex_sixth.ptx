@@ -18,18 +18,18 @@
  <exercise>
   <p>
     Find cosine transform of function <m>f(x)</m> such that 
-    <me>
+    <md>
       f(x)=\begin{cases}
-\cos x,   &amp; \text{when}  \quad   0 \lt x \lt a\\
+\cos x,   &amp; \text{when}  \quad   0 \lt x \lt a \\
 0,    &amp; \text{when}  \quad   x \gt a
 \end{cases}
-    </me>
+    </md>
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           \frac{1}{2}\left[\frac{\sin(1+s)a}{1+s}+\frac{\sin(1-s)a}{1-s}\right]
-        </me>
+        </md>
       </p>
     </answer>
  </exercise>
@@ -48,18 +48,18 @@
 <exercise>
   <p>
     Find the Fourier complex transform of <m>f(x)</m>, 
-    if <me>
+    if <md>
       f(x)=\begin{cases}
-e^{-i\omega x},   &amp; \text{when}  \quad   a \lt x \lt b\\
+e^{-i\omega x},   &amp; \text{when}  \quad   a \lt x \lt b \\
 0,    &amp; \text{when}  \quad   x \lt a, x \gt b
 \end{cases}
-    </me>
+    </md>
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           i\left[\frac{e^{-i(s_\omega)b}-e^{-i(s_\omega)a}}{s+\omega}\right]
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
@@ -70,9 +70,9 @@ e^{-i\omega x},   &amp; \text{when}  \quad   a \lt x \lt b\\
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           \frac{s^{2}-a^{2}}{(s^{2}-a^{2})^{2}}.
-        </me>
+        </md>
         
       </p>
     </answer>
@@ -80,48 +80,49 @@ e^{-i\omega x},   &amp; \text{when}  \quad   a \lt x \lt b\\
 
 <exercise>
   <p>
-    Evaluate  <me>
+    Evaluate  
+    <md>
       \mathscr{L}\{\frac{\sin t}{t}\}
-    </me>
+    </md>
     </p>
     <answer>
       <p>
-        <me>
+        <m>
           \cot^{-1}s.
-        </me>
+        </m>
       </p>
     </answer>
 </exercise>
 <exercise>
   <p>
     Find the Laplace Transform of <m>f(t)</m> defined as 
-<me>
+<md>
   f(t) =\begin{cases}
 t+1, \quad 0 \leq t \leq 2\\
 3, \quad t  \gt 2
 \end{cases}
-</me>
+</md>
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           \frac{1}{s^{2}}[s+1-e^{-2s}].
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
 
 <exercise>
   <p>
-    Find 	<me>
+    Find 	<md>
       \mathscr{L}^{-1}\{\frac{1}{s^{4}}\}
-    </me>
+    </md>
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           \frac{t^{3}}{6}.
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
@@ -139,15 +140,15 @@ t+1, \quad 0 \leq t \leq 2\\
 
 <exercise>
   <p>
-     Evaluate 	<me>
+     Evaluate 	<md>
       \mathscr{L}^{-1}\{\frac{2s-1}{s^{2}-s}\}
-     </me>
+     </md>
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           1-\frac{3}{2}e^{-t}+\frac{1}{2}e^{t}.
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
@@ -155,15 +156,15 @@ t+1, \quad 0 \leq t \leq 2\\
 <exercise>
   <p>
     Use convolution theorem to find 
-    <me>
+    <md>
       \mathscr{L}^{-1}\{\frac{s^{2}}{(s^{2}+4)^{2}}\}
-    </me> 
+    </md> 
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           \frac{1}{2}\left[t\cos 2t+\frac{1}{2}\sin 2t\right].
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
@@ -171,25 +172,25 @@ t+1, \quad 0 \leq t \leq 2\\
 <exercise>
   <p>
     Using Laplace transform, solve the following differential equation  
-<me>
+<md>
   y''+2y'+2y = 5\sin t
-</me>
+</md>
 where <m>y(0)=y'(0)=0</m>  at <m>t=0</m>.  
     </p>
     <answer>
       <p>
-        <me>
+        <md>
           e^{-t}[\cos t+\sin t]-2\cos t+\sin t.
-        </me>
+        </md>
       </p>
     </answer>
 </exercise>
 
 <exercise>
   <p>
-    Prove that <me>
+    Prove that <md>
       \int\limits_{0}^{\infty}e^{-x^{2}}\,dx = \frac{\pi}{2}.
-    </me>
+    </md>
     </p>
 </exercise>
  </exercises>

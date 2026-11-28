@@ -17,70 +17,35 @@
 <title>Bessel’s Differential Equation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
-<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
-<script>
-var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
-window.MathJax = {
-  "tex": {
-    "inlineMath": [
-      [
-        "\\(",
-        "\\)"
-      ]
-    ],
-    "tags": "none",
-    "tagSide": "right",
-    "tagIndent": ".8em",
-    "packages": {
-      "[+]": [
-        "base",
-        "extpfeil",
-        "ams",
-        "amscd",
-        "color",
-        "newcommand",
-        "knowl"
-      ]
-    }
-  },
-  "options": {
-    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
-    "processHtmlClass": "process-math"
-  },
-  "chtml": {
-    "scale": 0.98,
-    "mtextInheritFont": true
-  },
-  "loader": {
-    "load": [
-      "input/asciimath",
-      "[tex]/extpfeil",
-      "[tex]/amscd",
-      "[tex]/color",
-      "[tex]/newcommand",
-      "[pretext]/mathjaxknowl3.js"
-    ],
-    "paths": {
-      "pretext": "_static/pretext/js/lib"
-    }
-  },
-  "startup": {
-    pageReady() {
-      return MathJax.startup.defaultPageReady().then(function () {
-      console.log("in ready function");
-      rsMathReady();
-      }
-    )}
-  }
-};
-</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: ' '; }
+@counter-style ptx-marker-2 { system: extends upper-roman; prefix: ''; suffix: ' '; }
+@counter-style ptx-marker-3 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-4 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-5 { system: extends upper-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-7 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta property="og:type" content="book">
-<meta property="book:title" content="Mathematical Methods">
-<meta property="book:author" content="Sunil Karna">
-<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<meta name="twitter:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta property="og:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta property="book:title" content="Mathematical Methods: For Undergraduate Physics">
+<meta name="twitter:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta property="og:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
 <!--** Runestone components to run locally in reader's browser **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
@@ -102,35 +67,61 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '7.13.5';
+eBookConfig.runestone_version = '8.4.4';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.52176322e2c1dde5.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.bbf2283c5c1d4f99.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
-<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
-<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
 <body id="changeme" class="pretext book ignore-math">
-<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
-<h1 class="heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></h1>
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="mathphys.html"><span class="title">Mathematical Methods</span> <span class="subtitle">For Undergraduate Physics</span></a></div>
 <p class="byline">Sunil Karna</p>
 </div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
-<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="searchbox">
-<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
-<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
-<div class="search-results-controls">
-<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="backmatter-6.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
 </div>
-<h2 class="search-results-heading">Search Results: </h2>
-<div id="searchempty" class="searchempty"><span>No results.</span></div>
-<ol id="searchresults" class="searchresults"></ol>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
 </div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
 </div>
-<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="sec_fourth-examplesC.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_fourth.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_fourth-examplesD.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec_fourth-examplesC.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch_fourth.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_fourth-examplesD.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} 
 \newcommand{\Z}{\mathbb Z} 
 \newcommand{\Q}{\mathbb Q} 
@@ -142,10 +133,10 @@ eBookConfig.enable_chatcodes =  false;
 \newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
 \)</span></div>
 <div class="ptx-page">
-<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
 <li class="toc-item toc-frontmatter">
 <div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
 <li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
 <li class="toc-item toc-dedication"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Dedication</span></a></div></li>
 <li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
@@ -154,13 +145,14 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_first.html" class="internal"><span class="codenumber">1</span> <span class="title">Vector Analysis</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_first" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_first-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-intro.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Vector Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-intro" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-intro.html#subsec_addvec-subsection" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Addition of Vectors</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec_addvec-subsection" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_subvec" class="internal"><span class="codenumber">1.1.1.1</span> <span class="title">Subtraction of Vectors</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_mltvec" class="internal"><span class="codenumber">1.1.1.2</span> <span class="title">Scalar Multiplication of a Vector</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec_compntvec" class="internal"><span class="codenumber">1.1.1.3</span> <span class="title">Components of a Vector</span></a></div></li>
@@ -171,7 +163,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsec-lincombvects" class="internal"><span class="codenumber">1.1.4</span> <span class="title">Linear Combination of Vectors</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-intro.html#subsec-prodvect" class="internal"><span class="codenumber">1.1.5</span> <span class="title">Product of Two Vectors</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-prodvect" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-dotprod" class="internal"><span class="codenumber">1.1.5.1</span> <span class="title">Scalar or Dot Product</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-intro.html#subsubsec-crosprod" class="internal"><span class="codenumber">1.1.5.2</span> <span class="title">Vector or Cross Product</span></a></div></li>
 </ul>
@@ -184,28 +176,28 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-field.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Field</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-field" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-gradscf" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gradient of a Scalar Function</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-gradscf" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-delphi" class="internal"><span class="codenumber">1.2.1.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{ \nabla \phi}\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-dirderv" class="internal"><span class="codenumber">1.2.1.2</span> <span class="title">Directional Derivative</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-div_vecfunc" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Divergence of  a  Vector  Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-div_vecfunc" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_diver" class="internal"><span class="codenumber">1.2.2.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\bigtriangledown}\cdot\vec{F}\)</span></span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_first-field.html#subsec-curl_vect" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Curl of a Vector Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-curl_vect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_first-field.html#subsubsec-signif_curl" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Physical Significance of <span class="process-math">\(\vec{\nabla}\times \vec{F}\)</span></span></a></div></li></ul>
 </li>
 </ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesA.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-vectinteg.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Vector Integration</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-vectinteg" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-lineint" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The Line Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-surf_int" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The Surface Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-vectinteg.html#subsec-volint" class="internal"><span class="codenumber">1.4.3</span> <span class="title">The Volume Integral</span></a></div></li>
@@ -216,7 +208,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_first-examplesB.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_first-curvcord.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Curvilinear Coordinates</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_first-curvcord" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-grad_curvcord" class="internal"><span class="codenumber">1.6.1</span> <span class="title">The Gradient in Curvilinear Coordinates</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-div_curvcord" class="internal"><span class="codenumber">1.6.2</span> <span class="title">The Divergence in Curvilinear Coordinates</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_first-curvcord.html#subsec-curl_curvcord" class="internal"><span class="codenumber">1.6.3</span> <span class="title">The Curl in Curvilinear Coordinates</span></a></div></li>
@@ -231,16 +223,19 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_second.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Vector Space</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_second" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_second-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_second-intro.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector Space</span></a></div>
-<ul class="structural toc-item-list">
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div></li>
-<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li>
+<ul id="ptx-toc-group-sec_second-intro" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec_second-intro.html#subsec-2add_vects" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Addition of Vectors</span></a></div>
+<ul id="ptx-toc-group-subsec-2add_vects" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2mult_vects" class="internal"><span class="codenumber">2.1.1.1</span> <span class="title">Multiplication of Vectors by Scalars</span></a></div></li></ul>
+</li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsec-2lin_depnd" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Linear Dependence and Independence</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-intro.html#subsec-2dimen_vect" class="internal"><span class="codenumber">2.1.3</span> <span class="title">Dimensionality of a Vector Space</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2dimen_vect" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-inner_prod" class="internal"><span class="codenumber">2.1.3.1</span> <span class="title">Inner Product</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-intro.html#subsubsec-2gram_orth" class="internal"><span class="codenumber">2.1.3.2</span> <span class="title">Gram Schmidt’s Orthogonalization</span></a></div></li>
 </ul>
@@ -252,10 +247,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_second-examplesA.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_second-matrix.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Matrix</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_second-matrix" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-matrix.html#subsec-matrx_algb" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Matrix Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-matrx_algb" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-add_subt" class="internal"><span class="codenumber">2.3.1.1</span> <span class="title">Addition</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-multp" class="internal"><span class="codenumber">2.3.1.2</span> <span class="title">Multiplication</span></a></div></li>
 </ul>
@@ -265,7 +260,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsec-herm_conj" class="internal"><span class="codenumber">2.3.4</span> <span class="title">Hermitian Conjugate of a Matrix, <span class="process-math">\(A^{\dagger}\)</span></span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_second-matrix.html#subsec-sq_mat" class="internal"><span class="codenumber">2.3.5</span> <span class="title">Special Square Matrices</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-sq_mat" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-unit_mat" class="internal"><span class="codenumber">2.3.5.1</span> <span class="title">Unit or Identity Matrix:</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-dia_mat" class="internal"><span class="codenumber">2.3.5.2</span> <span class="title">Diagonal Matrix</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_second-matrix.html#subsubsec-inv_mat" class="internal"><span class="codenumber">2.3.5.3</span> <span class="title">The Inverse, Singular, and Non - Singular Matrices</span></a></div></li>
@@ -291,13 +286,14 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_third.html" class="internal"><span class="codenumber">3</span> <span class="title">Tensor Analysis</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_third" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_third-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Rank of a Tensor</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_third-intro" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_third-intro.html#subsec-cont_cov" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Contravarient and Covarient Tensors</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-cont_cov" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsubsec-discus_trans" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Discussion</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-skew_tens" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Symmetric and Antisymmetric Tensors</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-intro.html#subsec-coord_trans" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Transformation of Coordinates</span></a></div></li>
@@ -305,7 +301,7 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-tens_alg.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Tensor Algebra</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_third-tens_alg" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-dummy" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Dummy Suffix</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-tens_alg.html#subsec-metric" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The line element and a metric tensor</span></a></div></li>
 </ul>
@@ -313,21 +309,22 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_third-examplesA.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_third-mit.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Moment of Inertia Tensor</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_third-mit" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_third-mit.html#subsec-stress_tensor" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Stress Tensor</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Exercise</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter contains-active">
 <div class="toc-title-box"><a href="ch_fourth.html" class="internal"><span class="codenumber">4</span> <span class="title">Differential Equations</span></a></div>
-<ul class="structural toc-item-list contains-active">
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch_fourth">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_fourth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-diff.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Solution of a Differential Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_fourth-diff" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-first_order-diff" class="internal"><span class="codenumber">4.1.1</span> <span class="title">First Order Linear Differential Equation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-diff.html#subsec-second_order-diff" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Second Order Linear Differential Equations</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-second_order-diff" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-leqconst_coeff" class="internal"><span class="codenumber">4.1.2.1</span> <span class="title">Linear Equations with Constant Coefficients</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-PI-funct" class="internal"><span class="codenumber">4.1.2.2</span> <span class="title">General Method of Finding the Particular Integral of Any Function <span class="process-math">\(\phi(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-diff.html#subsubsec-var_coef" class="internal"><span class="codenumber">4.1.2.3</span> <span class="title">Linear Equations with Variable Coefficients</span></a></div></li>
@@ -338,14 +335,14 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesA.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-power.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Power Series Method</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_fourth-power" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fourth-power.html#subsec-reg_sing" class="internal"><span class="codenumber">4.3.1</span> <span class="title">When <span class="process-math">\(x=0\)</span> is a Regular Singular Point of the Equation</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesB.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-spfunc.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Special Functions</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-spfunc" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsec-Legnd_eq" class="internal"><span class="codenumber">4.5.1</span> <span class="title">Legendre’s Differential Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-Legnd_eq" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legn_rodrg" class="internal"><span class="codenumber">4.5.1.1</span> <span class="title">Rodrigue’s Formula</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-legnd" class="internal"><span class="codenumber">4.5.1.2</span> <span class="title">Legendre Polynomials</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-spfunc.html#subsubsec-genrt_legn" class="internal"><span class="codenumber">4.5.1.3</span> <span class="title">Generating Function for <span class="process-math">\(P_{n}(x)\)</span></span></a></div></li>
@@ -359,9 +356,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesC.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Examples C</span></a></div></li>
 <li class="toc-item toc-section contains-active">
 <div class="toc-title-box"><a href="sec_fourth-besslfn.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Bessel’s Differential Equation</span></a></div>
-<ul class="structural toc-item-list active"><li class="toc-item toc-subsection">
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec_fourth-besslfn"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsec-bessl_fn" class="internal"><span class="codenumber">4.7.1</span> <span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-bessl_fn" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn" class="internal"><span class="codenumber">4.7.1.1</span> <span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_intg" class="internal"><span class="codenumber">4.7.1.2</span> <span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-besslfn.html#subsubsec-bessl_recr" class="internal"><span class="codenumber">4.7.1.3</span> <span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span></a></div></li>
@@ -372,9 +369,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesD.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Examples D</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-hermtfn.html" class="internal"><span class="codenumber">4.9</span> <span class="title">Hermite Differential Equation</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-hermtfn" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsec-hermit-pol" class="internal"><span class="codenumber">4.9.1</span> <span class="title">Hermite Polynomials <span class="process-math">\(H_{n}(x)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-hermit-pol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_genfn" class="internal"><span class="codenumber">4.9.1.1</span> <span class="title">Generating Function for <span class="process-math">\(H_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_rodrg" class="internal"><span class="codenumber">4.9.1.2</span> <span class="title">Rodrigue’s Formula for Hermite Polynomials</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-hermtfn.html#subsubsec-hermt_recr" class="internal"><span class="codenumber">4.9.1.3</span> <span class="title">Recurrence Relation for Hermite Polynomials</span></a></div></li>
@@ -385,9 +382,9 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fourth-examplesE.html" class="internal"><span class="codenumber">4.10</span> <span class="title">Examples E</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fourth-lagurfn.html" class="internal"><span class="codenumber">4.11</span> <span class="title">Laguerre Differential Equation</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fourth-lagurfn" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsec-laguer_pol" class="internal"><span class="codenumber">4.11.1</span> <span class="title">Laguerre’s Polynomial</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-laguer_pol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_genfn" class="internal"><span class="codenumber">4.11.1.1</span> <span class="title">Generating Function for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_rodr" class="internal"><span class="codenumber">4.11.1.2</span> <span class="title">Rodrigue’s Differential Formula for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fourth-lagurfn.html#subsubsec-laguer_recr" class="internal"><span class="codenumber">4.11.1.3</span> <span class="title">Recurrence Relation for <span class="process-math">\(L_{n}(x)\)</span></span></a></div></li>
@@ -401,23 +398,24 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_fifth.html" class="internal"><span class="codenumber">5</span> <span class="title">Fourier Series</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_fifth" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_fifth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-intro.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Direchlet’s Conditions</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec_fifth-intro" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-intro.html#subsec-fourier_coef" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Determination of Fourier Coefficients</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesA.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-trig.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Fourier Cosine and Sine Series</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsection">
+<ul id="ptx-toc-group-sec_fifth-trig" class="structural toc-item-list"><li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_fifth-trig.html#subsec-fourier_sum" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Summing of Fourier Series</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-fourier_sum" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_fifth-trig.html#subsubsec-half_range" class="internal"><span class="codenumber">5.3.1.1</span> <span class="title">Half - Range Series</span></a></div></li></ul>
 </li></ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_fifth-examplesB.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_fifth-frinterval.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Change of Interval</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_fifth-frinterval" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_complex" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Complex Form of Fourier Series</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-fourier_intg" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Fourier Integral</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_fifth-frinterval.html#subsec-gibbs_phen" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Gibb’s Phenomenon</span></a></div></li>
@@ -429,14 +427,15 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_sixth.html" class="internal"><span class="codenumber">6</span> <span class="title">Integral Transform</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_sixth" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_sixth-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-ftrans.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Dirac Delta Function</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-ftrans" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-dirac_prop" class="internal"><span class="codenumber">6.1.1</span> <span class="title">Properties of Delta functions</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsec-fourier_trans" class="internal"><span class="codenumber">6.1.2</span> <span class="title">Fourier Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-fourier_trans" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fourier_inttrans" class="internal"><span class="codenumber">6.1.2.1</span> <span class="title">Fourier Integral Theorem</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-ftrans.html#subsubsec-fint_forms" class="internal"><span class="codenumber">6.1.2.2</span> <span class="title">Different Forms of Fourier Integral.</span></a></div></li>
 </ul>
@@ -453,10 +452,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesA.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-Ltrans" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-Prop_LapTrans" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Properties of Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-Prop_LapTrans" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Lap_linear" class="internal"><span class="codenumber">6.3.1.1</span> <span class="title">Linear Property</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Ishift" class="internal"><span class="codenumber">6.3.1.2</span> <span class="title">First-Shifting Property</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Inv_LapTrans" class="internal"><span class="codenumber">6.3.1.3</span> <span class="title">Inverse Laplace Transforms</span></a></div></li>
@@ -464,7 +463,7 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsec-derv_LT" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Laplace Transform of the Derivative of <span class="process-math">\(f(t)\)</span></span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-derv_LT" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-nderv_LT" class="internal"><span class="codenumber">6.3.2.1</span> <span class="title">Laplace Transform of Derivative of order <span class="process-math">\(n\)</span></span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-Ltrans.html#subsubsec-Int_LT" class="internal"><span class="codenumber">6.3.2.2</span> <span class="title">Laplace Transform of Integral of <span class="process-math">\(f(t)\)</span></span></a></div></li>
 </ul>
@@ -477,16 +476,16 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_sixth-examplesB.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Examples B</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Solution of Differential Equations by Laplace Transforms</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_sixth-diffLT" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-usf_LT1" class="internal"><span class="codenumber">6.5.1</span> <span class="title">Unit Step Function</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-usf_LT1" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-usf_LT2" class="internal"><span class="codenumber">6.5.1.1</span> <span class="title">Laplace Transform of Unit Step Function</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-ssp_LT" class="internal"><span class="codenumber">6.5.2</span> <span class="title">Second-Shifting Property</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-pf_LT" class="internal"><span class="codenumber">6.5.3</span> <span class="title">Priodic Functions</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsec-conv_LT" class="internal"><span class="codenumber">6.5.4</span> <span class="title">Convolution Theorem</span></a></div>
-<ul class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-conv_LT" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_sixth-diffLT.html#subsubsec-varCoef_LT" class="internal"><span class="codenumber">6.5.4.1</span> <span class="title">Differential Equation with Variable Coefficients</span></a></div></li></ul>
 </li>
 </ul>
 </li>
@@ -496,16 +495,17 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ch_seventh.html" class="internal"><span class="codenumber">7</span> <span class="title">Partial Differential Equation (PDE)</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-ch_seventh" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch_seventh-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_seventh-waveeq.html" class="internal"><span class="codenumber">7.1</span> <span class="title">1D Wave Equation in Stretched String</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_seventh-waveeq" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-sol_vs" class="internal"><span class="codenumber">7.1.1</span> <span class="title">Solution of Wave Equation for Vibrating String</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-dalembert" class="internal"><span class="codenumber">7.1.2</span> <span class="title">D’Alembert’s Solution of Vibrating String</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwaveeqn" class="internal"><span class="codenumber">7.1.3</span> <span class="title">Two Dimensional Wave Equation for Vibrating Membrane</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsec-2Dwave_sol" class="internal"><span class="codenumber">7.1.4</span> <span class="title">Solution of Two Dimensional Wave Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2Dwave_sol" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-rect_memb" class="internal"><span class="codenumber">7.1.4.1</span> <span class="title">Rectangular Membrane</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-cir_memb" class="internal"><span class="codenumber">7.1.4.2</span> <span class="title">Circular Membrane</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-waveeq.html#subsubsec-3D_wave" class="internal"><span class="codenumber">7.1.4.3</span> <span class="title">Three Dimensional Wave Equation</span></a></div></li>
@@ -516,10 +516,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec_seventh-examplesA.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Examples A</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Heat Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-sec_seventh-heateq" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-1D_heat" class="internal"><span class="codenumber">7.3.1</span> <span class="title">1D Equation of Heat Flow</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-1D_heat" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_0ed" class="internal"><span class="codenumber">7.3.1.1</span> <span class="title">If ends of a bar are at temperature zero</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_inslbar" class="internal"><span class="codenumber">7.3.1.2</span> <span class="title">If ends of the bar are insulated</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-1Dheat_u0" class="internal"><span class="codenumber">7.3.1.3</span> <span class="title">If one end of a bar at temperature <span class="process-math">\(u_{o}\)</span> and the other at temperature zero</span></a></div></li>
@@ -530,7 +530,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-Lapleqn" class="internal"><span class="codenumber">7.3.3</span> <span class="title">Laplace’s Equation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-2D_lapleqn" class="internal"><span class="codenumber">7.3.4</span> <span class="title">Two Dimensional Laplace’s Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-2D_lapleqn" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_cartsn" class="internal"><span class="codenumber">7.3.4.1</span> <span class="title">In Cartesian Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-2DLapl_ccylnd" class="internal"><span class="codenumber">7.3.4.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
 </ul>
@@ -538,7 +538,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_heat" class="internal"><span class="codenumber">7.3.5</span> <span class="title">Three Dimensional Equation of Heat Flow</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec_seventh-heateq.html#subsec-3D_lapleq" class="internal"><span class="codenumber">7.3.6</span> <span class="title">Three Dimensional Laplace’s Equation</span></a></div>
-<ul class="structural toc-item-list">
+<ul id="ptx-toc-group-subsec-3D_lapleq" class="structural toc-item-list">
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplRect" class="internal"><span class="codenumber">7.3.6.1</span> <span class="title">In Rectangular Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_laplcyl" class="internal"><span class="codenumber">7.3.6.2</span> <span class="title">In Cylindrical Coordinates</span></a></div></li>
 <li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec_seventh-heateq.html#subsubsec-3D_lalpsph" class="internal"><span class="codenumber">7.3.6.3</span> <span class="title">In Spherical Coordinates</span></a></div></li>
@@ -552,876 +552,863 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li class="toc-item toc-backmatter">
 <div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
-<ul class="structural toc-item-list">
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A</span> <span class="title">List of Symbols</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B</span> <span class="title">The partial differential equation</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
-<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A.</span> <span class="title">List of Symbols</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="append_partdiff.html" class="internal"><span class="codenumber">B.</span> <span class="title">The partial differential equation</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="codenumber">C.</span> <span class="title">Laplace’s equation in cylindrical coordinates</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="backmatter-5.html" class="internal"><span class="codenumber">D.</span> <span class="title">Laplace’s equation in spherical coordinates</span></a></div></li>
 <li class="toc-item toc-index"><div class="toc-title-box"><a href="backmatter-6.html" class="internal"><span class="title">Index</span></a></div></li>
 <li class="toc-item toc-references"><div class="toc-title-box"><a href="refs-list.html" class="internal"><span class="title">References</span></a></div></li>
 <li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-8.html" class="internal"><span class="title">Colophon</span></a></div></li>
 </ul>
 </li>
 </ul></nav></div>
-<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec_fourth-besslfn"><h2 class="heading hide-type">
-<span class="type">Section</span><span class="space"> </span><span class="codenumber">4.7</span><span class="space"> </span><span class="title">Bessel’s Differential Equation</span>
-</h2>
-<section class="introduction" id="sec_fourth-besslfn-2"><div class="para logical" id="sec_fourth-besslfn-2-1">
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec_fourth-besslfn">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Bessel’s Differential Equation</span>
+</h1>
+<section class="introduction" id="sec_fourth-besslfn-2">
+<div class="para logical" id="sec_fourth-besslfn-2-1">
 <div class="para">The differential equation</div>
-<div class="displaymath process-math" id="eqn-bessl1">
-\begin{equation}
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-1-1">
+\begin{gather}
 x^{2}+\frac{d^{2}y}{dx^{2}}+x\frac{\,dy}{\,dx}+(x^{2}-n^{2})y =0 \tag{4.7.1}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">is called the Bessel’s differential equation. Such type of equation yields on solving the Laplace’s equation in cylindrical harmonics. This equation has a regular singularity at <span class="process-math">\(x=0\)</span> and its solution can be obtained as a power series developed about this point.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-besslfn-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_fourth-besslfn-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec_fourth-besslfn-2-2">
 <div class="para">Let the solution of this equation is in the form</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="eqn-bessl2">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-1">
+\begin{gather}
 y=\sum\limits_{k=0}^{\infty}a_{k}x^{m+k}\tag{4.7.2}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">so that</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-2">
 \begin{equation*}
 \frac{dy}{dx}=\sum a_{k}(m+k)x^{m+k-1}
 \end{equation*}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-3">
 \begin{equation*}
 \frac{d^{2}y}{dx^{2}}=\sum a_{k}(m+k)(m+k-1)x^{m+k-2}
 \end{equation*}
 </div>
-<div class="para">substitutuing these values in equation <a href="sec_fourth-besslfn.html#eqn-bessl1" class="xref" data-knowl="./knowl/xref/eqn-bessl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.1">(4.7.1)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html">
+<div class="para">substitutuing these values in equation <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.1">(4.7.1)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-5">
 \begin{equation*}
-\sum a_{k}(m+k)(m+k-1)x^{m+k}+\sum a_{k}(m+k)x^{m+k}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html">
-\begin{equation*}
+\sum a_{k}(m+k)(m+k-1)x^{m+k}+\sum a_{k}(m+k)x^{m+k} \\
 +\sum a_{k}x^{m+k+2}-n^{2}\sum a_{k}x^{m+k}=0
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-6">
 \begin{equation*}
 \sum a_{k}\left[(m+k)(m+k-1)+(m+k)-n^{2}\right]x^{m+k}+\sum a_{k}x^{m+k+2}=0
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="eqn-bessl3">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl1.html ./knowl/xref/eqn-bessl3.html" id="sec_fourth-besslfn-2-2-7">
+\begin{gather}
 \sum a_{k}\left[(m+k)^{2}-n^{2}\right]x^{m+k}+\sum a_{k}x^{m+k+2}=0\tag{4.7.3}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">Equating the coefficient of lowest of power of <span class="process-math">\(x\text{.}\)</span> i.e., <span class="process-math">\(x^{m}\)</span> to zero, by putting <span class="process-math">\(k=0\)</span> in equation <a href="sec_fourth-besslfn.html#eqn-bessl3" class="xref" data-knowl="./knowl/xref/eqn-bessl3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.3">(4.7.3)</a>, we get the indicial equation as <span class="process-math">\(a_{o}(m^{2}-n^{2})=0 \text{.}\)</span> Since, <span class="process-math">\(a_{o} \neq 0\text{,}\)</span> we have <span class="process-math">\(m=\pm n \text{.}\)</span>
+<div class="para">Equating the coefficient of lowest of power of <span class="process-math">\(x\text{.}\)</span> i.e., <span class="process-math">\(x^{m}\)</span> to zero, by putting <span class="process-math">\(k=0\)</span> in equation <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-2-7" class="xref" data-knowl="./knowl/xref/eqn-bessl3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.3">(4.7.3)</a>, we get the indicial equation as <span class="process-math">\(a_{o}(m^{2}-n^{2})=0 \text{.}\)</span> Since, <span class="process-math">\(a_{o} \neq 0\text{,}\)</span> we have <span class="process-math">\(m=\pm n \text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-besslfn-2-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_fourth-besslfn-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec_fourth-besslfn-2-3">
 <div class="para">Equating the coefficient of  <span class="process-math">\(x^{m+1}\)</span> to zero, we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-3-2">
 \begin{equation*}
 a_{1}[(m+1)^{2}-n^{2}]=0
 \end{equation*}
 </div>
 <div class="para">for <span class="process-math">\(k=1\text{,}\)</span> i.e., <span class="process-math">\(a_{1} =0\text{.}\)</span> Since <span class="process-math">\((m+1)^{2}-n^{2} \neq 0\text{,}\)</span> for the given value of <span class="process-math">\(m =\pm n \text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-besslfn-2-3" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_fourth-besslfn-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec_fourth-besslfn-2-4">
 <div class="para">Equating the coefficient of general term <span class="process-math">\(x^{m+k+2}\)</span> to zero, we get the recurrence relation for the coefficients as</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-2">
 \begin{equation*}
 a_{k+2}[(m+k+2)^{2}-n^{2}]+a_{k}=0
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" id="eqn-bessl4">
-\begin{equation}
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-3">
+\begin{gather}
 a_{k+2}=-\frac{a_{k}}{(m+k+2)^{2}-n^{2}}\tag{4.7.4}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">for</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-4">
 \begin{equation*}
 m=+n, \quad a_{k+2}=-\frac{a_{k}}{(n+k+2)^{2}-n^{2}} 
 \end{equation*}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-5">
 \begin{equation*}
 a_{2}=-\frac{a_{o}}{(n+2)^{2}-n^{2}}=-\frac{a_{o}}{4(n+1)};
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-6">
 \begin{equation*}
 a_{3}=-\frac{a_{1}}{(n+3)^{2}-n^{2}}=0 \quad [\because a_{1}=0]
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-7">
 \begin{equation*}
 \therefore \quad a_{5} =a_{7} =\cdots=0,
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-8">
 \begin{equation*}
-a_{4}=-\frac{a_{2}}{(n+4)^{2}-n^{2}}  =+\frac{a_{o}}{4(n+1)8(n+2)}
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+a_{4}=-\frac{a_{2}}{(n+4)^{2}-n^{2}}  =+\frac{a_{o}}{4(n+1)8(n+2)} \\
 =\frac{a_{o}}{4^{2}2!(n+1)(n+2)}
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="sec_fourth-besslfn-2-4-9">
 \begin{equation*}
-a_{6}=-\frac{a_{4}}{(n+6)^{2}-n^{2}}=- \frac{a_{0}}{4^{2}2!(n+1)(n+2)(n+3)12} 
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+a_{6}=-\frac{a_{4}}{(n+6)^{2}-n^{2}}=- \frac{a_{0}}{4^{2}2!(n+1)(n+2)(n+3)12}  \\
 =-\frac{a_{0}}{4^{3}3!(n+1)(n+2)(n+3)} 
 \end{equation*}
 </div>
 <div class="para">and so on.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-besslfn-2-4" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_fourth-besslfn-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec_fourth-besslfn-2-5">
-<div class="para">Substituting these values in equation <a href="sec_fourth-besslfn.html#eqn-bessl2" class="xref" data-knowl="./knowl/xref/eqn-bessl2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.2">(4.7.2)</a>, we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html">
+<div class="para">Substituting these values in equation <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-2-1" class="xref" data-knowl="./knowl/xref/eqn-bessl2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.2">(4.7.2)</a>, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-2">
 \begin{equation*}
 y=a_{o}x^{n}\left[1-\frac{1}{4(n+1)}x^{2}+\frac{1}{4^{2}2!(n+1)(n+2)}x^{4}\right.
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-3">
 \begin{equation*}
 \left.-\frac{1}{4^{3}3!(n+1)(n+2)(n+3)}x^{6}+\cdots\right.
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-4">
 \begin{equation*}
 \left.+\cdots+\frac{(-1)^{r}x^{2r}}{4^{r}r!(n+1)(n+2)\cdots(n+r)}+\cdots\right]
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="eqn-bessl5">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-5">
+\begin{gather}
 \therefore \quad y=a_{o}\sum\limits_{r=0}^{\infty}(-1)^{r}\frac{x^{n+2r}}{2^{2r}r!(n+1)(n+2)\cdots(n+r)}\tag{4.7.5}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">where <span class="process-math">\(a_{o}\)</span> is an arbitrary constant. If we choose <span class="process-math">\(a_{o} = \frac{1}{2^{n}n!}\)</span> then the solution <a href="sec_fourth-besslfn.html#eqn-bessl5" class="xref" data-knowl="./knowl/xref/eqn-bessl5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.5">(4.7.5)</a> is called Bessel’s function of the first kind and is denoted by <span class="process-math">\(J_{n}(x)\text{.}\)</span> Thus</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html">
+<div class="para">where <span class="process-math">\(a_{o}\)</span> is an arbitrary constant. If we choose <span class="process-math">\(a_{o} = \frac{1}{2^{n}n!}\)</span> then the solution <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-5-5" class="xref" data-knowl="./knowl/xref/eqn-bessl5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.5">(4.7.5)</a> is called Bessel’s function of the first kind and is denoted by <span class="process-math">\(J_{n}(x)\text{.}\)</span> Thus</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-10">
 \begin{equation*}
 J_{n}(x) = \frac{1}{2^{n}n!} \sum\limits_{r=0}^{\infty}(-1)^{r}\frac{x^{n+2r}}{2^{2r}r!(n+1)(n+2)\cdots(n+r)}
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="eqn-bessl6">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-11">
+\begin{gather}
 =  \sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}\tag{4.7.6}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">for <span class="process-math">\(m=-n\text{,}\)</span> we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-13">
 \begin{equation*}
 a_{k+2}=-\frac{a_{k}}{(-n+k+2)^{2}-n^{2}}
 \end{equation*}
 </div>
-<div class="para">hence the second solution is obtained by replacing <span class="process-math">\(n\)</span> with <span class="process-math">\(-n\)</span> in equation <a href="sec_fourth-besslfn.html#eqn-bessl6" class="xref" data-knowl="./knowl/xref/eqn-bessl6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.6">(4.7.6)</a>, i.e.,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="eqn-bessl7">
-\begin{equation}
+<div class="para">hence the second solution is obtained by replacing <span class="process-math">\(n\)</span> with <span class="process-math">\(-n\)</span> in equation <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-5-11" class="xref" data-knowl="./knowl/xref/eqn-bessl6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.6">(4.7.6)</a>, i.e.,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-17">
+\begin{gather}
 J_{-n}(x)=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(-n+r)!}\left(\frac{x}{2}\right)^{-n+2r}\tag{4.7.7}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">Therefore, the general solution of Bessel’s differential equation <a href="sec_fourth-besslfn.html#eqn-bessl1" class="xref" data-knowl="./knowl/xref/eqn-bessl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.1">(4.7.1)</a> is</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="eqn-bessl8">
-\begin{equation}
-y=AJ_{n}(x)+BJ_{-n}(x)\tag{4.7.8}
-\end{equation}
+<div class="para">Therefore, the general solution of Bessel’s differential equation <a href="sec_fourth-besslfn.html#sec_fourth-besslfn-2-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.1">(4.7.1)</a> is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl2.html ./knowl/xref/eqn-bessl5.html ./knowl/xref/eqn-bessl6.html ./knowl/xref/eqn-bessl1.html" id="sec_fourth-besslfn-2-5-19">
+\begin{gather}
+y=AJ_{n}(x)+BJ_{-n}(x) \tag{4.7.8}
+\end{gather}
 </div>
 <div class="para">Where <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> are two arbitrary constants.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#sec_fourth-besslfn-2-5" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></section><section class="subsection" id="subsec-bessl_fn"><h3 class="heading hide-type">
-<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">4.7.1</span><span class="space"> </span><span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span>
-</h3>
-<section class="introduction" id="subsec-bessl_fn-2"><div class="para logical" id="subsec-bessl_fn-2-1">
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_fourth-besslfn-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-bessl_fn">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Bessel’s Functions, <span class="process-math">\(J_{n}(x)\)</span></span>
+</h2>
+<section class="introduction" id="subsec-bessl_fn-2">
+<div class="para logical" id="subsec-bessl_fn-2-1">
 <div class="para">The Bessel’s function is</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html" id="subsec-bessl_fn-2-1-1">
 \begin{equation*}
 J_{n}(x)=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n-2r}
 \end{equation*}
 </div>
 <div class="para">If <span class="process-math">\(n=0\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html" id="subsec-bessl_fn-2-1-3">
 \begin{equation*}
 J_{o}(x)=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{(r!)^{2}}\left(\frac{x}{2}\right)^{2r}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html" id="subsec-bessl_fn-2-1-4">
 \begin{equation*}
 J_{o}(x) = 1-\frac{x^{2}}{2^{2}}+\frac{x^{4}}{2^{2}\cdot 4^{4}}-\frac{x^{6}}{2^{2}\cdot 4^{2}\cdot 6^{2}}+\cdots
 \end{equation*}
 </div>
 <div class="para">If <span class="process-math">\(n=1\text{,}\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-fig44.html" id="subsec-bessl_fn-2-1-6">
 \begin{equation*}
 J_{1}(x)=\frac{x}{2}-\frac{x^{3}}{2^{2}\cdot 4}+\frac{x^{5}}{2^{2}\cdot 4^{4}\cdot 6}-\cdots
 \end{equation*}
 </div>
 <div class="para">The graph of these functions are damped oscillatory with a varying period, as shown in figure <a href="sec_fourth-besslfn.html#fig-fig44" class="xref" data-knowl="./knowl/xref/fig-fig44.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 4.7.1">Figure 4.7.1</a>.</div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsec-bessl_fn-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-bessl_fn-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-fig44"><div class="image-box" style="width: 35%; margin-left: 32.5%; margin-right: 32.5%;"><img src="external/fig44.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">4.7.1<span class="period">.</span></span><span class="space"> </span>Bessel’s Function<div class="autopermalink" data-description="Figure 4.7.1"><a href="#fig-fig44" title="Copy heading and permalink for Figure 4.7.1">🔗</a></div></figcaption></figure></section><section class="subsubsection" id="subsubsec-bessl_genfn"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.1</span><span class="space"> </span><span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span>
-</h4>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Bessel’s Function<div class="autopermalink" aria-hidden="true" data-description="Figure 4.7.1"><a tabindex="-1" href="#fig-fig44" title="Copy heading and permalink for Figure 4.7.1" aria-label="Copy heading and permalink for Figure 4.7.1">🔗</a></div></figcaption>
+</figure></section>
+<section class="subsubsection" id="subsubsec-bessl_genfn">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Generating Function for <span class="process-math">\(J_{n}(x)\)</span></span>
+</h3>
 <div class="para logical" id="subsubsec-bessl_genfn-2">
 <div class="para">
 <span class="process-math">\(J_{n}(x)\text{,}\)</span> the Bessel’s function of first kind is the coefficient of <span class="process-math">\(z^{n}\)</span> in the expansion of</div>
-<div class="displaymath process-math" id="eqn-bessl_gen1">
-\begin{equation}
+<div class="displaymath process-math" id="subsubsec-bessl_genfn-2-3">
+\begin{gather}
 e^{\frac{x}{2}(z-\frac{1}{z})}=\sum\limits_{n=-\infty}^{\infty}J_{n}(x) z^{n}\tag{4.7.9}
-\end{equation}
+\end{gather}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_genfn-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_genfn-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_genfn-3-1">
+<details id="subsubsec-bessl_genfn-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_genfn-3-1">
 <div class="para">we know that <span class="process-math">\(e^{t}=1+t+\frac{t^{2}}{2!}+\frac{t^{3}}{3!} +\cdots\)</span>
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-2">
 \begin{equation*}
 \therefore  e^{\frac{xz}{2}}=1+\frac{xz}{2}+\frac{1}{2!}\left(\frac{xz}{2}\right)^{2}+\frac{1}{3!}\left(\frac{xz}{2}\right)^{3}+\cdots 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="eqn-bessl_gen2">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-3">
+\begin{gather}
 = \sum\limits_{r=0}^{\infty}\frac{x^{r}z^{r}}{2^{r}r!}\tag{4.7.10}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-4">
 \begin{equation*}
 e^{-\frac{x}{2z}}=1-\left(\frac{x}{2z}\right)+\frac{1}{2!}\left(\frac{x}{2z}\right)^{2}-\frac{1}{3!}\left(\frac{x}{2z}\right)^{3}+\cdots 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="eqn-bessl_gen3">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-5">
+\begin{gather}
 =  \sum\limits_{s=0}^{\infty}(-1)^{s}\frac{x^{s}}{2^{s}z^{s}s!}\tag{4.7.11}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">Multiplying equations <a href="sec_fourth-besslfn.html#eqn-bessl_gen2" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.10">(4.7.10)</a> and <a href="sec_fourth-besslfn.html#eqn-bessl_gen3" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.11">(4.7.11)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="eqn-bessl_gen4">
-\begin{equation}
+<div class="para">Multiplying equations <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-1-3" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.10">(4.7.10)</a> and <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-1-5" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.11">(4.7.11)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-8">
+\begin{gather}
 e^{\frac{x}{2}(z-\frac{1}{z})}=\sum\limits_{r=0}^{\infty}\frac{x^{r}z^{r}}{2^{r}r!}\sum\limits_{s=0}^{\infty}(-1)^{s}\frac{x^{s}}{2^{s}z^{s}s!}\tag{4.7.12}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">Replacing <span class="process-math">\(r\)</span> by  <span class="process-math">\(n+s\text{,}\)</span> we get the coefficient of <span class="process-math">\(z^{n}\)</span> as</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-12">
 \begin{equation*}
-e^{\frac{x}{2}(z-\frac{1}{z})} 	= \sum\limits_{s=-n}^{-1}\{\}z^{n+s}+\sum\limits_{s=0}^{\infty}\frac{x^{n+s}}{2^{n+s}(n+s)!}z^{n+s}\frac{(-1)^{s}x^{s}}{2^{s}z^{s}s!}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html">
-\begin{equation*}
-=\{\}z^{0}+\cdots\{\}z^{n-1}+\sum\limits_{s=0}^{\infty}\frac{x^{n+s}}{2^{n+s}(n+s)!}z^{n+s}\frac{(-1)^{s}x^{s}}{2^{s}z^{s}s!}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html">
-\begin{equation*}
+e^{\frac{x}{2}(z-\frac{1}{z})} 	= \sum\limits_{s=-n}^{-1}\{\}z^{n+s}+\sum\limits_{s=0}^{\infty}\frac{x^{n+s}}{2^{n+s}(n+s)!}z^{n+s}\frac{(-1)^{s}x^{s}}{2^{s}z^{s}s!} \\
+=\{\}z^{0}+\cdots\{\}z^{n-1}+\sum\limits_{s=0}^{\infty}\frac{x^{n+s}}{2^{n+s}(n+s)!}z^{n+s}\frac{(-1)^{s}x^{s}}{2^{s}z^{s}s!} \\
 =\sum\limits_{s=0}^{\infty}\frac{(-1)^{s}x^{n+2s}}{s!(n+s)!2^{n+2s}}z^{n}
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="eqn-bessl_gen5">
-\begin{equation}
-=\sum\limits_{s=0}^{\infty}\frac{(-1)^{s}}{s!(n+s)!}\left(\frac{x}{2}\right)^{n+2s}z^{n}=J_{n}(x)z^{n}\tag{4.7.13}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen2.html ./knowl/xref/eqn-bessl_gen3.html" id="subsubsec-bessl_genfn-3-1-13">
+\begin{gather}
+=\sum\limits_{s=0}^{\infty}\frac{(-1)^{s}}{s!(n+s)!}\left(\frac{x}{2}\right)^{n+2s}z^{n}=J_{n}(x)z^{n} \tag{4.7.13}
+\end{gather}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_genfn-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="subsubsec-bessl_genfn-3-2">
 <div class="para">The coefficient of <span class="process-math">\(z^{-n}\)</span> is obtained by putting <span class="process-math">\(s=n+r\text{,}\)</span> so we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-3">
 \begin{equation*}
-\sum\limits_{r=0}^{\infty}\frac{x^{r}z^{r}}{2^{r}r!}\cdot\frac{(-1)^{n+r}x^{n+r}}{2^{n+r}(n+r)!z^{n+r}}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
-\begin{equation*}
+\sum\limits_{r=0}^{\infty}\frac{x^{r}z^{r}}{2^{r}r!}\cdot\frac{(-1)^{n+r}x^{n+r}}{2^{n+r}(n+r)!z^{n+r}} \\
 =(-1)^{n}\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}z^{-n}
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen6">
-\begin{equation}
-=(-1)^{n}J_{n}(x)z^{-n}=J_{-n}(x)z^{-n}\tag{4.7.14}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-4">
+\begin{gather}
+=(-1)^{n}J_{n}(x)z^{-n}=J_{-n}(x)z^{-n} \tag{4.7.14}
+\end{gather}
 </div>
-<div class="para">From equations <a href="sec_fourth-besslfn.html#eqn-bessl_gen5" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.13">(4.7.13)</a> and  <a href="sec_fourth-besslfn.html#eqn-bessl_gen6" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.14">(4.7.14)</a>, we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen7">
-\begin{equation}
+<div class="para">From equations <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-1-13" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.13">(4.7.13)</a> and  <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-2-4" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.14">(4.7.14)</a>, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-7">
+\begin{gather}
 e^{\frac{x}{2}(z-\frac{1}{z})}=\sum\limits_{n=-\infty}^{\infty}J_{n}(x)z^{n}\tag{4.7.15}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">This is the reason that <span class="process-math">\(e^{\frac{x}{2}(z-\frac{1}{z})}\)</span> is said to be generating function of Bessel’s functions. The generating function also express the trigonometric functions as expansions involving Bessel’s functions.  For this purpose put <span class="process-math">\(z=e^{i\theta}\)</span> in the generating function. That is,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-11">
 \begin{equation*}
 e^{\frac{x}{2}(z-\frac{1}{z})}=\sum\limits_{n=-\infty}^{\infty}J_{n}(x)z^{n}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-12">
 \begin{equation*}
 e^{\frac{x}{2}(e^{i\theta}-e^{-i\theta})}=e^{ix\sin\theta}=\sum\limits_{n=-\infty}^{\infty}J_{n}(x)e^{ni\theta}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-13">
 \begin{equation*}
-\cos(x\sin\theta)+i\sin(x\sin\theta) 
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
-\begin{equation*}
-=J_{o}(x)+\{J_{1}(x)e^{i\theta}+J_{-1}(x)e^{-i\theta}\}+\{J_{2}(x)e^{2i\theta}+J_{-2}(x)e^{-2i\theta}\}+\cdots
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
-\begin{equation*}
-=J_{o}(x)+\{J_{1}(x)e^{i\theta}-e^{-i\theta}\}+\{J_{2}(x)e^{2i\theta}+e^{-2i\theta}\}+\cdots
-\end{equation*}
-</div>
-<div class="para"><span class="process-math">\([\because J_{-n}(x)=(-1)^{n}J_{n}(x)]\)</span></div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html">
-\begin{equation*}
+\cos(x\sin\theta)+i\sin(x\sin\theta) \\
+=J_{o}(x)+\{J_{1}(x)e^{i\theta}+J_{-1}(x)e^{-i\theta}\}+\{J_{2}(x)e^{2i\theta}+J_{-2}(x)e^{-2i\theta}\}+\cdots \\
+=J_{o}(x)+\{J_{1}(x)e^{i\theta}-e^{-i\theta}\}+\{J_{2}(x)e^{2i\theta}+e^{-2i\theta}\}+\cdots \\
 =J_{o}(x)+2i\sin\theta J_{1}(x)+2\cos2\theta J_{2}(x)+\cdots
 \end{equation*}
 </div>
+<div class="para"><span class="process-math">\([\because J_{-n}(x)=(-1)^{n}J_{n}(x)]\)</span></div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-15">
+\begin{equation*}
+
+\end{equation*}
+</div>
 <div class="para">Equating real and imaginary parts, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen8">
-\begin{equation}
-\cos(x\sin\theta)=J_{o}(x)+2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta+\cdots\tag{4.7.16}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-16">
+\begin{gather}
+\cos(x\sin\theta)=J_{o}(x)+2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta+\cdots \tag{4.7.16}
+\end{gather}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen9">
-\begin{equation}
-\sin(x\sin\theta)=2J_{1}(x)\sin\theta+2J_{3}(x)\sin3\theta+\cdots\tag{4.7.17}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-17">
+\begin{gather}
+\sin(x\sin\theta)=2J_{1}(x)\sin\theta+2J_{3}(x)\sin3\theta+\cdots \tag{4.7.17}
+\end{gather}
 </div>
-<div class="para">The above two series <a href="sec_fourth-besslfn.html#eqn-bessl_gen8" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen8.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.16">(4.7.16)</a> and <a href="sec_fourth-besslfn.html#eqn-bessl_gen9" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen9.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.17">(4.7.17)</a> are known as Jacobian series. Replacing <span class="process-math">\(\theta\)</span> by <span class="process-math">\((\frac{\pi}{2}-\theta)\text{,}\)</span> we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen10">
-\begin{equation}
-\cos(x\cos\theta)=J_{o}(x)-2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta-\cdots\tag{4.7.18}
-\end{equation}
+<div class="para">The above two series <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-2-16" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen8.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.16">(4.7.16)</a> and <a href="sec_fourth-besslfn.html#subsubsec-bessl_genfn-3-2-17" class="xref" data-knowl="./knowl/xref/eqn-bessl_gen9.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.17">(4.7.17)</a> are known as Jacobian series. Replacing <span class="process-math">\(\theta\)</span> by <span class="process-math">\((\frac{\pi}{2}-\theta)\text{,}\)</span> we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-22">
+\begin{gather}
+\cos(x\cos\theta)=J_{o}(x)-2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta-\cdots \tag{4.7.18}
+\end{gather}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="eqn-bessl_gen11">
-\begin{equation}
-\sin(x\cos\theta)=2J_{1}(x)\cos\theta-2J_{3}(x)\cos3\theta+\cdots	  \tag{4.7.19}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_gen5.html ./knowl/xref/eqn-bessl_gen6.html ./knowl/xref/eqn-bessl_gen8.html ./knowl/xref/eqn-bessl_gen9.html" id="subsubsec-bessl_genfn-3-2-23">
+\begin{gather}
+\sin(x\cos\theta)=2J_{1}(x)\cos\theta-2J_{3}(x)\cos3\theta+\cdots	\tag{4.7.19}
+\end{gather}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_genfn-3-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_genfn-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.7.1.1.1"><a href="#subsubsec-bessl_genfn-3" title="Copy heading and permalink for Proof 4.7.1.1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 4.7.1.1: Generating Function for J_{n}(x)"><a href="#subsubsec-bessl_genfn" title="Copy heading and permalink for Subsubsection 4.7.1.1: Generating Function for J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_intg"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.2</span><span class="space"> </span><span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.7.1.1.1"><a tabindex="-1" href="#subsubsec-bessl_genfn-3" title="Copy heading and permalink for Proof 4.7.1.1.1" aria-label="Copy heading and permalink for Proof 4.7.1.1.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 4.7.1.1: Generating Function for J_{n}(x)"><a tabindex="-1" href="#subsubsec-bessl_genfn" title="Copy heading and permalink for Subsubsection 4.7.1.1: Generating Function for J_{n}(x)" aria-label="Copy heading and permalink for Subsubsection 4.7.1.1: Generating Function for J_{n}(x)">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-bessl_intg">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Integral Represntation of <span class="process-math">\(J_{n}(x)\)</span></span>
+</h3>
 <div class="para logical" id="subsubsec-bessl_intg-2">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_intg-2-1">
 \begin{equation*}
 J_{n}(x)=\frac{1}{\pi}\int\limits_{0}^{\pi}\cos(n\theta-x\sin\theta)\,d\theta.	
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_intg-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_intg-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_intg-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_intg-3-1">
+<details id="subsubsec-bessl_intg-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_intg-3-1">
 <div class="para">We know that</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-1">
 \begin{equation*}
 \cos(x\sin\theta)
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="eqn-bessl_intg1">
-\begin{equation}
-=J_{o}(x)+2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta+\cdots\tag{4.7.20}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-2">
+\begin{gather}
+=J_{o}(x)+2 J_{2}(x)\cos2\theta +2 J_{4}(x)\cos4\theta+\cdots \tag{4.7.20}
+\end{gather}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="eqn-bessl_intg2">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-3">
+\begin{gather}
 \sin(x\cos\theta)=2J_{1}(x)\cos\theta-2J_{3}(x)\cos3\theta+\cdots	\tag{4.7.21}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">Multiplying equation <a href="sec_fourth-besslfn.html#eqn-bessl_intg1" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.20">(4.7.20)</a> by <span class="process-math">\(\cos n\theta\)</span> and equation <a href="sec_fourth-besslfn.html#eqn-bessl_intg2" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.21">(4.7.21)</a> by <span class="process-math">\(\sin n\theta\)</span> and integrating between limits 0 to <span class="process-math">\(\pi\text{,}\)</span> we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
+<div class="para">Multiplying equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_intg-3-1-2" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.20">(4.7.20)</a> by <span class="process-math">\(\cos n\theta\)</span> and equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_intg-3-1-3" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.21">(4.7.21)</a> by <span class="process-math">\(\sin n\theta\)</span> and integrating between limits 0 to <span class="process-math">\(\pi\text{,}\)</span> we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-9">
 \begin{equation*}
-\int\limits_{0}^{\pi}\cos(x\sin\theta)\cos n\theta\,d\theta=	\int\limits_{0}^{\pi}\left[J_{o}(x)\cos n\theta+2 J_{2}(x)\cos2\theta\cos n\theta +\cdots\right]\,d\theta
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
-\begin{equation*}
+\int\limits_{0}^{\pi}\cos(x\sin\theta)\cos n\theta\,d\theta=	\int\limits_{0}^{\pi}\left[J_{o}(x)\cos n\theta+2 J_{2}(x)\cos2\theta\cos n\theta +\cdots\right]\,d\theta  \\
 =J_{o} \int\limits_{0}^{\pi}\cos n\theta\,d\theta+2 J_{2}\int\limits_{0}^{\pi}\cos2\theta\cos n\theta\,d\theta+\cdots 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="eqn-bessl_intg3">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-10">
+\begin{gather}
 \begin{cases} 
 = 0, \text{if n is odd,}\\  
 = \pi J_{n},  \text{if  n  is even,}
 \end{cases}\tag{4.7.22}
-\end{equation}
+\end{gather}
 </div>
 <div class="para">Again,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-11">
 \begin{equation*}
-\int\limits_{0}^{\pi}\sin(x\sin\theta)\sin n\theta\,d\theta 
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
-\begin{equation*}
+\int\limits_{0}^{\pi}\sin(x\sin\theta)\sin n\theta\,d\theta   \\
 =2J_{1} \int\limits_{0}^{\pi}\sin n\theta\,d\theta+2 J_{3}\int\limits_{0}^{\pi}\sin3\theta\sin n\theta\,d\theta+\cdots 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="eqn-bessl_intg4">
-\begin{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-12">
+\begin{gather}
 \begin{cases} 
 = 0, \text{if  n  is even,}\\   
 = \pi J_{n},  \text{if  n  is odd,} 
 \end{cases}\tag{4.7.23}
-\end{equation}
+\end{gather}
 </div>
-<div class="para">Adding equations <a href="sec_fourth-besslfn.html#eqn-bessl_intg3" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.22">(4.7.22)</a> and <a href="sec_fourth-besslfn.html#eqn-bessl_intg4" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg4.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.23">(4.7.23)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html">
+<div class="para">Adding equations <a href="sec_fourth-besslfn.html#subsubsec-bessl_intg-3-1-10" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.22">(4.7.22)</a> and <a href="sec_fourth-besslfn.html#subsubsec-bessl_intg-3-1-12" class="xref" data-knowl="./knowl/xref/eqn-bessl_intg4.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.23">(4.7.23)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-15">
 \begin{equation*}
 J_{n}(x) =\frac{1}{\pi}	\int\limits_{0}^{\pi}\{\cos(x\sin\theta)\cos n\theta +\sin(x\sin\theta)\sin n\theta\} \,d\theta 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="eqn-">
-\begin{equation}
-=\frac{1}{\pi}	\int\limits_{0}^{\pi}\cos(n\theta-x\sin\theta)\,d\theta,\tag{4.7.24}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_intg1.html ./knowl/xref/eqn-bessl_intg2.html ./knowl/xref/eqn-bessl_intg3.html ./knowl/xref/eqn-bessl_intg4.html" id="subsubsec-bessl_intg-3-1-16">
+\begin{equation*}
+=\frac{1}{\pi}	\int\limits_{0}^{\pi}\cos(n\theta-x\sin\theta)\,d\theta,
+\end{equation*}
 </div>
-<div class="para">where <span class="process-math">\(n\)</span> is any integer. <details class="ptx-footnote" aria-live="polite" id="subsubsec-bessl_intg-3-1-20"><summary class="ptx-footnote__number" title="Footnote 4.7.1"><sup> 1 </sup></summary><div class="ptx-footnote__contents" id="subsubsec-bessl_intg-3-1-20"><div class="para logical" id="subsubsec-bessl_intg-3-1-20-1">
+<div class="para">where <span class="process-math">\(n\)</span> is any integer. <details class="ptx-footnote" aria-live="polite" id="subsubsec-bessl_intg-3-1-18"><summary class="ptx-footnote__number" title="Footnote 4.7.1"><sup> 1 </sup></summary>
+<div class="ptx-footnote__contents" id="subsubsec-bessl_intg-3-1-18">
+<div class="para logical" id="subsubsec-bessl_intg-3-1-18-1">
 <div class="para">The Kronecker delta</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_intg-3-1-18-1-1">
 \begin{equation*}
 \int\limits_{0}^{\pi}\cos m\theta\cos n\theta\,d\theta =\frac{\pi}{2}\delta_{m,n},\quad \delta_{m,n} =0 
 \end{equation*}
 </div>
 <div class="para">for <span class="process-math">\(m \neq n\text{;}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_intg-3-1-20-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
-</div></div></details> <article class="corollary theorem-like" id="cor-bessl_intg"><h5 class="heading">
-<span class="type">Corollary</span><span class="space"> </span><span class="codenumber">4.7.2</span><span class="period">.</span>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_intg-3-1-18-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details> 
+<article class="corollary theorem-like" id="cor-bessl_intg"><h5 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h5>
 <div class="para logical" id="cor-bessl_intg-1-1">
 <div class="para">If  n= 0, we have</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="cor-bessl_intg-1-1-1">
 \begin{equation*}
 J_{o}(x)= \frac{1}{\pi}	\int\limits_{0}^{\pi}\cos(x\sin\theta)\,d\theta.
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="cor-bessl_intg-1-1-2">
 \begin{equation*}
 \int\limits_{0}^{\pi}\sin m\theta\sin n\theta\,d\theta =\frac{\pi}{2}\delta_{m,n},\quad \delta_{m,n} =1 
 \end{equation*}
 </div>
 <div class="para">for <span class="process-math">\(m = n\text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#cor-bessl_intg-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-bessl_intg-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Corollary 4.7.2"><a href="#cor-bessl_intg" title="Copy heading and permalink for Corollary 4.7.2">🔗</a></div></article>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 4.7.2"><a tabindex="-1" href="#cor-bessl_intg" title="Copy heading and permalink for Corollary 4.7.2" aria-label="Copy heading and permalink for Corollary 4.7.2">🔗</a></div>
+</article>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_intg-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_intg-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.7.1.2.1"><a href="#subsubsec-bessl_intg-3" title="Copy heading and permalink for Proof 4.7.1.2.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)"><a href="#subsubsec-bessl_intg" title="Copy heading and permalink for Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_recr"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.3</span><span class="space"> </span><span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.7.1.2.1"><a tabindex="-1" href="#subsubsec-bessl_intg-3" title="Copy heading and permalink for Proof 4.7.1.2.1" aria-label="Copy heading and permalink for Proof 4.7.1.2.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)"><a tabindex="-1" href="#subsubsec-bessl_intg" title="Copy heading and permalink for Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)" aria-label="Copy heading and permalink for Subsubsection 4.7.1.2: Integral Represntation of J_{n}(x)">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-bessl_recr">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Recurrence Relations for <span class="process-math">\(J_{n}(x)\)</span></span>
+</h3>
 <div class="para logical" id="subsubsec-bessl_recr-2">
 <ol class="decimal" id="subsubsec-bessl_recr-2-1">
 <li id="subsubsec-bessl_recr-2-1-1">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-1-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-1-1">
 \begin{equation*}
 xJ'_{n}=n J_{n} -xJ_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-1-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-1-2-1">
+<details id="subsubsec-bessl_recr-2-1-1-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-1-2-1">
 <div class="para">we know that</div>
-<div class="displaymath process-math" id="eqn-bessl_rec1">
-\begin{equation}
-J_{n}(x)=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}\tag{4.7.25}
-\end{equation}
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-1">
+\begin{gather}
+J_{n}(x)=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}\tag{4.7.24}
+\end{gather}
 </div>
 <div class="para">Differentiating with respect to <span class="process-math">\(x\text{,}\)</span> we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-3">
 \begin{equation*}
 J'_{n}=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r-1}\cdot\frac{1}{2}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" id="eqn-bessl_rec2">
-\begin{equation}
-xJ'_{n}=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}\tag{4.7.26}
-\end{equation}
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-4">
+\begin{gather}
+xJ'_{n}=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r} \tag{4.7.25}
+\end{gather}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-5">
 \begin{equation*}
 xJ'_{n}=n\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}+\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}2r}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r} 
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-6">
 \begin{equation*}
-=nJ_{n}+x\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}2r}{2\cdot r!(r-1)!(n+r)!}\left(\frac{x}{2}\right)^{n+2r-1} 
-\end{equation*}
-</div>
-<div class="displaymath process-math">
-\begin{equation*}
+=nJ_{n}+x\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}2r}{2\cdot r!(r-1)!(n+r)!}\left(\frac{x}{2}\right)^{n+2r-1} \\
 =nJ_{n}+x\sum\limits_{r=1}^{\infty}\frac{(-1)^{r}}{(r-1)!(n+r)!}\left(\frac{x}{2}\right)^{n+2r-1}
 \end{equation*}
 </div>
 <div class="para">To change limits put <span class="process-math">\(r-1=s\text{,}\)</span>  so that</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-8">
 \begin{equation*}
 xJ'_{n}=nJ_{n}+x\sum\limits_{s=0}^{\infty}\frac{(-1)^{s+1}}{s!(n+s+1)!}\left(\frac{x}{2}\right)^{n+2s+1}
 \end{equation*}
 </div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-1-2-1-9">
 \begin{equation*}
 \therefore \quad xJ'_{n}=nJ_{n}-xJ_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 1.1"><a href="#subsubsec-bessl_recr-2-1-1-2" title="Copy heading and permalink for Proof 1.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 1"><a href="#subsubsec-bessl_recr-2-1-1" title="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-1-2" title="Copy heading and permalink for Proof 1.1" aria-label="Copy heading and permalink for Proof 1.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
 <li id="subsubsec-bessl_recr-2-1-2">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-2-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-2-1-1">
 \begin{equation*}
 xJ'_{n}=-n J_{n}+xJ_{n-1}.
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-2-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-2-2-1">
-<div class="para">From equation <a href="sec_fourth-besslfn.html#eqn-bessl_rec1" class="xref" data-knowl="./knowl/xref/eqn-bessl_rec1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.25">(4.7.25)</a> of relation 1, we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
+<details id="subsubsec-bessl_recr-2-1-2-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-2-2-1">
+<div class="para">From equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_recr-2-1-1-2-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl_rec1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.24">(4.7.24)</a> of relation 1, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html" id="subsubsec-bessl_recr-2-1-2-2-1-2">
 \begin{equation*}
 xJ'_{n}=	\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}  
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html" id="subsubsec-bessl_recr-2-1-2-2-1-3">
 \begin{equation*}
 =\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}[(2n+2r)-n]}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
-\begin{equation*}
-=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(2n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}-n\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
-\begin{equation*}
-=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}\cdot 2}{r!(n+r-1)!}\left(\frac{x}{2}\right)^{n+2r}-nJ_{n}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
-\begin{equation*}
-=x\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!\{(n-1)+r\}!}\left(\frac{x}{2}\right)^{(n-1)+2r}-nJ_{n}
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_rec1.html">
-\begin{equation*}
+=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}(2n+2r)}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r}-n\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!(n+r)!}\left(\frac{x}{2}\right)^{n+2r} \\
+=\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}\cdot 2}{r!(n+r-1)!}\left(\frac{x}{2}\right)^{n+2r}-nJ_{n} \\
+=x\sum\limits_{r=0}^{\infty}\frac{(-1)^{r}}{r!\{(n-1)+r\}!}\left(\frac{x}{2}\right)^{(n-1)+2r}-nJ_{n} \\
 =xJ_{n-1}-nJ_{n}. 
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-2-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 2.1"><a href="#subsubsec-bessl_recr-2-1-2-2" title="Copy heading and permalink for Proof 2.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 2"><a href="#subsubsec-bessl_recr-2-1-2" title="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-2-2" title="Copy heading and permalink for Proof 2.1" aria-label="Copy heading and permalink for Proof 2.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
 <li id="subsubsec-bessl_recr-2-1-3">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-3-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-3-1-1">
 \begin{equation*}
 2J'_{n} =J_{n-1}-J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-3-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-3-2-1">
+<details id="subsubsec-bessl_recr-2-1-3-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-3-2-1">
 <div class="para">We know that</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-3-2-1-1">
 \begin{equation*}
 xJ'_{n}=nJ_{n}-xJ_{n+1}
 \end{equation*}
 </div>
 <div class="para">[from relation 1.]</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-3-2-1-2">
 \begin{equation*}
 xJ'_{n}=-nJ_{n}+xJ_{n-1}
 \end{equation*}
 </div>
 <div class="para">[from relation 2.] Adding these, we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-3-2-1-3">
 \begin{equation*}
 2xJ'_{n}= -xJ_{n+1}+xJ_{n-1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-3-2-1-4">
 \begin{equation*}
 2J'_{n} =J_{n-1}-J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-3-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 3.1"><a href="#subsubsec-bessl_recr-2-1-3-2" title="Copy heading and permalink for Proof 3.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 3"><a href="#subsubsec-bessl_recr-2-1-3" title="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 3.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-3-2" title="Copy heading and permalink for Proof 3.1" aria-label="Copy heading and permalink for Proof 3.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 <li id="subsubsec-bessl_recr-2-1-4">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-4-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-4-1-1">
 \begin{equation*}
 2nJ_{n}=x(J_{n-1} +J_{n+1})
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-4-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-4-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-4-2-1">
+<details id="subsubsec-bessl_recr-2-1-4-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-4-2-1">
 <div class="para">We know that -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-4-2-1-1">
 \begin{equation*}
 xJ'_{n}=nJ_{n}-xJ_{n+1}
 \end{equation*}
 </div>
 <div class="para">[from relation 1.]</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-4-2-1-2">
 \begin{equation*}
 xJ'_{n}=-nJ_{n}+xJ_{n-1}
 \end{equation*}
 </div>
 <div class="para">[from relation 2.] Subtracting these, we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-4-2-1-3">
 \begin{equation*}
 0= 2nJ_{n}-xJ_{n+1}-xJ_{n-1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-4-2-1-4">
 \begin{equation*}
 2nJ_{n} =x(J_{n-1}+J_{n+1})
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-4-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.1"><a href="#subsubsec-bessl_recr-2-1-4-2" title="Copy heading and permalink for Proof 4.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 4"><a href="#subsubsec-bessl_recr-2-1-4" title="Copy heading and permalink for Item 4">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-4-2" title="Copy heading and permalink for Proof 4.1" aria-label="Copy heading and permalink for Proof 4.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
 </li>
 <li id="subsubsec-bessl_recr-2-1-5">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-5-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-5-1-1">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{-n}J_{n}\right)=-x^{-n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-5-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-5-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-5-2-1">
+<details id="subsubsec-bessl_recr-2-1-5-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-5-2-1">
 <div class="para">We know that</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-5-2-1-1">
 \begin{equation*}
 xJ'_{n}=nJ_{n}-xJ_{n+1}
 \end{equation*}
 </div>
 <div class="para">[from relation 1.] Multiplying by <span class="process-math">\(x^{-n-1}\text{,}\)</span> we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-5-2-1-3">
 \begin{equation*}
 x^{-n}J'_{n}= nx^{-n-1}J_{n}-x^{-n}J_{n+1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-5-2-1-4">
 \begin{equation*}
 x^{-n}J'_{n}-nx^{-n-1}J_{n}=-x^{-n}J_{n+1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-5-2-1-5">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{-n}J_{n}\right)-x^{-n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-5-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 5.1"><a href="#subsubsec-bessl_recr-2-1-5-2" title="Copy heading and permalink for Proof 5.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 5"><a href="#subsubsec-bessl_recr-2-1-5" title="Copy heading and permalink for Item 5">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-5-2" title="Copy heading and permalink for Proof 5.1" aria-label="Copy heading and permalink for Proof 5.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
 </li>
 <li id="subsubsec-bessl_recr-2-1-6">
 <div class="para logical" id="subsubsec-bessl_recr-2-1-6-1">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-6-1-1">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{n}J_{n}\right)=x^{n}J_{n+1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-6-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_recr-2-1-6-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_recr-2-1-6-2-1">
+<details id="subsubsec-bessl_recr-2-1-6-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_recr-2-1-6-2-1">
 <div class="para">We know that</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-6-2-1-1">
 \begin{equation*}
 xJ'_{n}=-nJ_{n}+xJ_{n-1}
 \end{equation*}
 </div>
 <div class="para">[from relation 2.] Multiplying by <span class="process-math">\(x^{n-1}\text{,}\)</span> we get -</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-6-2-1-3">
 \begin{equation*}
 x^{n}J'_{n}= -nx^{n-1}J_{n}+x^{n}J_{n-1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-6-2-1-4">
 \begin{equation*}
 x^{n}J'_{n}+nx^{-n-1}J_{n}=x^{n}J_{n-1}
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_recr-2-1-6-2-1-5">
 \begin{equation*}
 \frac{\,d}{\,dx}\left(x^{n}J_{n}\right)=x^{n}J_{n-1}
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2-1-6-2-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 6.1"><a href="#subsubsec-bessl_recr-2-1-6-2" title="Copy heading and permalink for Proof 6.1">🔗</a></div></article></details><div class="autopermalink" data-description="Item 6"><a href="#subsubsec-bessl_recr-2-1-6" title="Copy heading and permalink for Item 6">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 6.1"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-6-2" title="Copy heading and permalink for Proof 6.1" aria-label="Copy heading and permalink for Proof 6.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#subsubsec-bessl_recr-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_recr-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_recr-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)"><a href="#subsubsec-bessl_recr" title="Copy heading and permalink for Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)">🔗</a></div></section><section class="subsubsection" id="subsubsec-bessl_orth"><h4 class="heading hide-type">
-<span class="type">Subsubsection</span><span class="space"> </span><span class="codenumber">4.7.1.4</span><span class="space"> </span><span class="title">Orthogonality of Bessel’s Functions</span>
-</h4>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)"><a tabindex="-1" href="#subsubsec-bessl_recr" title="Copy heading and permalink for Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)" aria-label="Copy heading and permalink for Subsubsection 4.7.1.3: Recurrence Relations for  J_{n}(x)">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-bessl_orth">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.7.1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Orthogonality of Bessel’s Functions</span>
+</h3>
 <div class="para logical" id="subsubsec-bessl_orth-2">
-<div class="displaymath process-math">
+<div class="displaymath process-math" id="subsubsec-bessl_orth-2-1">
 \begin{equation*}
 \int\limits_{0}^{1}xJ_{n}(\alpha x)\cdot J_{n}(\beta x) \,dx =0
 \end{equation*}
 </div>
 <div class="para">Where <span class="process-math">\(\alpha\)</span> and <span class="process-math">\(\beta\)</span> are the roots of <span class="process-math">\(J_{n}(x)=0\text{.}\)</span> Provided <span class="process-math">\(\alpha \neq \beta \text{.}\)</span>
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_orth-2" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_orth-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsubsec-bessl_orth-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h5 class="heading"><span class="type">Proof<span class="period">.</span></span></h5></summary><article class="hiddenproof knowl__content"><div class="para logical" id="subsubsec-bessl_orth-3-1">
+<details id="subsubsec-bessl_orth-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="subsubsec-bessl_orth-3-1">
 <div class="para">We know that the Bessel’s equation</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth1">
-\begin{equation}
-t^{2}\frac{d^{2}y}{dt^{2}}+t\frac{\,dy}{\,dt}+(t^{2}-n^{2})y=0 \tag{4.7.27}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-1">
+\begin{gather}
+t^{2}\frac{d^{2}y}{dt^{2}}+t\frac{\,dy}{\,dt}+(t^{2}-n^{2})y=0 \tag{4.7.26}
+\end{gather}
 </div>
-<div class="para">is satisfied by <span class="process-math">\(J_{n}(t)\text{.}\)</span> Now put <span class="process-math">\(t=\alpha x \)</span> and <span class="process-math">\(y=u= J_{n}(\alpha x)\)</span> in equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.27">(4.7.27)</a>, we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="para">is satisfied by <span class="process-math">\(J_{n}(t)\text{.}\)</span> Now put <span class="process-math">\(t=\alpha x \)</span> and <span class="process-math">\(y=u= J_{n}(\alpha x)\)</span> in equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.26">(4.7.26)</a>, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-6">
 \begin{equation*}
 \frac{\,dt}{\,dx}=\alpha, 
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-7">
 \begin{equation*}
 \frac{\,dy}{\,dt}=\frac{\,du}{\,dt} = \frac{\,du}{\,dx}\cdot\frac{\,dx}{\,dt}=\frac{1}{\alpha}\frac{\,du}{\,dx}
 \end{equation*}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-8">
 \begin{equation*}
-\frac{d^{2}y}{dt^{2}}=\frac{\,d}{\,dt}\left(\frac{\,dy}{\,dt}\right)=\frac{1}{\alpha}\frac{d}{dx}\left(\frac{1}{\alpha}\frac{\,du}{\,dx}\right)
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
-\begin{equation*}
+\frac{d^{2}y}{dt^{2}}=\frac{\,d}{\,dt}\left(\frac{\,dy}{\,dt}\right)=\frac{1}{\alpha}\frac{d}{dx}\left(\frac{1}{\alpha}\frac{\,du}{\,dx}\right) \\
 =\frac{1}{\alpha^{2}}\frac{d^{2}u}{dx^{2}}
 \end{equation*}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-9">
 \begin{equation*}
 \left[\because \quad \frac{d}{dt}= \frac{1}{\alpha}\frac{d}{dx}\right]
 \end{equation*}
 </div>
-<div class="para">Substituting these values in equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.27">(4.7.27)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth2">
-\begin{equation}
-x^{2}\frac{d^{2}u}{dx^{2}}+x\frac{du}{dx}+(\alpha^{2}x^{2}-n^{2})u=0 \tag{4.7.28}
-\end{equation}
+<div class="para">Substituting these values in equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.26">(4.7.26)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-11">
+\begin{gather}
+x^{2}\frac{d^{2}u}{dx^{2}}+x\frac{du}{dx}+(\alpha^{2}x^{2}-n^{2})u=0 \tag{4.7.27}
+\end{gather}
 </div>
-<div class="para">Similarly by putting <span class="process-math">\(t=\beta x\)</span> and <span class="process-math">\(y=v=J_{n}(\beta x)\)</span> in equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.27">(4.7.27)</a>, we have</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth3">
-\begin{equation}
-x^{2}\frac{d^{2}v}{dx^{2}}+x\frac{dv}{dx}+(\beta^{2}x^{2}-n^{2})v=0 	\tag{4.7.29}
-\end{equation}
+<div class="para">Similarly by putting <span class="process-math">\(t=\beta x\)</span> and <span class="process-math">\(y=v=J_{n}(\beta x)\)</span> in equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-1" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth1.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.26">(4.7.26)</a>, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-15">
+\begin{gather}
+x^{2}\frac{d^{2}v}{dx^{2}}+x\frac{dv}{dx}+(\beta^{2}x^{2}-n^{2})v=0 	\tag{4.7.28}
+\end{gather}
 </div>
-<div class="para">Multiplying equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth2" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.28">(4.7.28)</a> by <span class="process-math">\(\frac{v}{x}\)</span> and equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth3" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.29">(4.7.29)</a> by <span class="process-math">\(\frac{u}{x}\)</span> and then subtracting, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="para">Multiplying equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-11" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.27">(4.7.27)</a> by <span class="process-math">\(\frac{v}{x}\)</span> and equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-15" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth3.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.28">(4.7.28)</a> by <span class="process-math">\(\frac{u}{x}\)</span> and then subtracting, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-20">
 \begin{equation*}
 x\left[v\frac{d^{2}u}{dx^{2}}-u\frac{d^{2}v}{dx^{2}}\right]+\left[v\frac{du}{dx}-u\frac{dv}{dx}\right]+(\alpha^{2}-\beta^{2})uvx=0
 \end{equation*}
 </div>
 <div class="para">or,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth4">
-\begin{equation}
-\frac{d}{dx}\left[x\left(v\frac{du}{dx}-u\frac{dv}{dx}\right)\right]+(\alpha^{2}-\beta^{2})uvx=0\tag{4.7.30}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-21">
+\begin{gather}
+\frac{d}{dx}\left[x\left(v\frac{du}{dx}-u\frac{dv}{dx}\right)\right]+(\alpha^{2}-\beta^{2})uvx=0 \tag{4.7.29}
+\end{gather}
 </div>
-<div class="para">Integrating equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth4" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth4.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.30">(4.7.30)</a> w. r. t. ’x’ between the limits 0 to 1, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="para">Integrating equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-21" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth4.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.29">(4.7.29)</a> w. r. t. ’x’ between the limits 0 to 1, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-23">
 \begin{equation*}
 \left[x\left(v\frac{du}{dx}-u\frac{dv}{dx}\right)\right]_{0}^{1}+(\alpha^{2}-\beta^{2})\int\limits_{0}^{1}uvx\,dx=0
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth5">
-\begin{equation}
-(\beta^{2}-\alpha^{2})\int\limits_{0}^{1}uvx\,dx =\left(v\frac{du}{dx}-u\frac{dv}{dx}\right)_{x=1}\tag{4.7.31}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-24">
+\begin{gather}
+(\beta^{2}-\alpha^{2})\int\limits_{0}^{1}uvx\,dx =\left(v\frac{du}{dx}-u\frac{dv}{dx}\right)_{x=1} \tag{4.7.30}
+\end{gather}
 </div>
-<div class="para">putting the values of <span class="process-math">\(u=J_{n}(\alpha x)\text{,}\)</span> <span class="process-math">\(\frac{du}{dx}=\alpha J'_{n}(\alpha x)\)</span> and	 <span class="process-math">\(v= J_{n}(\beta x)\text{,}\)</span> <span class="process-math">\(\frac{dv}{dx}=\beta J'_{n}(\beta x)\)</span> in equation ,<a href="sec_fourth-besslfn.html#eqn-bessl_orth5" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.31">(4.7.31)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="para">putting the values of <span class="process-math">\(u=J_{n}(\alpha x)\text{,}\)</span> <span class="process-math">\(\frac{du}{dx}=\alpha J'_{n}(\alpha x)\)</span> and	 <span class="process-math">\(v= J_{n}(\beta x)\text{,}\)</span> <span class="process-math">\(\frac{dv}{dx}=\beta J'_{n}(\beta x)\)</span> in equation ,<a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-24" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth5.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.30">(4.7.30)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-30">
 \begin{equation*}
-(\beta^{2}-\alpha^{2})\int\limits_{0}^{1}x J_{n}(\alpha x)J_{n}(\beta x)\,dx 
-\end{equation*}
-</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
-\begin{equation*}
+(\beta^{2}-\alpha^{2})\int\limits_{0}^{1}x J_{n}(\alpha x)J_{n}(\beta x)\,dx  \\
 =\left[J_{n}(\beta x)\alpha J'_{n}(\alpha x)-J_{n}(\alpha x)\beta J'_{n}(\beta x)\right]_{x=1}
 \end{equation*}
 </div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="eqn-bessl_orth6">
-\begin{equation}
-=\alpha	J'_{n}(\alpha) J_{n}(\beta)-\beta J'_{n}(\beta) J_{n}(\alpha)	\tag{4.7.32}
-\end{equation}
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-31">
+\begin{gather}
+=\alpha	J'_{n}(\alpha) J_{n}(\beta)-\beta J'_{n}(\beta) J_{n}(\alpha)	\tag{4.7.31}
+\end{gather}
 </div>
-<div class="para">since <span class="process-math">\(\alpha \)</span> and <span class="process-math">\(\beta \)</span> are the roots of <span class="process-math">\(J_{n}(x)=0 \text{,}\)</span> we have - <span class="process-math">\(J_{n}(\alpha)=0\)</span> 	and <span class="process-math">\(J_{n}(\beta)=0\text{,}\)</span> putting these values in equation <a href="sec_fourth-besslfn.html#eqn-bessl_orth6" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.32">(4.7.32)</a>, we get -</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="para">since <span class="process-math">\(\alpha \)</span> and <span class="process-math">\(\beta \)</span> are the roots of <span class="process-math">\(J_{n}(x)=0 \text{,}\)</span> we have - <span class="process-math">\(J_{n}(\alpha)=0\)</span> 	and <span class="process-math">\(J_{n}(\beta)=0\text{,}\)</span> putting these values in equation <a href="sec_fourth-besslfn.html#subsubsec-bessl_orth-3-1-31" class="xref" data-knowl="./knowl/xref/eqn-bessl_orth6.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.7.31">(4.7.31)</a>, we get -</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-38">
 \begin{equation*}
 (\beta^{2}-\alpha^{2})\int\limits_{0}^{1}x J_{n}(\alpha x)J_{n}(\beta x)\,dx=0
 \end{equation*}
 </div>
 <div class="para">Hence,</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth1.html ./knowl/xref/eqn-bessl_orth2.html ./knowl/xref/eqn-bessl_orth3.html ./knowl/xref/eqn-bessl_orth4.html ./knowl/xref/eqn-bessl_orth5.html ./knowl/xref/eqn-bessl_orth6.html" id="subsubsec-bessl_orth-3-1-39">
 \begin{equation*}
 \int\limits_{0}^{1}x J_{n}(\alpha x)J_{n}(\beta x)\,dx=0.
 \end{equation*}
 </div>
-<div class="autopermalink" data-description="Paragraph"><a href="#subsubsec-bessl_orth-3-1" title="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-bessl_orth-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" data-description="Proof 4.7.1.4.1"><a href="#subsubsec-bessl_orth-3" title="Copy heading and permalink for Proof 4.7.1.4.1">🔗</a></div></article></details><div class="autopermalink" data-description="Subsubsection 4.7.1.4: Orthogonality of Bessel’s Functions"><a href="#subsubsec-bessl_orth" title="Copy heading and permalink for Subsubsection 4.7.1.4: Orthogonality of Bessel’s Functions">🔗</a></div></section><div class="autopermalink" data-description="Subsection 4.7.1: Bessel’s Functions, J_{n}(x)"><a href="#subsec-bessl_fn" title="Copy heading and permalink for Subsection 4.7.1: Bessel’s Functions, J_{n}(x)">🔗</a></div></section><div class="autopermalink" data-description="Section 4.7: Bessel’s Differential Equation"><a href="#sec_fourth-besslfn" title="Copy heading and permalink for Section 4.7: Bessel’s Differential Equation">🔗</a></div></section></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.7.1.4.1"><a tabindex="-1" href="#subsubsec-bessl_orth-3" title="Copy heading and permalink for Proof 4.7.1.4.1" aria-label="Copy heading and permalink for Proof 4.7.1.4.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 4.7.1.4: Orthogonality of Bessel’s Functions"><a tabindex="-1" href="#subsubsec-bessl_orth" title="Copy heading and permalink for Subsubsection 4.7.1.4: Orthogonality of Bessel’s Functions" aria-label="Copy heading and permalink for Subsubsection 4.7.1.4: Orthogonality of Bessel’s Functions">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 4.7.1: Bessel’s Functions, J_{n}(x)"><a tabindex="-1" href="#subsec-bessl_fn" title="Copy heading and permalink for Subsection 4.7.1: Bessel’s Functions, J_{n}(x)" aria-label="Copy heading and permalink for Subsection 4.7.1: Bessel’s Functions, J_{n}(x)">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 4.7: Bessel’s Differential Equation"><a tabindex="-1" href="#sec_fourth-besslfn" title="Copy heading and permalink for Section 4.7: Bessel’s Differential Equation" aria-label="Copy heading and permalink for Section 4.7: Bessel’s Differential Equation">🔗</a></div>
+</section>
+</div>
 <div id="ptx-content-footer" class="ptx-content-footer">
 <a class="previous-button button" href="sec_fourth-examplesC.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_fourth-examplesD.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">
-<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
 </div>
 </body>
 </html>

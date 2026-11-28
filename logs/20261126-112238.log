@@ -1,0 +1,81 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/book25/mathphys/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/book25/mathphys/assets
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /home/sk/Desktop/book25/mathphys/output/web.
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/book25/mathphys/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/book25/mathphys/assets
+INFO    : discovering source file's directory name: /home/sk/Desktop/book25/mathphys/source
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 8.4.4
+INFO    : Downloading Runestone Services, version 8.4.4
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /home/sk/Desktop/book25/mathphys/source/main.ptx to HTML in /tmp/ptx-4ko4p_2b
+INFO    : XSL conversion of /home/sk/Desktop/book25/mathphys/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : * PTX:INFO:   checking all deprecated elements.
+WARNING : * PTX:DEPRECATE: (2026-05-11) the "me" and "men" elements have been deprecated.  The replacement is an "md" with no "mrow" children, and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (2367 times)
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/men
+INFO    : *              located within: "eqn-2lin1" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/men
+INFO    : *              located within: "eqn-2lin2" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/men
+INFO    : *              located within: "eqn-2lin3" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/introduction/p/me
+INFO    : *              located within: "subsec-2dimen_vect" (xml:id), "Dimensionality of a Vector Space" (title)
+INFO    : *              located at: pretext/book/chapter/section/subsection/subsubsection/p/men
+INFO    : *              located within: "eqn-2gram1" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/subsubsection/p/me
+INFO    : *              located within: "subsubsec-2gram_orth" (xml:id), "Gram Schmidt's Orthogonalization" (title)
+INFO    : *              located at: pretext/book/chapter/section/subsection/subsubsection/p/men
+INFO    : *              located within: "eqn-2gram2" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/me
+INFO    : *              located within: "subsec-2lin_trans" (xml:id), "Linear Transformations" (title)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2026-05-11) the "mdn" element has been deprecated.  The replacement is an "md", and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (5 times)
+INFO    : *              located at: pretext/book/chapter/section/example/solution/p/mdn
+INFO    : *              located within: "sec_second-examplesA" (xml:id), "Examples A" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/solution/p/mdn
+INFO    : *              located within: "sec_second-examplesB" (xml:id), "Examples B" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/solution/p/mdn
+INFO    : *              located within: "sec_second-examplesB" (xml:id), "Examples B" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/solution/p/mdn
+INFO    : *              located within: "sec_second-examplesB" (xml:id), "Examples B" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/solution/p/mdn
+INFO    : *              located within: "sec_second-examplesB" (xml:id), "Examples B" (title)
+INFO    : * --------------
+ERROR   : * PTX:ERROR:      An <xref> wants to build text using a number to identify the target, but the target (which has @xml:id "eqn-gradcurv2") does not have a number. You could try 'text="title"' or 'text="custom"' on the "xref".
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/xref
+INFO    : *              located within: "subsec-grad_curvcord" (xml:id), "The Gradient in Curvilinear Coordinates" (title)
+ERROR   : * PTX:ERROR:      An <xref> wants to build text using a number to identify the target, but the target (which has @xml:id "eqn-gradcurv2") does not have a number. You could try 'text="title"' or 'text="custom"' on the "xref".
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/xref
+INFO    : *              located within: "subsec-grad_curvcord" (xml:id), "The Gradient in Curvilinear Coordinates" (title)
+INFO    : successful application of /home/sk/.ptx/2.56.2/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-4ko4p_2b
+INFO    : Removing temporary directory /tmp/ptx-g1tljvqq
+INFO    : 
+Finished build for target web. Run `pretext view web` to see the results.
+
+FATAL   : There were errors during the build.  See above.
+INFO    : ------------------------
+exit    : Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

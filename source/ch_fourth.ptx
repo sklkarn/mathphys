@@ -16,9 +16,9 @@
       and the rate at which one variable changes with respect to another is its derivative or differential 
       coefficient. The differential coefficient or derivative of <m>y [=f(x)]</m> with respect to 'x' 
       (for any particular value of <m>x</m>) is defined as <m>f'(x)</m> or <m>\frac{\,dy}{\,dx}</m> such that
-      <me>
+      <md>
         f'(x)  = \frac{\,dy}{\,dx} = \lim\limits_{\delta x \to 0}\frac{f(x+\delta x)-f(x)}{\,\delta x},
-      </me> 
+      </md> 
       where <m>x</m> is independent variable and <m>y</m> is dependent variable which depends upon <m>x</m>. 
       Here are some types of differential equations and their significance: Ordinary Differential 
       Equations (ODEs): These equations involve derivatives with respect to a single 
@@ -30,28 +30,28 @@
       Some examples of ordinary differential equations are 
       <ol marker = "I.">
         <li>
-          <me>
+          <md>
              \frac{\,dy}{\,dx} =\frac{1}{x},
-          </me>
+          </md>
         </li>
         <li>
-          <me>
+          <md>
              \frac{\,d^{2}y}{\,dx^{2}}+4\frac{\,dy}{\,dx}-y =0
-          </me>
+          </md>
           </li>
           <li>
-            <me>
+            <md>
                \left[1+\left(\frac{\,dy}{\,dx}\right)^{2}\right]^{3}=\left(\frac{\,d^{2}y}{\,dx^{2}}\right)^{2}
-            </me>
+            </md>
             </li>
             <li>
              If z is a function of two independent variables x and y i.e., <m>z=f(x,y)</m> 
              then <m>\frac{\,dz}{\,dx}</m> and <m>\frac{\,dz}{\,dy} </m> is partial derivatives 
              of z with respect to x and y respectively. Hence the differential equation containing 
              these partial derivatives are the partial differential equation,	e.g., 
-        <me>
+        <md>
           \frac{\,dz}{\,dx}+\frac{\,dz}{\,dy} =x^{2}.
-        </me>
+        </md>
          </li>
       </ol>
       </p>
@@ -73,9 +73,11 @@
     </p>
     <p>
       A standard form of a linear differential equation is given as  
-      <men xml:id="eqn-diffeq1">
-       f_{o}(x)\frac{d^{n}y}{dx^{n}} +f_{1}(x)\frac{d^{n-1}y}{dx^{n-1}}+\cdots+f_{n-1}(x)\frac{dy}{dx}+ f_{n}(x)y = F(x)
-      </men>
+      <md number="yes">
+      <mrow xml:id="eqn-diffeq1">   
+        f_{o}(x)\frac{d^{n}y}{dx^{n}} +f_{1}(x)\frac{d^{n-1}y}{dx^{n-1}}+\cdots+f_{n-1}(x)\frac{dy}{dx}+ f_{n}(x)y = F(x) 
+       </mrow>
+      </md>
       where <m>f_{o}(x){,} f_{1}(x){,} f_{n}(x)</m>, and <m> F(x)</m> are functions of independent variable 
       x and <m>f_{o}(x) \neq 0</m>. When <m>F(x)</m> is zero, the equation is said to be 
       <term>homogeneous</term> because each of its terms contains <m>y(x)</m> or a derivative. If <m>F(x) \neq 0</m>, 

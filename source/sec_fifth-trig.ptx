@@ -9,20 +9,20 @@
     The graph of such a function is symmetrical with respect to <m>f(x)</m> axis. 
     The area under such a curve from <m>-\pi</m>  to <m>\pi</m> is double the 
     area from 0 to <m>\pi</m>.
-    <me>
+    <md>
      \therefore  \int\limits_{-\pi}^{\pi}f(x)\,dx = 2\int\limits_{0}^{\pi}f(x)\,dx 
-    </me>
+    </md>
     here,
-    <me>
+    <md>
     a_{0}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x)\,dx = 2\int\limits_{0}^{\pi}f(x)\,dx;
-    </me>
-    <me>
+    </md>
+    <md>
       a_{n}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x) \cos nx\,dx = \frac{2}{\pi}\int\limits_{0}^{\pi}f(x)\cos nx\,dx;
-    </me>
+    </md>
     and 
-    <me>
+    <md>
       b_{n}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x) \sin nx\,dx = 0  \quad \text{[Half-Range Series]}
-    </me>
+    </md>
     </p>
 
 <figure>
@@ -40,33 +40,33 @@
 
     <p>
       In this case, Fourier Series is represented by 
-      <me>
+      <md>
         f(x) =\frac{a_{0}}{2}+\sum\limits_{n=1}^{\infty}a_{n} \cos nx
-      </me>
+      </md>
       and is called Fourier cosine series as <m>b_{n}=0</m> for all the even 
       function [figure <xref ref="fig-fig52a"/>]. 
       Again, a function <m>f(x)</m> is said to be an odd function if <m>f(-x) = -f(x)</m>. For example,
       <m>x {,} \tan x {,}x^{3}{,} \sin x{,}</m> etc. are odd functions. The graph of such a function is 
       skew symmetrical with respect to <m>f(x)</m> axis. The area under such a curve from 
       <m>-\pi</m> to <m>\pi</m> is zero. That is, 
-      <me>
+      <md>
         \int\limits_{-\pi}^{\pi}f(x) \,dx =0; 
-      </me>
+      </md>
       here 
-      <me>
+      <md>
         a_{0}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x)\,dx = 0; 
-      </me>
-        <me>
+      </md>
+        <md>
           a_{n}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x) \cos nx\,dx = 0;
-        </me>
+        </md>
         and 
-        <me>
+        <md>
           b_{n}= \frac{1}{\pi}\int\limits_{-\pi}^{\pi}f(x) \sin nx\,dx = \frac{2}{\pi}\int\limits_{0}^{\pi}f(x) \sin nx\,dx \quad \text{[Half-Range Series]}
-        </me>
+        </md>
             In this case, Fourier series is represented by  
-            <me>
+            <md>
               f(x) = \sum\limits_{n=1}^{\infty}b_{n} \sin nx
-            </me>
+            </md>
              is called Fourier sine series as <m>a_{0}</m> and <m>a_{n}</m> are zero in 
              all the odd function [figure <xref ref="fig-fig52b"/>].
       </p>
@@ -77,7 +77,7 @@
   <introduction>  
   <p>
      Since the Fouries series is a convergent series, it converges to 
-  </p>
+ 
      <ol>
       <li>
         <p>
@@ -95,6 +95,7 @@
         </p>
       </li>
      </ol>
+      </p>
   </introduction>
 
   <subsubsection xml:id="subsubsec-half_range">
@@ -104,15 +105,15 @@
     is generally defined in an open interval <m>[0.\pi]</m>, which is half of the 
     interval <m>[-\pi, \pi]</m> and hence the name half - range. In this case the 
     function <m>f(x)</m> is expressed as an odd or even function. For interval (0,c) 
-    <me>
+    <md>
       a_{0}= \frac{2}{c}\int\limits_{0}^{c}f(x)\,dx;
-    </me>
-    <me>
+    </md>
+    <md>
       a_{n}= \frac{2}{c}\int\limits_{0}^{c} f(x) \cos (\frac{n\pi x}{c}) \,dx; 
-    </me>
-    <me>
+    </md>
+    <md>
       b_{n}= \frac{2}{c}\int\limits_{0}^{c} f(x) \sin (\frac{n\pi x}{c}) \,dx
-    </me> 
+    </md> 
     </p>
 </subsubsection>
  </subsection>
